@@ -1,0 +1,74 @@
+# What jstack is made of, and where each part came from. Control reads this file to draw the skill
+# (Agents → jstack); the installer reads `version`.
+
+name = "jstack"
+version = "1.0.0"
+
+[[playbook]]
+key = "feature"
+title = "Feature"
+does = "New or changed behaviour: trace it, shape it, say how it will be proven, build in checked units."
+from = ["pstack", "control", "vision"]
+
+[[playbook]]
+key = "cleanup"
+title = "Cleanup"
+does = "The same behaviour in less, simpler code, against a pin."
+from = ["pstack", "control", "creation"]
+
+[[playbook]]
+key = "design"
+title = "Design"
+does = "How a surface looks, reads and handles: picture it, score it, decide in writing, fix in order, picture it again."
+from = ["foundation", "vision", "creation"]
+
+[[playbook]]
+key = "model"
+title = "Model"
+does = "Anything with geometry: say what it is, grade the numbers, predict, build, sweep, look, then the detail pass."
+from = ["airform", "vision", "creation"]
+
+[[playbook]]
+key = "improve"
+title = "Improve"
+does = "One measured improvement per run: measure, pick the weakest thing, score before and after, teach the tools."
+from = ["vision"]
+
+# What each project's own history gave the skill. `kept` is a practice that produced its best work;
+# `cost` is a failure the skill now has a rule against. LESSONS.md has the evidence for each.
+
+[[origin]]
+project = "control"
+name = "Control"
+kept = ["Unmeasured is None", "A person's press is never an agent's tool", "Every rule that matters has a test", "Snap the scene at two sizes and look"]
+cost = []
+
+[[origin]]
+project = "vision"
+name = "Vision"
+kept = ["Specimen first, on the design page", "Seven scores before and after", "An evidence folder for each slice", "One model makes the drawing and the solid", "Practitioner checks on real files"]
+cost = ["Work stranded on branches nobody ran", "Polish loops with no stop rule", "Evidence from the wrong edition", "A release break the checks could not see"]
+
+[[origin]]
+project = "foundation"
+name = "Foundation"
+kept = ["The owner's words, dated and quoted", "Carrier and face, the tells, the critique passes", "A ratchet for every rule", "Guides, floors and flows as written chapters"]
+cost = ["Layout changed with no written decision", "Sessions colliding in one checkout", "Documents that grow without limit", "A review column that never drains"]
+
+[[origin]]
+project = "creation"
+name = "Creation"
+kept = ["Counts that may fall and never rise", "Spec, generator and review as one transaction", "Outside oracles", "Agents propose bounded data, never geometry", "A licence check before anything from outside"]
+cost = ["Six restyles in seven weeks", "Pushed with the browser suite red", "A budget broken four times, then raised"]
+
+[[origin]]
+project = "airform"
+name = "AirformDataRoom"
+kept = ["A ledger of graded numbers", "Every control swept from 0 to 1", "Parts list before geometry", "Finish is a mechanism you can see", "The second pass is planned", "Commit messages that carry the measurement"]
+cost = ["Checkpoint storms across parallel worktrees", "Twelve generations of one design", "Commits marked unreviewed"]
+
+[[origin]]
+project = "pstack"
+name = "pstack (Lauren Tan, MIT)"
+kept = ["Go deep first, write less, prove it", "Named principles the playbooks cite", "The lead designs and reviews; subagents build from a brief"]
+cost = []

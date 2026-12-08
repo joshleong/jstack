@@ -1,0 +1,62 @@
+# The dials: the numbers the playbooks run on. The skill's text names a dial as {{key}}, and the
+# installer writes its value in, so an installed copy reads as plain numbers.
+#
+# Change a value here (or from Control → Agents → jstack, which edits only a `value` line), then
+# install again into each repository. A dial changes how much checking a pass does; it never
+# switches a rule off.
+
+[look_rounds]
+value = 3
+min = 1
+max = 6
+what = "Rounds of look-and-fix a design pass takes before it stops and says what is left."
+used = "design"
+
+[score_target]
+value = 8
+min = 6
+max = 10
+what = "The score, out of 10, every one of the seven design scores must reach before a pass may stop early."
+used = "design"
+
+[first_minute_cap]
+value = 5
+min = 3
+max = 7
+what = "The ceiling on every design score while a defect a person hits in the first minute is still there."
+used = "design"
+
+[zoom_check]
+value = 4
+min = 2
+max = 8
+what = "How many times a model's junctions and bare faces are magnified when they are inspected."
+used = "model"
+
+[sweep_steps]
+value = 21
+min = 9
+max = 41
+what = "Steps each control is taken through in a control sweep. Nine once passed a clash that twenty-one caught."
+used = "model"
+
+[parts_floor]
+value = 80
+min = 40
+max = 150
+what = "The fewest separate parts a hero model may have after its detail pass."
+used = "model"
+
+[same_subject_runs]
+value = 3
+min = 1
+max = 5
+what = "Improvement runs in a row allowed on one subject before the next run must pick another."
+used = "improve"
+
+[improve_stall]
+value = 3
+min = 2
+max = 6
+what = "Runs in a row that move their target under one point before an improvement loop ends."
+used = "improve"
