@@ -8,6 +8,8 @@
   From Josh Leong's review of Control on 2026-12-10, his words quoted; his fifteen references are
   described, not kept. `taste.md` amends physicality, gradients, motion at rest and pills to match;
   the design map and playbook point to it.
+- `design/flow.md`, "What a station could give", and `design/play.md`, "A character's thoughts": the
+  two sections written in Foundation's installed copy on 2026-12-10, brought back to the source.
 
 ## 2.0.0 (2026-12-10)
 
