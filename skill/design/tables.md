@@ -12,7 +12,7 @@ selection is off center of the cell." Then, of the first build: "The selection o
 rounded, and I still see the line artifacts around selecting the row, row header, and cell, please
 remove those. Make sure the selectors are consistent when select a column select the column, and the
 lines that outline that, when selecting a row select the row and just the lines that reflect that."
-And of the open tab: "make it look like it's selecting and part of the grid that is being selected."
+And of the open tab: "make it look like it's selecting and part of the grid that is being selected." (He replaced this on 2026-12-10: rule 6.)
 
 ## A table is a spreadsheet
 
@@ -76,13 +76,17 @@ known gaps (`project.md`) the same day.
    ring.
 5. **Flush at the edge.** Where the ring meets the surface's own edge it has the same weight as
    everywhere else: not a pixel thinner, not doubled with the border.
-6. **The same ring everywhere.** A picked note, table, container, cell and the open tab wear the one
+6. **The same ring everywhere.** A picked note, table, container and cell wear the one
    selection: the faint selection tint and the 1 px ring, from the ring tokens and drawn by the one
    shared primitive (`language.md`, rule 3). Light, not heavy: the owner, 2026-12-09, "I don't like
-   the thick stroke around selecting things, I think it should be much more nuanced and light." A
-   thing that is "the one you are on" (the open tab) is drawn as picked, part of the surface it
-   belongs to: no fill of its own, what is under it showing through, blurred only as much as its
-   words need (a thin blur token; the usual glass blur hides a grid's dots).
+   the thick stroke around selecting things, I think it should be much more nuanced and light."
+   **The one you are on is not a pick.** A tab that is open, a page that is current: it opens into
+   the surface it belongs to. No tint and no ring; the bar's hairline steps up its sides and stops
+   under it, so nothing divides it from what it shows; only the area behind its title is blurred,
+   as little as its words need (a thin blur token; the usual glass blur hides a grid's dots). The
+   owner, 2026-12-10, correcting the rule of the day before: "it shouldn't be a blue overlay to see
+   what is selected, the bottom stroke should open up into the grid, just the header area needs to
+   blur the content underneath to maintain contrast on the tab header."
 7. **Focus is not a second ring.** Keyboard focus has its own drawing (`language.md`, rule 3), and a
    picked thing that also has focus shows the pick alone.
 8. **Other states are not picks, and each has its own one drawing.** A place a dragged thing

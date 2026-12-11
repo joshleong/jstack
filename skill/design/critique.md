@@ -106,7 +106,7 @@ Every pass names what to look for and the chapter whose rule it holds.
     cells; a pick that lights something other than itself (every column letter for one row); a
     second outline or a darker block inside the pick; a ring thinner or doubled at the surface's
     edge; a ring of another weight or colour on another kind of thing; a ring and a focus ring on
-    one thing at once; "the one you are on" drawn as a plate over the surface instead of as picked.
+    one thing at once; "the one you are on" (an open tab) drawn as a plate, a tint or a ring instead of opening into the surface it belongs to.
 20. **Do the whole job on it.** Use the surface for the work a person brings to it, from start to
     finish, with the pointer and with the keyboard, and leave it the way a person would. Walk its
     kind's job list (`language.md`, Job lists; a table: enter a list, sort it, filter it, total it,
