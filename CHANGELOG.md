@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- `design/atmosphere.md`: new. Living grain fields that breathe and follow the hand, charts and
+  illustrations as line diagrams, agents working together drawn as a system, playful pills, an
+  agent shown as its mark with a menu for the rest, a prompt as a command line, and fewer boxes.
+  From Josh Leong's review of Control on 2026-12-10, his words quoted; his fifteen references are
+  described, not kept. `taste.md` amends physicality, gradients, motion at rest and pills to match;
+  the design map and playbook point to it.
+
 ## 2.0.0 (2026-12-10)
 
 Asked for by Josh Leong, 2026-12-10: "that skill is no where near as detailed as pstack … bring in
