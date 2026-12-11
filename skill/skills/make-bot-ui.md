@@ -86,11 +86,9 @@ If `tailscale status` shows an online node, skip install. Read the hostname from
 
 Use HTTP. Do not add HTTPS unless the person asks.
 
-If Tailscale is not installed, installing it is a download and runs a vendor's installer: ask the person first. On Linux the vendor's command is:
-
-```
-curl -fsSL https://tailscale.com/install.sh | sudo sh
-```
+If Tailscale is not installed, installing it is a download and runs a vendor's installer: ask the
+person first, and have them install it from the vendor's download page or their package manager
+at a version they choose. Never pipe a downloaded script into a shell.
 
 On Windows and macOS, the person installs it from tailscale.com themselves. Then start the node with a short hostname (on Linux):
 
