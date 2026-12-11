@@ -1,0 +1,41 @@
+file,line,selector,prop,val
+apps/client/src/App.css,1916,.frame-card > .rich-bar-slot.is-under .rich-bar,border-radius,4px
+apps/client/src/App.css,1916,.frame-card > .rich-bar-slot.is-under .rich-bar,border-radius,4px
+apps/client/src/App.css,2535,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,border-radius,4px
+apps/client/src/App.css,2535,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,border-radius,4px
+apps/client/src/App.css,2640,.frame-tray,border-radius,4px
+apps/client/src/App.css,2640,.frame-tray,border-radius,4px
+apps/client/src/App.css,2944,.frame-body,border-radius,1px
+apps/client/src/App.css,3016,.note-rendered mark,border-radius,2px
+apps/client/src/App.css,3399,.grip span,border-radius,2px
+apps/client/src/App.css,3697,.cell-editor,border-radius,2px
+apps/client/src/App.css,4139,.map-tray,border-radius,4px
+apps/client/src/App.css,4139,.map-tray,border-radius,4px
+apps/client/src/App.css,4518,.map-resize::after,border-bottom-right-radius,4px
+apps/client/src/App.css,4583,.frame-edge.is-sw::after,border-bottom-left-radius,4px
+apps/client/src/App.css,4796,.note-caret::before,border-radius,1px
+apps/client/src/chat/chat.css,2759,.chat-cad-view,border-radius,2px
+apps/client/src/components/media-card.css,238,.media-crop-grip::after,border-radius,2px
+apps/client/src/neuron/neuron.css,1412,.neuron-tap-plug,border-radius,2px
+apps/client/src/neuron/neuron.css,1412,.neuron-tap-plug,border-radius,2px
+apps/client/src/neuron/neuron.css,1528,".neuron-pane-tab[aria-selected="" ""]::after",border-radius,1px
+apps/client/src/neuron/neuron.css,2131,.neuron-give-plug,border-radius,2px
+apps/client/src/notes/notes.css,315,.note-rec-square,border-radius,2px
+apps/client/src/notes/notes.css,371,.note-rec-meter span,border-radius,2px
+apps/client/src/panels/huddlecall.css,420,.huddle-level,border-radius,2px
+apps/client/src/panels/live.css,981,".machine-term-wrap.has-keys::after, .machine-desk-ring",border-radius,1px
+apps/client/src/panels/live.css,2880,.machine-hub-row,border-radius,2px
+apps/client/src/panels/local.css,248,.local-tick,border-radius,2px
+apps/client/src/panels/replay.css,300,".rp-track, .rp-fill, .rp-rec",border-radius,2px
+apps/client/src/panels/replay.css,321,.rp-mark,border-radius,1px
+apps/client/src/panels/review.css,113,.review-tick,border-radius,1px
+apps/client/src/settings/release-page.css,534,.history-rhythm-day,border-radius,2px
+apps/client/src/settings/release-page.css,534,.history-rhythm-day,border-radius,2px
+apps/client/src/sheets/sheet.css,277,.sheet-active,border-radius,2px
+apps/client/src/sheets/sheet.css,282,.sheet-reads,border-radius,2px
+apps/client/src/sheets/sheet.css,289,.sheet-editor,border-radius,2px
+apps/client/src/shell/shell.css,826,.plan-box,border-radius,4px
+apps/client/src/shell/shell.css,2725,.frame-poster-loading,border-radius,2px
+apps/client/src/shell/spaces.css,1289,.here-face.is-agent,border-radius,4px
+apps/client/src/timeline/timeline.css,554,.tl-wave i,border-radius,1px
+apps/client/src/trail/trail.css,933,.trail-run-plan i,border-radius,2px

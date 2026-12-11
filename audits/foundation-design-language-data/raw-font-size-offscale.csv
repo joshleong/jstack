@@ -1,0 +1,79 @@
+file,line,selector,prop,val
+apps/client/src/App.css,845,.empty-glyph,font-size,15
+apps/client/src/App.css,1157,.track-label,font-size,15
+apps/client/src/App.css,1194,.empty-cell-label,font-size,15
+apps/client/src/App.css,1202,.empty-cell-add,font-size,12.5
+apps/client/src/App.css,2339,.confirm-pop,font-size,12.5
+apps/client/src/App.css,2982,.note-rendered,font-size,13.5
+apps/client/src/App.css,2990,.note-rendered h2,font-size,16.5
+apps/client/src/App.css,3139,".note-cm .cm-editor .cm-scroller, .note-cm-waiting",font-size,12.5
+apps/client/src/App.css,3405,.table-name,font-size,15
+apps/client/src/App.css,3422,.table-name-input,font-size,15
+apps/client/src/App.css,3558,.cell,font-size,13.5
+apps/client/src/App.css,3577,.cell.err,font-size,11.5
+apps/client/src/App.css,3700,.cell-editor,font-size,12.5
+apps/client/src/App.css,3719,.add-btn,font-size,15
+apps/client/src/App.css,3967,.link-chip .link-ico,font-size,10
+apps/client/src/App.css,3980,.file-chip .file-chip-ext,font-size,9.5
+apps/client/src/App.css,4471,.map-shield-hint,font-size,11.5
+apps/client/src/App.css,4683,.scroll-hint-x,font,10
+apps/client/src/App.css,4773,.maplibregl-ctrl-attrib,font-size,9
+apps/client/src/characters/agentpane.css,228,".agent-prose, .agent-prose.note-rendered",font,22
+apps/client/src/characters/agentpane.css,248,.agent-prose pre,font,18
+apps/client/src/characters/agentpane.css,348,.agent-step.is-quiet,font,18
+apps/client/src/characters/agentpane.css,505,.agent-tool-args dt,font,18
+apps/client/src/characters/agentpane.css,512,.agent-tool-args dd,font,18
+apps/client/src/characters/agentpane.css,520,.agent-tool-body pre,font,17
+apps/client/src/characters/agentpane.css,539,.agent-tool-result p,font,18
+apps/client/src/characters/agentpane.css,556,.agent-plan,font,18
+apps/client/src/characters/agentpane.css,589,.agent-error,font,18
+apps/client/src/characters/agentpane.css,678,.agent-composer textarea,font,22
+apps/client/src/characters/council.css,1456,.run-step-mark,font,8
+apps/client/src/chat/chat.css,467,.chat-ghost-bead,font,8
+apps/client/src/chat/chat.css,548,.chat-head-topic,font,26
+apps/client/src/neuron/neuron.css,1155,.host-page-first,font-size,72
+apps/client/src/neuron/neuron.css,1281,.neuron-backname,font,52
+apps/client/src/notes/blocks.css,133,.note-rendered .md-embed-host,font-size,12.5
+apps/client/src/notes/notepage.css,57,.note-page-body .note-rendered,font-size,15
+apps/client/src/notes/notepage.css,58,.note-page-body .note-rendered h1,font-size,26
+apps/client/src/panels/character.css,66,.char-name,font,22
+apps/client/src/panels/character.css,439,.char-name,font-size,18
+apps/client/src/panels/factorytwin.css,41,.ftwin-sim,font,10
+apps/client/src/panels/factorytwin.css,162,.ftwin-format,font,10
+apps/client/src/panels/live.css,1689,".machine-hero-title, .machine-hero .connector-offline-title",font,18
+apps/client/src/panels/live.css,1697,".machine-hero-lede, .machine-hero .connector-offline-reason",font,13.5
+apps/client/src/panels/live.css,1748,.machine-hero-button,font,13.5
+apps/client/src/panels/live.css,1763,.machine-hero-terms,font,11.5
+apps/client/src/panels/live.css,1839,.machine-distro-name,font,13.5
+apps/client/src/panels/live.css,1900,.machine-option-words,font,11.5
+apps/client/src/panels/live.css,1971,.machine-tools-said,font,11.5
+apps/client/src/panels/live.css,2031,.machine-window-keys,font,11.5
+apps/client/src/panels/live.css,2074,".machine-hero-title, .machine-hero .connector-offline-title",font-size,18
+apps/client/src/panels/live.css,2078,".machine-hero-lede, .machine-hero .connector-offline-reason",font-size,13.5
+apps/client/src/panels/live.css,2090,.machine-hero-button,font-size,13.5
+apps/client/src/panels/live.css,2093,.machine-hero-terms,font-size,11.5
+apps/client/src/panels/live.css,2107,.machine-distro-name,font-size,13.5
+apps/client/src/panels/live.css,2129,.machine-option-words,font-size,11.5
+apps/client/src/panels/live.css,2169,.machine-tools-said,font-size,11.5
+apps/client/src/panels/live.css,2593,.machine-share-words,font,12.5
+apps/client/src/settings/settings.css,257,.kb-col-count,font,18
+apps/client/src/shell/crew.css,180,.hud-talk-count,font,10
+apps/client/src/shell/shell.css,333,.tab-close,font-size,10
+apps/client/src/shell/shell.css,831,.plan-box,font,9
+apps/client/src/shell/shell.css,1243,.search-row-src,font,10
+apps/client/src/shell/shell.css,1386,.held-src,font,10
+apps/client/src/shell/shell.css,1624,.clip-x,font-size,9
+apps/client/src/shell/shell.css,1678,.clip-all b,font,10
+apps/client/src/shell/shell.css,2071,".presence-avatar, .me-avatar",font,10
+apps/client/src/shell/shell.css,2467,.icon-btn.panel-chip,font,9.5
+apps/client/src/shell/shell.css,3481,.cmd-src,font,10
+apps/client/src/shell/shell.css,4796,.artifact-glyph,font-size,22
+apps/client/src/shell/shell.css,4818,.artifact-note,font,10.5
+apps/client/src/shell/shell.css,4887,.tick,font-size,10
+apps/client/src/shell/shell.css,5041,".connector-live, .connector-provenance",font,10
+apps/client/src/shell/shell.css,5186,.view-only,font,10
+apps/client/src/shell/shell.css,5226,.person-dot,font,9
+apps/client/src/shell/shell.css,5363,.offline-pill,font,10
+apps/client/src/shell/spaces.css,655,.detail-box,font-size,10
+apps/client/src/shell/spaces.css,1281,.here-face,font,7
+apps/client/src/shell/spaces.css,1290,.here-face.is-agent,font-size,9

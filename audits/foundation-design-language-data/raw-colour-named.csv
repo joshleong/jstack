@@ -1,0 +1,3 @@
+file,line,selector,prop,val
+apps/client/src/App.css,2368,.confirm-btn.danger:hover,background,black
+apps/client/src/shell/shell.css,2534,.port.has-value,background,white

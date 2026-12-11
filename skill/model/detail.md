@@ -10,8 +10,8 @@ Say the size before starting, and do not start the largest without asking.
 
 | Size | Parts | Typical work |
 |---|---|---|
-| Figure | 40–80 | one mechanism in a card |
-| Hero | 80–150 | a product, a robot, a vehicle |
+| Figure | 40 to 80 | one mechanism in a card |
+| Hero | 80 to 150 | a product, a robot, a vehicle |
 | Scene | many models | an install, a station, a building: placed models, checked by its plan's sweep |
 
 A part is something that would be a separate piece of material and sits on another part. Write the

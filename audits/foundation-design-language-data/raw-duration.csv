@@ -1,0 +1,254 @@
+file,line,selector,prop,val
+apps/client/src/App.css,109,.section-card,transition,0.5s
+apps/client/src/App.css,109,.section-card,transition,0.5s
+apps/client/src/App.css,109,.section-card,transition,0.5s
+apps/client/src/App.css,109,.section-card,transition,0.5s
+apps/client/src/App.css,222,.section-head,transition,0s
+apps/client/src/App.css,228,.section-card.is-chrome-open > .section-head,transition,0s
+apps/client/src/App.css,431,.slack-mark.is-busy .slack-glyph,animation,0.9s
+apps/client/src/App.css,450,.slack-mark.is-live .slack-mark-dot,animation,2.4s
+apps/client/src/App.css,970,.section-card,transition-duration,0.5s
+apps/client/src/App.css,970,.section-card,transition-duration,0.5s
+apps/client/src/App.css,970,.section-card,transition-duration,0.5s
+apps/client/src/App.css,970,.section-card,transition-duration,0.5s
+apps/client/src/App.css,1002,.gutter-knob,transition,0.18s
+apps/client/src/App.css,1002,.gutter-knob,transition,0.3s
+apps/client/src/App.css,1002,.gutter-knob,transition,0.2s
+apps/client/src/App.css,1185,.empty-cell,transition,0.25s
+apps/client/src/App.css,1213,.empty-cell-add,transition,0.25s
+apps/client/src/App.css,1213,.empty-cell-add,transition,0.3s
+apps/client/src/App.css,1243,.cell-drop-highlight,animation,1.1s
+apps/client/src/App.css,1333,.port-grab,transition,0.15s
+apps/client/src/App.css,1350,.rebind-highlight,animation,1.1s
+apps/client/src/App.css,2311,".section-card[data-near-edge="" ""] > .add-section-right, .section-card[data-near-edge="" ""] > .add-section-below, .section-card[data-near-edge="" ""] > .add-section-left, .section-card[data-near-edge="" ""] > .add-section-above",transition-delay,0s
+apps/client/src/App.css,2316,.section-card > .add-btn:focus-visible,transition-delay,0s
+apps/client/src/App.css,2429,.frame-card,transition,0.3s
+apps/client/src/App.css,2441,.frame-anchor.dragging .frame-card,transition,0.3s
+apps/client/src/App.css,2476,.frame-header,transition,140ms
+apps/client/src/App.css,2476,.frame-header,transition,140ms
+apps/client/src/App.css,2485,.frame-anchor:hover .frame-header,transition-delay,0s
+apps/client/src/App.css,2494,".frame-anchor.is-hover .frame-header, .frame-anchor.dragging .frame-header, .frame-anchor:focus-within .frame-header",transition-delay,0s
+apps/client/src/App.css,2500,.frame-anchor.is-confirming .frame-header,transition-delay,0s
+apps/client/src/App.css,2542,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,transition,140ms
+apps/client/src/App.css,2542,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,transition,140ms
+apps/client/src/App.css,2542,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,transition,0s
+apps/client/src/App.css,2542,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,transition,140ms
+apps/client/src/App.css,2551,".frame-anchor.bar-rise:not(.is-folded):is(.is-hover, .dragging, .is-confirming, :focus-within) > .frame-card > .frame-header",transition-delay,0s
+apps/client/src/App.css,2558,.frame-anchor.bar-rise:not(.is-folded):hover > .frame-card > .frame-header,transition-delay,0s
+apps/client/src/App.css,2583,.frame-anchor.bar-rise > .frame-card::before,transition,140ms
+apps/client/src/App.css,2587,".frame-anchor:is(:hover, .is-hover, .dragging, .is-confirming, :focus-within) > .frame-card::before, .frame-card.is-writing-bar::before",transition-delay,0s
+apps/client/src/App.css,2645,.frame-tray,transition,140ms
+apps/client/src/App.css,2645,.frame-tray,transition,140ms
+apps/client/src/App.css,2645,.frame-tray,transition,0s
+apps/client/src/App.css,2645,.frame-tray,transition,140ms
+apps/client/src/App.css,2654,".frame-anchor.has-tray:is(.is-hover, .is-confirming, :focus-within):not(.dragging) > .frame-card > .frame-tray",transition-delay,0s
+apps/client/src/App.css,2664,.frame-anchor.has-tray:hover:not(.dragging) > .frame-card > .frame-tray,transition-delay,0s
+apps/client/src/App.css,2687,.frame-card::after,transition,140ms
+apps/client/src/App.css,2687,.frame-card::after,transition,140ms
+apps/client/src/App.css,2687,.frame-card::after,transition,140ms
+apps/client/src/App.css,2687,.frame-card::after,transition,140ms
+apps/client/src/App.css,2687,.frame-card::after,transition,140ms
+apps/client/src/App.css,2699,".frame-anchor:is(:hover, .is-hover, .dragging, .is-confirming, :focus-within) > .frame-card::after, .frame-card.is-writing-bar::after",transition-delay,0s
+apps/client/src/App.css,2864,.frame-corner,transition,150ms
+apps/client/src/App.css,2864,.frame-corner,transition,150ms
+apps/client/src/App.css,2872,".frame-anchor.chrome-icons:is(:hover, .is-hover, :focus-within) .frame-corner",transition-delay,0s
+apps/client/src/App.css,3257,.frame-card.media-card::after,transition,120ms
+apps/client/src/App.css,3262,.frame-anchor:hover .frame-card.media-card::after,transition-delay,0s
+apps/client/src/App.css,3269,".frame-anchor.is-hover .frame-card.media-card::after, .frame-anchor.dragging .frame-card.media-card::after, .frame-anchor:focus-within .frame-card.media-card::after",transition-delay,0s
+apps/client/src/App.css,3308,.table-card,transition,0.3s
+apps/client/src/App.css,3308,.table-card,transition,0.3s
+apps/client/src/App.css,3360,":is(.table-anchor:not(.is-pinned) > .table-card, .map-anchor > .map-card)::before",transition,140ms
+apps/client/src/App.css,3367,":is(.table-anchor:not(.is-pinned), .map-anchor):hover > :is(.table-card, .map-card)::before",transition-delay,0s
+apps/client/src/App.css,3374,":is(.table-anchor:not(.is-pinned), .map-anchor):is(.is-hover, .dragging, :focus-within) > :is(.table-card, .map-card)::before",transition-delay,0s
+apps/client/src/App.css,3607,.sel-ring,animation,0.28s
+apps/client/src/App.css,3673,.cell.pulse,animation,0.7s
+apps/client/src/App.css,3728,.add-btn,transition,150ms
+apps/client/src/App.css,4067,.map-card,transition,0.3s
+apps/client/src/App.css,4144,.map-tray,transition,140ms
+apps/client/src/App.css,4144,.map-tray,transition,140ms
+apps/client/src/App.css,4153,.map-anchor:hover .map-tray,transition-delay,0s
+apps/client/src/App.css,4161,".map-anchor:focus-within .map-tray, .map-tray.is-out",transition-delay,0s
+apps/client/src/App.css,4481,.map-shield-hint,transition,0.25s
+apps/client/src/App.css,4481,.map-shield-hint,transition,0.35s
+apps/client/src/App.css,4738,.pin-pulse,animation,2.2s
+apps/client/src/App.css,4810,.note-caret-name,animation,1.8s
+apps/client/src/App.css,4843,.note-writer::before,animation,1.6s
+apps/client/src/App.css,5101,.frame-anchor.chrome-icons .frame-card.yt-card.is-focused .frame-corner,transition-delay,0s
+apps/client/src/App.css,5401,.frame-anchor.bar-rise:not(.is-folded) > .frame-card.note-card.ctx-active > .frame-header,transition-delay,0s
+apps/client/src/characters/agentpane.css,76,.agent-profile-status.is-working .council-dot,animation,1.6s
+apps/client/src/characters/agentpane.css,715,.agent-composer-btn.is-live,animation,1.6s
+apps/client/src/characters/council.css,24,.avatar-still,animation,4.2s
+apps/client/src/characters/council.css,33,".avatar-3d > .avatar-still, .avatar-mesh > .avatar-still",animation,1.5s
+apps/client/src/characters/council.css,262,.council-figure,animation-delay,55ms
+apps/client/src/characters/council.css,262,.council-figure,animation-delay,40ms
+apps/client/src/characters/council.css,312,.council-head,animation-delay,55ms
+apps/client/src/characters/council.css,312,.council-head,animation-delay,260ms
+apps/client/src/characters/council.css,400,.council-mark.is-state.is-working,animation,2.4s
+apps/client/src/characters/council.css,443,".council-bar-live > i, .run-dots > i",animation,1.1s
+apps/client/src/characters/council.css,454,".council-bar-live > i:nth-child(2), .run-dots > i:nth-child(2)",animation-delay,0.16s
+apps/client/src/characters/council.css,458,".council-bar-live > i:nth-child(3), .run-dots > i:nth-child(3)",animation-delay,0.32s
+apps/client/src/characters/council.css,479,.council-bar.is-working::after,animation,1.8s
+apps/client/src/characters/council.css,697,.council-ghost .council-figure > *,animation,4.2s
+apps/client/src/characters/council.css,718,.council-ghost-add > .council-mark.is-plus,animation-delay,55ms
+apps/client/src/characters/council.css,718,.council-ghost-add > .council-mark.is-plus,animation-delay,320ms
+apps/client/src/characters/council.css,863,.council-say-btn.is-live,animation,1.6s
+apps/client/src/characters/council.css,1475,.run-step.is-active .run-step-mark,animation,1.8s
+apps/client/src/characters/council.css,1706,.run-trace-step.is-live .run-trace-mark,animation,1.1s
+apps/client/src/characters/council.css,1783,.council-bar-answer,transition,160ms
+apps/client/src/chat/chat.css,386,.chat-side-typing,animation,1.2s
+apps/client/src/chat/chat.css,398,.chat-msg.is-flash::before,animation-duration,1ms
+apps/client/src/chat/chat.css,808,.chat-msg.is-flash::before,animation,1.8s
+apps/client/src/chat/sidechats.css,104,.side-pane .pane-scroll.is-chat-target,animation,1.4s
+apps/client/src/chat/tabs/agents.css,153,.cfa-state.is-working,animation,1.6s
+apps/client/src/chat/tabs/agents.css,265,".cfa-face.is-thinking, .cfa-face.is-talking",animation,1.4s
+apps/client/src/chat/tabs/inbox.css,456,.chat-draft.is-sending .chat-draft-dot,animation,2.4s
+apps/client/src/chat/tabs/slackguide.css,595,".fx-veil, .fx-sheet, .fx-nudge",animation-duration,1ms
+apps/client/src/components/media-card.css,112,.frame-anchor.has-tray > .frame-card.is-cropping > .frame-tray,transition-delay,0s
+apps/client/src/components/media-card.css,310,.frame-anchor.bar-rise > .frame-card.media-card::after,transition,140ms
+apps/client/src/components/media-card.css,310,.frame-anchor.bar-rise > .frame-card.media-card::after,transition,140ms
+apps/client/src/components/media-card.css,310,.frame-anchor.bar-rise > .frame-card.media-card::after,transition,140ms
+apps/client/src/components/media-card.css,310,.frame-anchor.bar-rise > .frame-card.media-card::after,transition,140ms
+apps/client/src/components/media-card.css,310,.frame-anchor.bar-rise > .frame-card.media-card::after,transition,140ms
+apps/client/src/components/media-card.css,466,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,transition,140ms
+apps/client/src/components/media-card.css,466,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,transition,140ms
+apps/client/src/components/media-card.css,466,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,transition,0s
+apps/client/src/components/media-card.css,466,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,transition,140ms
+apps/client/src/components/media-card.css,476,".frame-anchor.bar-rise:is(.is-hover, .dragging, .is-confirming, :focus-within, .bar-linger) > .frame-card.media-card.has-pill > .frame-header, .frame-anchor.bar-rise > .frame-card.media-card.has-pill:is(.ctx-active, .is-cropping) > .frame-header",transition-delay,0s
+apps/client/src/components/media-card.css,483,.frame-anchor.bar-rise:hover > .frame-card.media-card.has-pill > .frame-header,transition-delay,0s
+apps/client/src/components/section-tools.css,29,.section-foot,transition,0s
+apps/client/src/components/section-tools.css,36,.section-card > .section-foot.is-out,transition,0s
+apps/client/src/components/sectionCrew.css,40,.crew-face.is-working::after,animation,1.6s
+apps/client/src/components/sectionCrew.css,103,.sec-crew,transition,180ms
+apps/client/src/components/sectionCrew.css,103,.sec-crew,transition,180ms
+apps/client/src/components/sectionCrew.css,112,.section-card:hover > .sec-crew,transition-delay,0s
+apps/client/src/components/sectionCrew.css,121,".sec-crew:focus-within, .sec-crew.is-pinned, .sec-crew.is-shown",transition-delay,0s
+apps/client/src/components/sectionCrew.css,1375,.bg-task.is-working .bg-task-text b::before,animation,1.6s
+apps/client/src/components/text-view.css,85,.fx-wave .text-letter,animation,1.8s
+apps/client/src/components/text-view.css,86,.fx-wave .text-letter,animation-delay,70ms
+apps/client/src/components/text-view.css,93,.fx-rise .text-letter,animation,700ms
+apps/client/src/components/text-view.css,94,.fx-rise .text-letter,animation-delay,45ms
+apps/client/src/components/text-view.css,101,.fx-type .text-letter,animation,1ms
+apps/client/src/components/text-view.css,102,.fx-type .text-letter,animation-delay,70ms
+apps/client/src/components/text-view.css,113,.fx-shimmer,animation,3s
+apps/client/src/neuron/neuron.css,358,.neuron-node-body,animation,520ms
+apps/client/src/neuron/neuron.css,359,.neuron-node-body,animation-delay,55ms
+apps/client/src/neuron/neuron.css,359,.neuron-node-body,animation-delay,60ms
+apps/client/src/neuron/neuron.css,618,.neuron-road-bed,animation,760ms
+apps/client/src/neuron/neuron.css,619,.neuron-road-bed,animation-delay,55ms
+apps/client/src/neuron/neuron.css,619,.neuron-road-bed,animation-delay,160ms
+apps/client/src/neuron/neuron.css,643,.neuron-road-traffic,animation,500ms
+apps/client/src/neuron/neuron.css,644,.neuron-road-traffic,animation-delay,55ms
+apps/client/src/neuron/neuron.css,644,.neuron-road-traffic,animation-delay,860ms
+apps/client/src/neuron/neuron.css,661,".neuron-road.is-live .neuron-road-core, .neuron-road.is-idle .neuron-road-core",animation,760ms
+apps/client/src/neuron/neuron.css,662,".neuron-road.is-live .neuron-road-core, .neuron-road.is-idle .neuron-road-core",animation-delay,55ms
+apps/client/src/neuron/neuron.css,662,".neuron-road.is-live .neuron-road-core, .neuron-road.is-idle .neuron-road-core",animation-delay,160ms
+apps/client/src/neuron/neuron.css,670,.neuron-road.is-maybe .neuron-road-core,animation,600ms
+apps/client/src/neuron/neuron.css,671,.neuron-road.is-maybe .neuron-road-core,animation-delay,55ms
+apps/client/src/neuron/neuron.css,671,.neuron-road.is-maybe .neuron-road-core,animation-delay,420ms
+apps/client/src/neuron/neuron.css,683,".neuron-road-port, .neuron-road-end",animation,400ms
+apps/client/src/neuron/neuron.css,684,".neuron-road-port, .neuron-road-end",animation-delay,55ms
+apps/client/src/neuron/neuron.css,684,".neuron-road-port, .neuron-road-end",animation-delay,700ms
+apps/client/src/neuron/neuron.css,706,.neuron-road-text,animation,500ms
+apps/client/src/neuron/neuron.css,707,.neuron-road-text,animation-delay,55ms
+apps/client/src/neuron/neuron.css,707,.neuron-road-text,animation-delay,620ms
+apps/client/src/neuron/neuron.css,743,.neuron-parked-car,animation,520ms
+apps/client/src/neuron/neuron.css,770,.neuron-callout,animation,360ms
+apps/client/src/neuron/neuron.css,770,.neuron-callout,animation,140ms
+apps/client/src/notes/notes.css,341,.note-rec-on,animation,1.2s
+apps/client/src/notes/notes.css,374,.note-rec-meter span,transition,90ms
+apps/client/src/panels/chat-card.css,193,.chat-card-foot .chat-compose-foot,transition,140ms
+apps/client/src/panels/chat-card.css,193,.chat-card-foot .chat-compose-foot,transition,140ms
+apps/client/src/panels/chat-card.css,193,.chat-card-foot .chat-compose-foot,transition,0s
+apps/client/src/panels/chat-card.css,193,.chat-card-foot .chat-compose-foot,transition,140ms
+apps/client/src/panels/chat-card.css,203,".frame-anchor.is-hover .chat-card-foot .chat-compose-foot, .chat-card-foot .chat-compose:focus-within .chat-compose-foot",transition-delay,0s
+apps/client/src/panels/chat-card.css,210,.frame-anchor:hover .chat-card-foot .chat-compose-foot,transition-delay,0s
+apps/client/src/panels/factorytwin.css,95,.ftwin-bar > span,transition,480ms
+apps/client/src/panels/huddlecall.css,430,.huddle-level > span,transition,60ms
+apps/client/src/panels/live.css,56,.huddle-rec-dot,animation,1.6s
+apps/client/src/panels/live.css,1673,.machine-hero-mark.is-busy,animation,2.4s
+apps/client/src/panels/live.css,2645,.machine-pull-bar > i,transition,700ms
+apps/client/src/panels/local.css,91,.local-shot-wait,animation,1.5s
+apps/client/src/panels/local.css,267,.local-steps li.is-doing .local-tick,animation,2.4s
+apps/client/src/panels/node.css,151,.node-card.is-lit,animation,520ms
+apps/client/src/panels/node.css,154,.node-card.is-lit .node-dot,animation,520ms
+apps/client/src/panels/pipeline.css,160,.pipe-busy,animation,1.2s
+apps/client/src/panels/plancard.css,312,.pc-say.is-recording .pc-rec-dot,animation,1.2s
+apps/client/src/panels/replay.css,138,.rp-tile.is-saying .rp-portrait,animation,1.1s
+apps/client/src/panels/uploader.css,172,[data-up-running] .up-upload,animation,1.4s
+apps/client/src/rune/rune.css,72,.rune-mark.is-loading .rune-mark-dot,animation,1.6s
+apps/client/src/server/server.css,86,".server-switch-dot[data-tone="" ""]",animation,1.6s
+apps/client/src/settings/settings.css,387,.kb-spin,animation,0.8s
+apps/client/src/shell/browser-tool.css,144,.btool-load.is-on::before,animation,1.1s
+apps/client/src/shell/browser-tool.css,202,.btool-held,animation,4s
+apps/client/src/shell/crew.css,36,.crew-spark,animation,1.4s
+apps/client/src/shell/crew.css,93,".crew-cursor.is-done .crew-arrow, .crew-cursor.is-error .crew-arrow, .crew-cursor.is-stopped .crew-arrow",animation,2.2s
+apps/client/src/shell/crew.css,93,".crew-cursor.is-done .crew-arrow, .crew-cursor.is-error .crew-arrow, .crew-cursor.is-stopped .crew-arrow",animation,0.6s
+apps/client/src/shell/crew.css,233,.talk-level.is-on:not(.has-mic) span,animation,1.1s
+apps/client/src/shell/crew.css,295,.crew-row.is-working .crew-row-dot,animation,1.4s
+apps/client/src/shell/crew.css,509,.crew-cursor.is-pointing .crew-laser,animation,1.6s
+apps/client/src/shell/flow.css,179,.flow-chip.is-fresh > span::before,animation,900ms
+apps/client/src/shell/flow.css,201,.flow-chip.is-working > span::before,animation,800ms
+apps/client/src/shell/flow.css,342,.table-feed.is-working .table-feed-dot,animation,800ms
+apps/client/src/shell/shell.css,99,.world-mask,transition,0.42s
+apps/client/src/shell/shell.css,99,.world-mask,transition,0.42s
+apps/client/src/shell/shell.css,99,.world-mask,transition,0.42s
+apps/client/src/shell/shell.css,173,.floor-edge-line,transition,120ms
+apps/client/src/shell/shell.css,323,.tab-glyph.is-running,animation,1.2s
+apps/client/src/shell/shell.css,552,.f-dot.is-pulse,animation,1.2s
+apps/client/src/shell/shell.css,676,.profile-photo-hint,transition,120ms
+apps/client/src/shell/shell.css,850,.plan-step.is-running .plan-box,animation,1.2s
+apps/client/src/shell/shell.css,966,.s-step.is-run .step-dot,animation,1s
+apps/client/src/shell/shell.css,1042,.session-mic.is-listening svg,animation,1.2s
+apps/client/src/shell/shell.css,1343,.held-face,transition,90ms
+apps/client/src/shell/shell.css,1456,.held.is-waiting .held-card:last-child .held-wait,animation,1.1s
+apps/client/src/shell/shell.css,1471,.held.is-down .held-face,transition,40ms
+apps/client/src/shell/shell.css,1786,.carry-lift,transition,90ms
+apps/client/src/shell/shell.css,2170,.peer-cursor,transition,90ms
+apps/client/src/shell/shell.css,2288,.pipe.is-sending .pipe-pulse,animation,1.2s
+apps/client/src/shell/shell.css,2293,.wire-layer .pipe.is-hover .pipe-pulse,animation,2.4s
+apps/client/src/shell/shell.css,2428,.agent-ring rect,animation,2.4s
+apps/client/src/shell/shell.css,2728,.frame-poster-loading,animation,1.2s
+apps/client/src/shell/shell.css,3411,.cmd-spin,animation,0.8s
+apps/client/src/shell/shell.css,3533,.thinking-dots i,animation,1s
+apps/client/src/shell/shell.css,3536,.thinking-dots i:nth-child(2),animation-delay,0.12s
+apps/client/src/shell/shell.css,3539,.thinking-dots i:nth-child(3),animation-delay,0.24s
+apps/client/src/shell/shell.css,4423,.ring-card,animation,2.4s
+apps/client/src/shell/shell.css,5057,.connector-live::before,animation,2.4s
+apps/client/src/shell/shell.css,5390,.hud-talk.is-on svg,animation,1.2s
+apps/client/src/shell/shell.css,5414,.hud-heard-dot,animation,1.2s
+apps/client/src/shell/shell.css,5554,.upload-spin,animation,0.8s
+apps/client/src/shell/shell.css,6107,.tool-btn-dot.is-starting,animation,1.2s
+apps/client/src/shell/spaces.css,531,.shiba-dot::before,animation,7s
+apps/client/src/shell/spaces.css,535,.shiba-dot::after,animation,11s
+apps/client/src/shell/spaces.css,540,".shiba-dot[data-mood="" ""]::before, .shiba-dot[data-mood="" ""]::before, .shiba-dot[data-mood="" ""]::before",animation-duration,2.4s
+apps/client/src/shell/spaces.css,545,".shiba-dot[data-mood="" ""]::after, .shiba-dot[data-mood="" ""]::after, .shiba-dot[data-mood="" ""]::after",animation-duration,3.6s
+apps/client/src/shell/spaces.css,1293,.here-face.is-agent.is-working,animation,2.4s
+apps/client/src/t3/t3threads.css,115,".t3t-row[data-tone="" ""] .t3t-dot",animation,1.6s
+apps/client/src/timeline/timeline.css,14,.grid-viewport > .world-mask,transition,0.42s
+apps/client/src/timeline/timeline.css,14,.grid-viewport > .world-mask,transition,0.42s
+apps/client/src/timeline/timeline.css,14,.grid-viewport > .world-mask,transition,0.42s
+apps/client/src/timeline/timeline.css,14,.grid-viewport > .world-mask,transition,0.42s
+apps/client/src/timeline/timeline.css,790,.tl-banner.is-pulse,animation,0.42s
+apps/client/src/today/today.css,39,.shiba-fallback,animation,6s
+apps/client/src/today/today.css,252,".today-mic[aria-pressed="" ""]",animation,1.6s
+apps/client/src/today/today.css,411,[data-pointed],animation,2.4s
+apps/client/src/today/today.css,1055,".shiba-plan-step[data-status="" ""] .shiba-plan-box",animation,1.6s
+apps/client/src/trail/trail.css,173,.trail-edge.is-active,animation,1.8s
+apps/client/src/trail/trail.css,249,.trail-node,animation,700ms
+apps/client/src/trail/trail.css,358,.trail-ring-arc,animation,1.3s
+apps/client/src/trail/trail.css,441,.trail-busy i,animation,1.3s
+apps/client/src/trail/trail.css,579,.trail-capsule,animation,520ms
+apps/client/src/trail/trail.css,580,.trail-capsule,animation-delay,80ms
+apps/client/src/trail/trail.css,621,.trail-capsule.is-live .trail-capsule-mark,animation,1.6s
+apps/client/src/trail/trail.css,773,.trail-run,animation,700ms
+apps/client/src/trail/trail.css,814,.trail-face-ring,animation,1.3s
+apps/client/src/trail/trail.css,892,.trail-dots i,animation,1.6s
+apps/client/src/trail/trail.css,896,.trail-dots i:nth-child(2),animation-delay,0.2s
+apps/client/src/trail/trail.css,900,.trail-dots i:nth-child(3),animation-delay,0.4s
+apps/client/src/trail/trail.css,939,.trail-run-plan .is-active i,animation,1.6s
+apps/client/src/update/update.css,96,".update-card-glyph[data-phase="" ""] rect, .update-card-glyph[data-phase="" ""] rect, .update-card-glyph[data-phase="" ""] rect",animation,1.4s
+apps/client/src/update/update.css,100,.update-card-glyph rect:nth-child(2),animation-delay,0.08s
+apps/client/src/update/update.css,101,.update-card-glyph rect:nth-child(3),animation-delay,0.16s
+apps/client/src/update/update.css,102,.update-card-glyph rect:nth-child(4),animation-delay,0.24s
+apps/client/src/update/update.css,136,.update-card-bar i,transition,0.2s
+apps/client/src/update/update.css,142,.update-card-bar[data-indeterminate] i,animation,1.2s

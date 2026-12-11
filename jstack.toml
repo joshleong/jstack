@@ -2,37 +2,184 @@
 # (Agents → jstack); the installer reads `version`.
 
 name = "jstack"
-version = "1.0.0"
+version = "2.0.0"
 
 [[playbook]]
-key = "feature"
-title = "Feature"
-does = "New or changed behaviour: trace it, shape it, say how it will be proven, build in checked units."
-from = ["pstack", "control", "vision"]
+key = "authoring-a-skill"
+title = "Authoring a skill"
+does = "Use this when you write or change a skill."
+from = ["pstack"]
+
+[[playbook]]
+key = "autonomous-run"
+title = "Autonomous run"
+does = "Use this when the person wants work driven to a stated end without stopping ('don't stop', 'run until done', 'be fully autonomous', 'going to bed, keep going')."
+from = ["pstack"]
+
+[[playbook]]
+key = "autopilot-full"
+title = "Autopilot-full"
+does = "Use this when the person hands over a queue of work to be built, proven and landed without them ('take these five cards to main', 'going to bed, land the queue')."
+from = ["pstack"]
+
+[[playbook]]
+key = "autopilot-stack"
+title = "Autopilot-stack"
+does = "Use this when the person wants a queue built and proven but will merge it themselves ('build these and have them ready for me', 'stack them, don't merge'), or when their word covers pushing and opening PRs but not mergin"
+from = ["pstack"]
+
+[[playbook]]
+key = "babysit"
+title = "Babysit"
+does = "Use this when an open PR needs watching to green."
+from = ["pstack"]
+
+[[playbook]]
+key = "bug-fix"
+title = "Bug fix"
+does = "Use this when behaviour is wrong: a crash, a wrong value, a broken flow, a regression."
+from = ["pstack"]
 
 [[playbook]]
 key = "cleanup"
 title = "Cleanup"
-does = "The same behaviour in less, simpler code, against a pin."
-from = ["pstack", "control", "creation"]
+does = "Use this when the person asks to clean up, tidy, simplify or de-slop an area."
+from = ["pstack","control","creation","homeform","vision"]
 
 [[playbook]]
 key = "design"
 title = "Design"
-does = "How a surface looks, reads and handles: picture it, score it, decide in writing, fix in order, picture it again."
-from = ["foundation", "vision", "creation"]
+does = "For anything a person looks at or handles."
+from = ["foundation","vision","creation","homeform","metalform","impeccable","emil"]
 
 [[playbook]]
-key = "model"
-title = "Model"
-does = "Anything with geometry: say what it is, grade the numbers, predict, build, sweep, look, then the detail pass."
-from = ["airform", "vision", "creation"]
+key = "eval"
+title = "Eval"
+does = "Use this when a change to a skill, a prompt, a playbook or a model choice must be shown to make agents do better, not just argued."
+from = ["pstack"]
+
+[[playbook]]
+key = "feature"
+title = "Feature"
+does = "Use this when behaviour a person can see is added or changed."
+from = ["pstack","control","vision","foundation","creation"]
+
+[[playbook]]
+key = "hillclimb"
+title = "Hillclimb"
+does = "Use this for sustained, iterative improvement of one measurable thing against a target."
+from = ["pstack"]
 
 [[playbook]]
 key = "improve"
 title = "Improve"
-does = "One measured improvement per run: measure, pick the weakest thing, score before and after, teach the tools."
+does = "One run finds the weakest thing a person meets in the product, improves it with one of the other playbooks, proves the improvement, and writes down the score so the next run starts somewhere else."
 from = ["vision"]
+
+[[playbook]]
+key = "investigation"
+title = "Investigation"
+does = "Use this when the person asks how something works, why it is the way it is, or which of several options to take, and wants an answer rather than a change."
+from = ["pstack"]
+
+[[playbook]]
+key = "model"
+title = "Model"
+does = "For anything with geometry: a CAD part or assembly, a mechanism, a building or station twin, a 3D scene, an isometric figure, a drawing."
+from = ["airform","vision","creation"]
+
+[[playbook]]
+key = "multi-phase-plan"
+title = "Multi-phase plan"
+does = "Use this when the change needs more than one PR or phase and the person wants the plan before any build."
+from = ["pstack"]
+
+[[playbook]]
+key = "opening-a-pr"
+title = "Opening a PR"
+does = "Use this at the end of every other playbook that changes code, once the person's word covers it."
+from = ["pstack"]
+
+[[playbook]]
+key = "pause-safely"
+title = "Pause safely"
+does = "Use this only when the person says to pause or stop for now, or when the context is about to be compacted and the work must survive it."
+from = ["pstack"]
+
+[[playbook]]
+key = "perf-issue"
+title = "Perf issue"
+does = "Use this for a one-off performance fix: something is slow, janky, heavy or hot, and one change should bring it back."
+from = ["pstack"]
+
+[[playbook]]
+key = "prototype"
+title = "Prototype"
+does = "Use this when a decision can be settled by building something cheap and looking at it."
+from = ["pstack"]
+
+[[playbook]]
+key = "refactoring"
+title = "Refactoring"
+does = "Use this when one piece of code should take a different structure and keep its behaviour."
+from = ["pstack"]
+
+[[playbook]]
+key = "runtime-forensics"
+title = "Runtime forensics"
+does = "Use this when a live process misbehaves (it spins, leaks, stalls or glitches) and the cause must be found by instrumenting it while it runs."
+from = ["pstack"]
+
+[[playbook]]
+key = "session-pickup"
+title = "Session pickup"
+does = "Use this when you continue work another session or agent started."
+from = ["pstack"]
+
+[[playbook]]
+key = "shipping"
+title = "Shipping"
+does = "Use this when a stack of PRs (or one PR) is ready to land and the person has said to land it."
+from = ["pstack"]
+
+[[playbook]]
+key = "trace-forensics"
+title = "Trace forensics"
+does = "Use this when the capture already exists (a .cpuprofile, a .json.gz trace, a heap snapshot, a spindump, a crash dump, a performance trace someone attached) and the question is what it shows."
+from = ["pstack"]
+
+[[playbook]]
+key = "visual-parity"
+title = "Visual parity"
+does = "Use this when a surface must look exactly as it did, or exactly like another implementation."
+from = ["pstack"]
+
+[[playbook]]
+key = "worktree-cleanup"
+title = "Worktree cleanup"
+does = "Use this when the disk is filling or the worktree list has grown."
+from = ["pstack"]
+
+[[playbook]]
+key = "board"
+project = "foundation"
+title = "Board"
+does = "For putting work on Foundation's plan board (docs/plan.json) so another agent, in another session, can pick a card up and finish it without asking anyone."
+from = ["foundation"]
+
+[[playbook]]
+key = "host"
+project = "foundation"
+title = "Host"
+does = "For running one of the company's own apps (Creation, Control, Vision, the Data Room) inside a machine in a Foundation section, with its data out as tables and values sent back in."
+from = ["foundation"]
+
+[[playbook]]
+key = "swarm-stage"
+project = "foundation"
+title = "Swarm stage"
+does = "For the Foundation half of work the owner asks many agents to do at once."
+from = ["foundation"]
 
 # What each project's own history gave the skill. `kept` is a practice that produced its best work;
 # `cost` is a failure the skill now has a rule against. LESSONS.md has the evidence for each.
@@ -68,7 +215,31 @@ kept = ["A ledger of graded numbers", "Every control swept from 0 to 1", "Parts 
 cost = ["Checkpoint storms across parallel worktrees", "Twelve generations of one design", "Commits marked unreviewed"]
 
 [[origin]]
+project = "homeform"
+name = "HomeForm"
+kept = ["pstack vendored whole under its own rules", "A Claude Code name map for every pstack step", "The language in numbers, checked every pass", "Other models as fenced design seats", "The cleanup inventory as a rerunnable lever", "The playbook improved after every pass"]
+cost = ["A seat that stopped without a report", "A regression that was an idle stand-in"]
+
+[[origin]]
+project = "metalform"
+name = "MetalForm"
+kept = ["Cards only for objects you could pick up", "Every live number says its source and age", "Views never take the scroll", "A layout spec at three widths"]
+cost = []
+
+[[origin]]
 project = "pstack"
 name = "pstack (Lauren Tan, MIT)"
-kept = ["Go deep first, write less, prove it", "Named principles the playbooks cite", "The lead designs and reviews; subagents build from a brief"]
+kept = ["Go deep first, write less, prove it", "Every playbook, skill and principle, adapted", "The lead designs and reviews; workers build from a brief", "The guide and the shape of the introduction"]
+cost = []
+
+[[origin]]
+project = "impeccable"
+name = "impeccable (Paul Bakaus, Apache-2.0)"
+kept = ["Design craft by subject", "The critique rubric and the audit", "The tells of an interface made on defaults", "Reviewer roles as second eyes"]
+cost = []
+
+[[origin]]
+project = "emil"
+name = "Emil Kowalski's skills (MIT)"
+kept = ["When to animate and when not", "Easing, springs and choreography with recipes", "Gestures and interruption", "Motion review standards", "The details of feel"]
 cost = []

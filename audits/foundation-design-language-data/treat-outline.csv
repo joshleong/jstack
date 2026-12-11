@@ -1,0 +1,236 @@
+file,line,selector,prop,val
+apps/client/src/App.css,312,.sec-face-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,358,.section-name-input,outline,2px solid transparent
+apps/client/src/App.css,489,.slack-agents:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/App.css,639,".sec-tool.sec-agent:focus-visible, .section-tools .icon-btn.is-agent:focus-visible",outline,2px solid var(--color-agent)
+apps/client/src/App.css,807,.empty-action:has(.empty-action-cover:focus-visible),outline,2px solid var(--color-pulse)
+apps/client/src/App.css,811,.empty-action.is-agent:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/App.css,1489,".menu-item:focus-visible, .menu-iconbtn:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/App.css,1778,[data-menu-for],outline,1.5px solid var(--select)
+apps/client/src/App.css,1833,.sec-agents-chip:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/App.css,1856,.rich-text,outline,2px solid transparent
+apps/client/src/App.css,1933,.rich-text[data-menu-for],outline,1.5px solid var(--select)
+apps/client/src/App.css,2232,.rich-style,outline,2px solid transparent
+apps/client/src/App.css,2236,".rich-style:focus-visible, .rich-link-field:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/App.css,2257,.rich-link-field,outline,2px solid transparent
+apps/client/src/App.css,2273,.empty-inline:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,2728,.frame-engage:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,3026,.note-rendered .md-img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/App.css,3079,.md-img-load:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,3131,.note-cm .cm-editor.cm-focused,outline,2px solid transparent
+apps/client/src/App.css,3233,.frame-card.media-card:not(.is-clear) .media-body img.is-loaded,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/App.css,3429,.table-name-input,outline,2px solid transparent
+apps/client/src/App.css,3476,.sheet,outline,2px solid transparent
+apps/client/src/App.css,3481,.sheet:focus-visible:not(:has(.sel-ring)),outline,2px solid var(--color-pulse)
+apps/client/src/App.css,3703,.cell-editor,outline,2px solid transparent
+apps/client/src/App.css,3935,.cell-img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/App.css,4035,.lightbox img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/App.css,4100,.map-bind:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,4187,.map-search,outline,2px solid transparent
+apps/client/src/App.css,4343,.map-place-field,outline,2px solid transparent
+apps/client/src/App.css,4431,.map-body .maplibregl-canvas,outline,2px solid transparent
+apps/client/src/App.css,4434,.map-body .maplibregl-canvas:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,4462,.map-shield:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/App.css,5144,input.frame-title.frame-rename,outline,1px solid var(--color-pulse)
+apps/client/src/characters/council.css,275,.council-figure:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/characters/council.css,362,".council-bar-who:focus-visible, .council-bar-btn:focus-visible",outline,2px solid var(--color-agent)
+apps/client/src/characters/council.css,627,.council-ghost-add:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/characters/council.css,851,".council-say-btn:focus-visible, .council-tool:focus-visible, .council-talk-seat:focus-visible, .council-talk-open:focus-visible, .agent-info",outline,2px solid var(--color-agent)
+apps/client/src/characters/council.css,1360,button.run-card:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/characters/new-avatar.css,38,".new-avatar-field:focus-visible, .new-avatar-set:focus-visible, .new-avatar-opt:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/bell.css,120,.chat-bell-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/bell.css,292,.chat-preview .chat-preview-text:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/bell.css,322,.chat-preview-open:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,89,.chat-tabs .settings-tab:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,114,.chat-strip-search:has(input:focus-visible),outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,127,.chat-strip-search input:focus-visible,outline,2px solid transparent
+apps/client/src/chat/chat.css,147,.chat-strip-clear:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,249,".chat-side-fold:focus-visible, .chat-side-add:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,310,.chat-side-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,562,.chat-head-topic:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,582,.chat-head-topic-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,625,.chat-head-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,995,.chat-link-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1037,.chat-reaction:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1089,.chat-thread-summary:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1187,.chat-hoverbar > button:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1242,.chat-menu-item:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1330,.chat-pin-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1378,".chat-seg-btn:focus-visible, .chat-confirm-yes:focus-visible, .chat-confirm-no:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1434,.chat-edit textarea:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1469,.chat-place:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1598,.chat-picture:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1608,.chat-picture img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/chat.css,1686,.chat-icon-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1698,.chat-player video,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/chat.css,1732,.chat-preview:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1764,.chat-preview-img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/chat.css,1794,.chat-lightbox img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/chat.css,1839,.chat-compose:has(.chat-compose-field:focus-visible),outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1862,.chat-compose-field:focus-visible,outline,2px solid transparent
+apps/client/src/chat/chat.css,1908,".chat-tool:focus-visible, .chat-send:focus-visible, .chat-chip-x:focus-visible, .chat-jump:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,1994,.chat-chip-thumb:not(.is-file),outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/chat.css,2095,.chat-ac-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2295,".chat-browse-main:focus-visible, .chat-hit:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2441,.chat-field-input:focus-within,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2453,.chat-field-input input:focus-visible,outline,2px solid transparent
+apps/client/src/chat/chat.css,2486,.chat-people-field:has(input:focus-visible),outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2499,.chat-people-field input:focus-visible,outline,2px solid transparent
+apps/client/src/chat/chat.css,2525,.chat-people-chip button:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2554,.chat-people-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2586,.chat-switcher-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2614,.chat-switcher-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2781,.chat-cad-wait:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,2869,.chat-attach-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/chat.css,3042,.chat-side-iconize:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/emoji-picker.css,37,.chat-emoji-search:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/emoji-picker.css,78,.chat-emoji-cell:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/sidechats.css,174,.chat-unfold:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/agents.css,82,.cfa-row:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/chat/tabs/agents.css,331,".cfa-stop:focus-visible, .cfa-ghost:focus-visible, .cfa-link:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/history.css,215,.hist-job:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/huddles.css,67,.htab-search:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/huddles.css,102,".htab-where:focus-visible, .htab-back:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/huddles.css,140,.htab-row-main:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/huddles.css,221,.htab-recording video,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/chat/tabs/inbox.css,164,.inbox-portal:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/inbox.css,315,".inbox-connect input:focus-visible, .inbox-start input:focus-visible, .inbox-start textarea:focus-visible, .inbox-settings select:focus-visi",outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/inbox.css,342,".inbox-settings summary:focus-visible, .inbox-chip button:focus-visible, .inbox-seg button:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/slackguide.css,64,.inbox-inline-input:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/slackguide.css,84,".inbox-link:focus-visible, .fx-close:focus-visible, .fx-path:focus-visible, .fx-link-name:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/chat/tabs/slackguide.css,292,".fx-field input:focus-visible, .fx-body select:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/components/errorCard.css,51,.error-card-btn:focus-visible,outline,1px solid var(--color-bad)
+apps/client/src/components/image-view.css,64,.image-view :focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/components/media-card.css,155,".media-bar .rich-btn:focus-visible, .media-tray-thumb:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/components/media-card.css,225,.media-crop-box,outline,1.5px solid var(--color-over-room)
+apps/client/src/components/media-card.css,562,.media-take:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/components/progressive-image.css,51,.f-prog.is-sharp .f-prog-img.is-visible,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/components/section-tools.css,105,.sec-word:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/components/section-tools.css,129,.sec-foot-tool:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/components/section-tools.css,293,.tool-tile:focus-visible,outline,2px solid var(--select)
+apps/client/src/components/section-tools.css,410,.section-start-pick:focus-visible,outline,2px solid var(--select)
+apps/client/src/components/section-tools.css,527,.vm-choice:focus-visible,outline,2px solid var(--select)
+apps/client/src/components/sectionCrew.css,61,.crew-face:focus-visible,outline,"2px solid var(--crew, var(--color-agent))"
+apps/client/src/components/sectionCrew.css,503,.sa-starter:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/components/sectionCrew.css,686,.t3-ask-text,outline,2px solid transparent
+apps/client/src/components/sectionCrew.css,706,".t3-ask-model, .t3-field select, .t3-field input",outline,2px solid transparent
+apps/client/src/components/sectionCrew.css,711,".t3-field select:focus-visible, .t3-field input:focus-visible, .t3-ask-model:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/components/sectionCrew.css,991,".add-kind:focus-visible, .add-avatar:focus-visible, .add-way-head:focus-visible, .add-other:focus-visible, .add-index-item button:focus-visi",outline,2px solid var(--color-pulse)
+apps/client/src/components/stepper.css,28,.f-stepper:has(.f-stepper-value:focus-visible),outline,"2px solid color-mix(in srgb, var(--color-pulse) 28%, transparent)"
+apps/client/src/design/usability.css,129,.usability-focus-ring-sample,outline,2px solid var(--color-pulse)
+apps/client/src/neuron/neuron.css,102,.neuron :focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/neuron/neuron.css,256,.neuron-portrait,outline,1px solid var(--color-media-outline)
+apps/client/src/neuron/neuron.css,1370,.neuron-tap:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/neuron/neuron.css,1711,.neuron-place-map,outline,1px solid var(--color-line)
+apps/client/src/neuron/neuron.css,1879,.neuron-start-field:focus-visible,outline,2px solid transparent
+apps/client/src/neuron/neuron.css,2027,.neuron-prim-sheet,outline,1px solid var(--color-media-outline)
+apps/client/src/notes/blocks.css,165,.note-block-handle:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/notes/blocks.css,313,.side-pane .grid-note-where-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/notes/notes.css,45,".voice-play:focus-visible, .voice-wave:focus-visible, .voice-speed:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/panels/character.css,54,.char-view-still,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/character.css,76,.char-name:not(:read-only):focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/character.css,84,.char-name:read-only:focus-visible,outline,2px solid var(--color-line-strong)
+apps/client/src/panels/character.css,137,.char-mood:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/panels/character.css,213,".char-words[contenteditable="" ""]:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/panels/character.css,334,".char-thumb > img, .char-thumb > span",outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/character.css,371,.char-pick > img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/character.css,376,.char-pick:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/panels/chat-card.css,315,.chat-card-filter:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/chat-card.css,346,.chat-card-row:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/chat-card.css,457,"[data-chat-drop-zone].is-carry-target, [data-chat-drop-zone].is-hit-target",outline,2px solid var(--color-pulse)
+apps/client/src/panels/collection.css,145,.coll-pic > img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/factorytwin.css,148,.ftwin-cad a:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,266,.huddle-ctl:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,1182,.machine-desk-shield:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,1375,.machine-io-pick:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,1957,.machine-tool:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,2509,.machine-addr-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/live.css,3430,.machine-cluster-run input:not([type]):focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/local-vm.css,9,".vm-setup input:focus-visible, .vm-setup select:focus-visible, .vm-commands textarea:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/panels/local.css,84,.local-shot img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/pipeline.css,118,.pipe-tile-pic > img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/pipeline.css,230,".pipe-pics img, .pipe-pics span",outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/pipeline.css,262,.pipe-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/pipeline.css,309,".pipe-pick > img, .pipe-pick > span",outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/pipeline.css,314,.pipe-pick:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/panels/remote-desktop.css,29,.remote-signin input:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/replay.css,11,.rp-wrap,outline,2px solid transparent
+apps/client/src/panels/replay.css,14,.rp-wrap:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/replay.css,290,.rp-bar:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/replay.css,478,.rp-card.is-media img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/panels/replay.css,532,.rp-clock,outline,2px solid transparent
+apps/client/src/panels/replay.css,536,.rp-clock:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/uploader.css,287,.up-pic:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/panels/uploader.css,295,.up-pic > img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/privacy/privacy.css,53,.privacy-body a:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/rune/rune.css,14,.rune-canvas:focus:not(:focus-visible),outline,2px solid transparent
+apps/client/src/rune/rune.css,17,.rune-canvas:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/rune/rune.css,58,.rune-mark:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/rune/rune.css,118,.rune-option:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/server/server.css,55,".server-switch-pill:focus-visible, .server-switch-more:focus-visible, .server-note:focus-visible, .server-switch-kind:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/settings/release-page.css,131,".release-tile:focus-visible, .release-more:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings-space.css,65,.settings-strip-link:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings-space.css,181,".set-seg-btn:focus-visible, .set-pick:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,44,.settings-tab:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,141,.kb-chip:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,166,".kb-select:focus-visible, .kb-search:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,314,.kb-card-face:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,354,a.kb-card-issue:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,423,".kb-new-title:focus-visible, .kb-new-body:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,500,.kb-move select:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,621,.releases-item:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/settings/settings.css,725,.places-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/agentSetup.css,132,.setup-model:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/agentSetup.css,261,.setup-t3-agent:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/agentSetup.css,368,.setup-fed-field input,outline,2px solid transparent
+apps/client/src/shell/agentSetup.css,374,.setup-fed-field input:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/browser-tool.css,72,.btool-tab-main:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/browser-tool.css,108,.btool-tab-x:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/browser-tool.css,175,.btool-page:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/crew.css,159,.crew-guide-x:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/crew.css,335,.crew-row-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/crew.css,555,".level-back:focus-visible, .level-step:focus-visible, .level-make:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/shell/flow.css,291,.obj-slot.is-wire-target,outline,2px solid var(--color-pulse)
+apps/client/src/shell/guidecard.css,113,.guide-dismiss:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,29,.shell-main:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,71,.f-skip-link:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,198,.floor-edge:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,612,.pane-me-button:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,1308,.is-held,outline,1px dashed var(--color-line-strong)
+apps/client/src/shell/shell.css,1711,.flowform-again-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,2086,.presence-avatar.is-interactive:focus-visible,outline,2px solid var(--color-agent)
+apps/client/src/shell/shell.css,3794,.f-input:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,4421,.ring-card,outline,2px solid var(--color-agent)
+apps/client/src/shell/shell.css,4633,.stage-edit:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,4744,".stage-settings input:focus-visible, .stage-settings select:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,5337,.egress-switch:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,5890,.places-approve-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,6274,".tool-addr-field:focus-visible, .tool-filter:focus-visible",outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,6491,":is( .top-btn, .top-today, .tab-info, .tab-close, .pane-seg-btn, .pane-new, .pane-signout, .pane-eyebrow-act, .grid-caret, .space-move, .sea",outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,6507,":is( .tab-main, .pane-row, .tab-new-item, .search-row, .search-tile, .cmd-row, .activity-row, .s-step, .tool-log-head, .stage-checklist butt",outline,2px solid var(--color-pulse)
+apps/client/src/shell/shell.css,6512,":is(.hud-ask-send, .hud-agents .hud-icon, .hud-talk, .top-btn.is-agent):focus-visible",outline,2px solid var(--color-agent)
+apps/client/src/shell/spaces.css,50,.tab-rename,outline,1px solid var(--color-pulse)
+apps/client/src/shell/spaces.css,64,.pane-rename,outline,1px solid var(--color-pulse)
+apps/client/src/shell/spaces.css,263,.info-name:not([readonly]):focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/spaces.css,831,.pane-more-item:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/spaces.css,1234,.search-pane .search-field:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/shell/spaces.css,1335,.rail-btn:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/timeline/timeline.css,136,".tl-speeds, .tl-ranges",outline,1px solid var(--color-line-strong)
+apps/client/src/timeline/timeline.css,253,.tl-track,outline,2px solid transparent
+apps/client/src/timeline/timeline.css,256,.tl-track:focus-visible,outline,2px solid var(--color-pulse)
+apps/client/src/today/today.css,437,.today-row:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,520,.today-check:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,585,.today-add input:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,630,a.today-chip:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,899,.today .today-add input:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,957,.md-img,outline,"1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))"
+apps/client/src/today/today.css,982,".shiba-fold:focus-visible, .shiba-plan:focus-visible",outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,1140,.today-notices-act:focus-visible,outline,2px solid var(--color-over-room)
+apps/client/src/today/today.css,1228,.today-tab:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1328,.today-card-head:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1370,.today-app-tile:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1449,.today-app-pair > .today-app-open:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1547,.today-btn:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1680,.today-note-link:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/today/today.css,1713,.today-picker-row:focus-visible,outline,2px solid var(--color-frost)
+apps/client/src/trail/trail.css,274,.trail-node.is-contested,outline,"2px solid color-mix(in srgb, var(--color-warn) 70%, transparent)"

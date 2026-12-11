@@ -1,0 +1,55 @@
+file,line,selector,prop,val
+apps/client/src/App.css,35,body.resizing-h,cursor,cursor
+apps/client/src/App.css,39,body.resizing-v,cursor,cursor
+apps/client/src/App.css,72,.grid-viewport.wheeling .world *,pointer-events,pointer-events
+apps/client/src/App.css,267,body.is-connecting .section-card,--sec-rim,--sec-rim
+apps/client/src/App.css,964,.world.has-expanded .section-card:not(.expanded),opacity,opacity
+apps/client/src/App.css,1341,body.rewiring,cursor,cursor
+apps/client/src/App.css,2446,".grid-viewport.space-pan, .grid-viewport.space-pan *",cursor,cursor
+apps/client/src/App.css,2450,".grid-viewport.space-pan.panning, .grid-viewport.space-pan.panning *",cursor,cursor
+apps/client/src/App.css,2594,"body.is-connecting .frame-anchor.bar-rise > .frame-card > :is(.frame-header, .frame-tray)",visibility,visibility
+apps/client/src/App.css,2597,body.is-connecting .frame-card,--ring-top,--ring-top
+apps/client/src/App.css,2598,body.is-connecting .frame-card,--ring-bottom,--ring-bottom
+apps/client/src/App.css,2599,body.is-connecting .frame-card,--ring-x,--ring-x
+apps/client/src/App.css,3380,"body.is-connecting :is(.table-card, .map-card)",--ring-x,--ring-x
+apps/client/src/App.css,4773,.maplibregl-ctrl-attrib,font-size,font-size
+apps/client/src/App.css,5389,".frame-anchor.bar-rise:not(.is-folded, .dragging, .is-confirming) > .frame-card.note-card:not(.ctx-active, :focus-within) > .frame-header",visibility,visibility
+apps/client/src/App.css,5390,".frame-anchor.bar-rise:not(.is-folded, .dragging, .is-confirming) > .frame-card.note-card:not(.ctx-active, :focus-within) > .frame-header",translate,translate
+apps/client/src/App.css,5391,".frame-anchor.bar-rise:not(.is-folded, .dragging, .is-confirming) > .frame-card.note-card:not(.ctx-active, :focus-within) > .frame-header",clip-path,clip-path
+apps/client/src/App.css,5394,".frame-anchor.bar-rise:not(.is-folded, .dragging, .is-confirming) > .frame-card.note-card:not(.ctx-active, :focus-within)",--ring-top,--ring-top
+apps/client/src/App.css,5395,".frame-anchor.bar-rise:not(.is-folded, .dragging, .is-confirming) > .frame-card.note-card:not(.ctx-active, :focus-within)",--ring-x,--ring-x
+apps/client/src/characters/council.css,174,.section-card[data-council],z-index,z-index
+apps/client/src/chat/sidechats.css,136,"body.is-carrying-chat, body.is-carrying-chat *",cursor,cursor
+apps/client/src/components/media-card.css,441,.frame-anchor.bar-rise > .frame-card.media-card.has-pill,--ring-x,--ring-x
+apps/client/src/components/media-card.css,442,.frame-anchor.bar-rise > .frame-card.media-card.has-pill,--ring-top,--ring-top
+apps/client/src/components/media-card.css,443,.frame-anchor.bar-rise > .frame-card.media-card.has-pill,--ring-bottom,--ring-bottom
+apps/client/src/components/media-card.css,461,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,clip-path,clip-path
+apps/client/src/components/media-card.css,462,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,translate,translate
+apps/client/src/components/media-card.css,473,".frame-anchor.bar-rise:is(.is-hover, .dragging, .is-confirming, :focus-within, .bar-linger) > .frame-card.media-card.has-pill > .frame-header, .frame-anchor.bar-rise > .frame-card.media-card.has-pill:is(.ctx-active, .is-cropping) > .frame-header",translate,translate
+apps/client/src/components/media-card.css,480,.frame-anchor.bar-rise:hover > .frame-card.media-card.has-pill > .frame-header,translate,translate
+apps/client/src/neuron/neuron.css,1665,.neuron-term-screen .xterm-viewport,background,background
+apps/client/src/panels/collection.css,104,.coll-stack .coll-pic,aspect-ratio,aspect-ratio
+apps/client/src/panels/live.css,923,.machine-term .xterm-viewport,background,background
+apps/client/src/privacy/privacy.css,58,.privacy-updated,margin-top,margin-top
+apps/client/src/rune/rune.css,28,"[data-rune-a11y], [data-rune-a11y] *",pointer-events,pointer-events
+apps/client/src/rune/rune.css,38,"[data-rune-a11y], [data-rune-a11y] *",pointer-events,pointer-events
+apps/client/src/shell/phone.css,112,html[data-floor] .floor-pane,animation,animation
+apps/client/src/shell/shell.css,549,.f-dot.is-agent-dim,background,background
+apps/client/src/shell/shell.css,878,.session-warn,color,color
+apps/client/src/shell/shell.css,1249,"body.is-dragging-hit, body.is-dragging-hit *",cursor,cursor
+apps/client/src/shell/shell.css,1757,"[data-section-id].is-hit-target, [data-section-id].is-carry-target",box-shadow,box-shadow
+apps/client/src/shell/shell.css,1765,"body.is-carrying, body.is-carrying *",cursor,cursor
+apps/client/src/shell/shell.css,2152,"body.is-presenting .side-pane, body.is-presenting .hud, body.is-presenting .track-label, body.is-presenting .gutter, body.is-presenting .gutter-trace, body.is-presenting .add-btn, body.is-presenting .empty-cell",opacity,opacity
+apps/client/src/shell/shell.css,2153,"body.is-presenting .side-pane, body.is-presenting .hud, body.is-presenting .track-label, body.is-presenting .gutter, body.is-presenting .gutter-trace, body.is-presenting .add-btn, body.is-presenting .empty-cell",pointer-events,pointer-events
+apps/client/src/shell/shell.css,4462,.oncall-static,position,position
+apps/client/src/shell/shell.css,4463,.oncall-static,top,top
+apps/client/src/shell/shell.css,4464,.oncall-static,left,left
+apps/client/src/shell/shell.css,4583,.adapt-secondary,display,display
+apps/client/src/shell/shell.css,5204,"body.is-viewer .empty-cell-add, body.is-viewer .add-btn, body.is-viewer .section-tools, body.is-viewer .gutter-knob, body.is-viewer .gutter-trace, body.is-viewer .map-resize, body.is-viewer .frame-edge, body.is-viewer .frame-header .header-actions, body.is-viewer .frame-icon.is-remove, body.is-viewer .tab-new, body.is-viewer .pane-row.is-new",display,display
+apps/client/src/shell/shell.css,5983,".fs-able:fullscreen > .frame-body, .fs-able:fullscreen > .panel-body, .fs-able:fullscreen > .map-body-wrap",height,height
+apps/client/src/shell/shell.css,5989,".fs-able:fullscreen .panel-inner, .fs-able:fullscreen .media-host",width,width
+apps/client/src/shell/shell.css,5990,".fs-able:fullscreen .panel-inner, .fs-able:fullscreen .media-host",height,height
+apps/client/src/shell/shell.css,5994,".fs-able:fullscreen .media-host img, .fs-able:fullscreen .media-host video",width,width
+apps/client/src/shell/shell.css,5995,".fs-able:fullscreen .media-host img, .fs-able:fullscreen .media-host video",height,height
+apps/client/src/shell/shell.css,6243,.tool-term-screen .xterm-viewport,background,background
+apps/client/src/update/update.css,155,.update-card-glyph rect,animation,animation

@@ -1,0 +1,23 @@
+file,line,selector,width,height
+apps/client/src/App.css,1284,.nub,12px,12px
+apps/client/src/App.css,3867,.cell-check,16px,16px
+apps/client/src/App.css,4395,.map-place-pin,18px,18px
+apps/client/src/App.css,4719,.map-pin,18px,18px
+apps/client/src/characters/council.css,1599,.run-trace-step-btn,22px,22px
+apps/client/src/chat/chat.css,2030,.chat-chip-x,22px,22px
+apps/client/src/chat/chat.css,2513,.chat-people-chip button,18px,18px
+apps/client/src/components/sectionCrew.css,175,.sec-crew-btn,22px,22px
+apps/client/src/components/sectionCrew.css,1409,.add-way-radio,14px,14px
+apps/client/src/components/table-rules.css,79,.table-rules-swatch,12px,12px
+apps/client/src/neuron/neuron.css,1463,.neuron-node-close,22px,22px
+apps/client/src/notes/blocks.css,149,.note-block-handle,18px,22px
+apps/client/src/rune/rune.css,129,.rune-option-radio,14px,14px
+apps/client/src/shell/agentSetup.css,143,.setup-model-radio,14px,14px
+apps/client/src/shell/browser-tool.css,94,.btool-tab-x,18px,18px
+apps/client/src/shell/shell.css,326,.tab-close,20px,20px
+apps/client/src/shell/shell.css,1262,.clip-btn,22px,22px
+apps/client/src/shell/shell.css,1614,.clip-x,16px,16px
+apps/client/src/shell/shell.css,5322,.egress-knob,12px,12px
+apps/client/src/timeline/timeline.css,278,.tl-playhead-knob,9px,9px
+apps/client/src/timeline/timeline.css,667,".tl-section .tl-play, .tl-section .tl-close",22px,22px
+apps/client/src/today/today.css,509,.today-check,20px,20px

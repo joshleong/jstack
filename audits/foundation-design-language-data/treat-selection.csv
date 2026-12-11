@@ -1,0 +1,92 @@
+file,line,selector,prop,val
+apps/client/src/App.css,486,.slack-agents.is-on,border-color,"color-mix(in srgb, var(--color-agent) 40%, transparent)"
+apps/client/src/App.css,557,.sec-tool.sec-lay-opt.is-on,box-shadow,inset 0 0 0 1px var(--face-line)
+apps/client/src/App.css,1107,.gutter-trace.is-picked,box-shadow,0 0 0 var(--w) var(--select-soft)
+apps/client/src/App.css,3481,.sheet:focus-visible:not(:has(.sel-ring)),outline,2px solid var(--color-pulse)
+apps/client/src/App.css,3605,.sel-ring,border,2px solid var(--select)
+apps/client/src/App.css,3880,.cell-check.is-on,border-color,var(--ink)
+apps/client/src/App.css,4411,.map-place-pin.is-picked .pin-dot,box-shadow,0 0 0 2px var(--ink)
+apps/client/src/characters/council.css,1013,.council-talk-seat.is-on,box-shadow,inset 0 0 0 1px var(--color-agent)
+apps/client/src/characters/council.css,1200,.agent-info-other.is-on,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/characters/council.css,1474,.run-step.is-active .run-step-mark,box-shadow,"inset 0 0 0 2px var(--crew, var(--color-agent))"
+apps/client/src/characters/councilsession.css,49,.cs-role-pick.is-on,box-shadow,inset 0 0 0 1px var(--color-frost)
+apps/client/src/characters/new-avatar.css,52,.new-avatar-opt.is-on,border-color,var(--color-frost)
+apps/client/src/chat/chat.css,13,.top-today.top-chat.is-on,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/chat/chat.css,95,.chat-tabs .settings-tab.is-current,box-shadow,var(--shadow-sheet)
+apps/client/src/chat/chat.css,488,.chat-presence.is-on,box-shadow,0 0 0 2px var(--color-void)
+apps/client/src/chat/chat.css,1373,.chat-seg-btn.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/chat/tabs/inbox.css,405,.inbox-seg button.is-current,box-shadow,var(--shadow-sheet)
+apps/client/src/components/media-card.css,205,.media-tray-thumb.is-on,box-shadow,0 0 0 2px var(--color-pulse)
+apps/client/src/components/section-tools.css,146,.picked-bar,border-radius,var(--radius-pill)
+apps/client/src/components/sectionCrew.css,859,.agents-tab.is-on,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/components/sectionCrew.css,996,.add-kind.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1311,.add-avatar.is-on,border-color,var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1312,.add-avatar.is-on,box-shadow,0 0 0 2px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1392,.add-way.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1416,.add-way.is-on .add-way-radio,box-shadow,"inset 0 0 0 1.5px var(--color-pulse), inset 0 0 0 4px var(--color-raise), inset 0 0 0 8px var(--color-pulse)"
+apps/client/src/neuron/neuron.css,1528,".neuron-pane-tab[aria-selected="" ""]::after",border-radius,1px
+apps/client/src/notes/notes.css,245,.note-rec-kind.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/panels/character.css,132,.char-mood.is-on,border-color,var(--color-agent)
+apps/client/src/panels/character.css,384,.char-pick.is-on,border-color,var(--color-agent)
+apps/client/src/panels/character.css,385,.char-pick.is-on,box-shadow,0 0 0 1px var(--color-agent)
+apps/client/src/panels/huddlecall.css,41,.huddle-ctl.is-on,border-color,"color-mix(in srgb, var(--color-pulse) 40%, transparent)"
+apps/client/src/panels/live.css,88,.huddle-tab.is-on,box-shadow,0 1px 0 var(--color-line)
+apps/client/src/panels/live.css,846,.machine-chip.is-on,border-color,var(--color-pulse)
+apps/client/src/panels/live.css,847,.machine-chip.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/panels/live.css,1132,.machine-view-tab.is-on,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/panels/live.css,1831,.machine-distro.is-on,border-color,var(--color-pulse)
+apps/client/src/panels/live.css,1832,.machine-distro.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/panels/live.css,2519,.machine-addr-btn.is-share.is-on,border-color,var(--color-pulse)
+apps/client/src/panels/local-vm.css,30,.vm-tabs button[aria-selected=true],box-shadow,inset 0 -2px var(--color-pulse)
+apps/client/src/panels/pipeline.css,282,.pipe-form.is-on,border-color,var(--color-pulse)
+apps/client/src/panels/pipeline.css,322,.pipe-pick.is-on,border-color,var(--color-agent)
+apps/client/src/panels/pipeline.css,323,.pipe-pick.is-on,box-shadow,0 0 0 1px var(--color-agent)
+apps/client/src/panels/plancard.css,21,.pc.is-picked,box-shadow,inset 0 0 0 var(--ring-w) var(--ring-ink)
+apps/client/src/panels/plancard.css,300,.pc-mic.is-on,border-color,var(--color-bad)
+apps/client/src/panels/remote-desktop.css,5,.remote-peer.is-chosen,border-color,var(--color-pulse)
+apps/client/src/panels/remote-desktop.css,5,.remote-peer.is-chosen,box-shadow,0 0 0 1px var(--color-pulse) inset
+apps/client/src/panels/replay.css,362,.rp-speed.is-on,border-color,var(--color-line-strong)
+apps/client/src/panels/uploader.css,342,.up-chip.is-on,border-color,"color-mix(in srgb, var(--color-ok) 40%, transparent)"
+apps/client/src/rune/rune.css,111,.rune-option:hover:not(.is-current),border-color,var(--color-line-strong)
+apps/client/src/rune/rune.css,122,.rune-option.is-current,border-color,var(--color-pulse)
+apps/client/src/rune/rune.css,123,.rune-option.is-current,box-shadow,"0 0 0 1px var(--color-pulse), var(--shadow-sheet)"
+apps/client/src/rune/rune.css,136,.rune-option.is-current .rune-option-radio,border-color,var(--color-pulse)
+apps/client/src/settings/settings-space.css,187,.set-seg-btn.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/settings/settings.css,50,.settings-tab.is-current,box-shadow,var(--shadow-sheet)
+apps/client/src/settings/settings.css,146,.kb-chip.is-on,border-color,var(--color-line-strong)
+apps/client/src/settings/settings.css,148,.kb-chip.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/settings/settings.css,626,.releases-item.is-current,border-color,var(--color-line)
+apps/client/src/settings/settings.css,627,.releases-item.is-current,box-shadow,var(--shadow-sheet)
+apps/client/src/shell/agentSetup.css,140,.setup-model.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/agentSetup.css,149,.setup-model.is-on .setup-model-radio,box-shadow,"inset 0 0 0 1.5px var(--color-pulse), inset 0 0 0 4px var(--color-raise), inset 0 0 0 8px var(--color-pulse)"
+apps/client/src/shell/agentSetup.css,266,.setup-t3-agent.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/browser-tool.css,78,.btool-tab.is-on,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/shell/browser-tool.css,142,.btool-load.is-on::before,border-radius,var(--radius-pill)
+apps/client/src/shell/shell.css,308,.tab.is-current,box-shadow,inset 0 0 0 var(--ring-w) var(--ring-ink)
+apps/client/src/shell/shell.css,521,.pane-row.is-current,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,847,.plan-step.is-active .plan-box,border-color,var(--color-agent)
+apps/client/src/shell/shell.css,2018,.hud-search.is-on,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/shell.css,2947,.tray-look.is-on,box-shadow,inset 0 0 0 1px var(--line-strong)
+apps/client/src/shell/shell.css,3746,.present-slide.is-current,border-color,var(--color-pulse)
+apps/client/src/shell/shell.css,3747,.present-slide.is-current,box-shadow,var(--shadow-glass)
+apps/client/src/shell/shell.css,4778,.artifact.is-chosen,border-color,var(--color-pulse)
+apps/client/src/shell/shell.css,4779,.artifact.is-chosen,box-shadow,0 0 0 2px var(--color-pulse-dim)
+apps/client/src/shell/shell.css,5387,.hud-talk.is-on,box-shadow,"0 0 0 1.5px var(--color-agent), 0 0 0 6px var(--color-agent-dim)"
+apps/client/src/shell/spaces.css,170,.pane-seg-btn.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/shell/spaces.css,184,.space-row.is-current .space-open,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,416,.pane-place.is-current,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,504,.pane-today.is-current,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 60%, var(--color-line-strong)), var(--shadow-sheet)"
+apps/client/src/shell/spaces.css,704,.side-pane .pane-low-row .pane-place.is-current::before,box-shadow,inset 2px 0 0 var(--color-pulse)
+apps/client/src/shell/spaces.css,828,.pane-more-item.is-on .pane-more-glyph,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/spaces.css,914,".side-pane .space-row.is-current .space-open, .side-pane .pane-place.is-current",box-shadow,inset 2px 0 0 var(--color-pulse)
+apps/client/src/shell/spaces.css,950,.side-pane .pane-today.is-current,box-shadow,inset 2px 0 0 var(--color-agent)
+apps/client/src/shell/spaces.css,1050,.top-today.is-on,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 55%, var(--color-line-strong))"
+apps/client/src/shell/spaces.css,1196,.top-bar .tab.is-space.is-current,box-shadow,inset 0 0 0 var(--ring-w) var(--ring-ink)
+apps/client/src/timeline/timeline.css,158,".tl-speed.is-on, .tl-range.is-on",box-shadow,var(--shadow-sheet)
+apps/client/src/today/today.css,1243,".today-tab[aria-selected="" ""]::after",border-radius,var(--radius-pill)
+apps/client/src/trail/trail.css,102,.trail-seg.is-on,border-color,var(--color-line-strong)
+apps/client/src/trail/trail.css,103,.trail-seg.is-on,box-shadow,var(--shadow-sheet)
+apps/client/src/trail/trail.css,270,.trail-node.is-active,border-color,"color-mix(in srgb, var(--color-agent) 55%, var(--color-line))"
+apps/client/src/trail/trail.css,777,.trail-run.is-on,border-color,var(--crew)
+apps/client/src/trail/trail.css,778,.trail-run.is-on,box-shadow,"var(--shadow-lift), 0 0 0 3px color-mix(in srgb, var(--crew) 18%, transparent)"
+apps/client/src/trail/trail.css,938,.trail-run-plan .is-active i,border-color,var(--color-agent)

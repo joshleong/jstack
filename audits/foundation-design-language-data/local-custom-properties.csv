@@ -1,0 +1,56 @@
+prop,files,where
+--ring-bottom,2,apps/client/src/App.css apps/client/src/components/media-card.css
+--ring-top,2,apps/client/src/App.css apps/client/src/components/media-card.css
+--ring-x,2,apps/client/src/App.css apps/client/src/components/media-card.css
+--tray-h,2,apps/client/src/App.css apps/client/src/components/media-card.css
+--mark,2,apps/client/src/App.css apps/client/src/components/table-rules.css
+--figure-line,2,apps/client/src/chat/figure.css apps/client/src/chat/tabs/agents.css
+--bar-inset,2,apps/client/src/shell/phone.css apps/client/src/shell/shell.css
+--sec-head,1,apps/client/src/App.css
+--sec-foot,1,apps/client/src/App.css
+--sec-rim,1,apps/client/src/App.css
+--along,1,apps/client/src/App.css
+--dash-ink,1,apps/client/src/App.css
+--note-scale,1,apps/client/src/App.css
+--note-line,1,apps/client/src/App.css
+--radius-card,1,apps/client/src/App.css
+--pin,1,apps/client/src/App.css
+--rich-bar-h,1,apps/client/src/App.css
+--fig-h,1,apps/client/src/characters/council.css
+--fig-w,1,apps/client/src/characters/council.css
+--ghost-k,1,apps/client/src/characters/council.css
+--tool-accent,1,apps/client/src/components/section-tools.css
+--tone,1,apps/client/src/neuron/neuron.css
+--enter,1,apps/client/src/neuron/neuron.css
+--tap-w,1,apps/client/src/neuron/neuron.css
+--callout,1,apps/client/src/notes/blocks.css
+--notes-inset,1,apps/client/src/notes/blocks.css
+--chat-card-cut,1,apps/client/src/panels/chat-card.css
+--hero-k,1,apps/client/src/panels/live.css
+--tools-k,1,apps/client/src/panels/live.css
+--bar-k,1,apps/client/src/panels/live.css
+--access-k,1,apps/client/src/panels/live.css
+--io-k,1,apps/client/src/panels/live.css
+--cl-k,1,apps/client/src/panels/live.css
+--node-tone,1,apps/client/src/panels/node.css
+--review-tone,1,apps/client/src/panels/review.css
+--tool-tone,1,apps/client/src/panels/tool.css
+--guide-tone,1,apps/client/src/shell/guidecard.css
+--guide-beat,1,apps/client/src/shell/guidecard.css
+--carrier,1,apps/client/src/shell/shell.css
+--pipe-opacity,1,apps/client/src/shell/shell.css
+--ascii-color,1,apps/client/src/shell/shell.css
+--ascii-glow,1,apps/client/src/shell/shell.css
+--trail-tone,1,apps/client/src/shell/trailmarks.css
+--color-frost,1,apps/client/src/today/today.css
+--color-mist,1,apps/client/src/today/today.css
+--color-dim,1,apps/client/src/today/today.css
+--color-moss,1,apps/client/src/today/today.css
+--color-panel,1,apps/client/src/today/today.css
+--color-raise,1,apps/client/src/today/today.css
+--color-line,1,apps/client/src/today/today.css
+--color-line-strong,1,apps/client/src/today/today.css
+--color-pulse,1,apps/client/src/today/today.css
+--color-pulse-dim,1,apps/client/src/today/today.css
+--ink,1,apps/client/src/today/today.css
+--ink-soft,1,apps/client/src/today/today.css

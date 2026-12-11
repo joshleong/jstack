@@ -1,0 +1,161 @@
+# Raw values in component CSS (apps/client/src/**/*.css and packages/ui/src except tokens.css)
+css files 72, tsx files 254, declarations scanned 29111
+
+## important: 54
+worst files: apps/client/src/App.css 19; apps/client/src/shell/shell.css 18; apps/client/src/components/media-card.css 7; apps/client/src/rune/rune.css 2; apps/client/src/characters/council.css 1; apps/client/src/chat/sidechats.css 1; apps/client/src/neuron/neuron.css 1; apps/client/src/panels/collection.css 1
+commonest values: cursor x8; pointer-events x4; --ring-x x4; translate x4; background x4; --ring-top x3; height x3; opacity x2; visibility x2; --ring-bottom x2; clip-path x2; animation x2; display x2; width x2; --sec-rim x1; font-size x1
+distinct values: 24
+
+## z-index: 239
+worst files: apps/client/src/App.css 61; apps/client/src/shell/shell.css 34; apps/client/src/neuron/neuron.css 17; apps/client/src/characters/council.css 11; apps/client/src/components/media-card.css 11; apps/client/src/chat/chat.css 9; apps/client/src/sheets/sheet.css 9; apps/client/src/shell/spaces.css 8
+commonest values: 3 x26; 1 x20; 2 x20; 60 x14; 5 x13; 6 x13; 4 x12; 0 x12; -1 x9; 30 x9; 7 x7; auto x7; 70 x6; 40 x5; 20 x5; 35 x4
+distinct values: 54
+
+## shadow: 367
+worst files: apps/client/src/shell/shell.css 53; apps/client/src/App.css 38; apps/client/src/chat/chat.css 33; apps/client/src/characters/council.css 28; apps/client/src/components/sectionCrew.css 21; apps/client/src/shell/spaces.css 21; apps/client/src/characters/agentpane.css 17; apps/client/src/panels/live.css 12
+commonest values: inset 0 0 0 1px var(--color-line) x46; 0 0 0 1px var(--color-line) x30; inset 0 0 0 1px var(--color-line-strong) x18; inset 0 0 0 2px var(--color-pulse) x10; inset 0 0 0 1px var(--color-pulse) x10; var(--shadow-sheet),
+    0 0 0 1px var(--color-line) x8; var(--shadow-sheet), 0 0 0 1px var(--color-line) x8; 0 0 0 3px var(--color-pulse-dim) x7; var(--shadow-lift),
+    0 0 0 1px var(--color-line) x6; 0 0 0 1px var(--color-line-strong) x5; 0 0 0 2px var(--color-pulse-dim) x4; 0 0 0 1px var(--color-pulse) x4; 0 0 0 1px var(--color-line),
+    var(--shadow-lift) x4; 0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent) x4; inset 0 0 0 1px var(--face-line) x3; var(--shadow-lift),
+    0 0 0 1px var(--color-line-strong) x3
+distinct values: 179
+
+## duration: 253
+worst files: apps/client/src/App.css 76; apps/client/src/shell/shell.css 29; apps/client/src/neuron/neuron.css 24; apps/client/src/characters/council.css 18; apps/client/src/trail/trail.css 13; apps/client/src/components/media-card.css 12; apps/client/src/components/text-view.css 7; apps/client/src/components/sectionCrew.css 6
+commonest values: 0s x35; 140ms x29; 1.6s x17; 1.2s x14; 2.4s x12; 55ms x10; 0.5s x8; 1.1s x8; 0.42s x8; 0.3s x7; 1.8s x6; 1.4s x6; 700ms x5; 520ms x5; 90ms x4; 0.2s x3
+distinct values: 65
+
+## space-raw: 977
+worst files: apps/client/src/panels/live.css 192; apps/client/src/App.css 185; apps/client/src/shell/shell.css 124; apps/client/src/panels/local-vm.css 39; apps/client/src/panels/replay.css 34; apps/client/src/panels/local.css 33; apps/client/src/timeline/timeline.css 31; apps/client/src/notes/blocks.css 30
+commonest values: 2 x169; 6 x134; 8 x110; 4 x97; 3 x63; 12 x54; 10 x53; 1 x52; 5 x44; 7 x31; 16 x27; 14 x25; 9 x12; 18 x12; 24 x11; 13 x8
+distinct values: 48
+
+## space-offscale: 450
+worst files: apps/client/src/App.css 106; apps/client/src/panels/live.css 99; apps/client/src/shell/shell.css 65; apps/client/src/shell/flow.css 22; apps/client/src/panels/replay.css 15; apps/client/src/notes/blocks.css 14; apps/client/src/neuron/neuron.css 12; apps/client/src/timeline/timeline.css 12
+commonest values: 6 x134; 3 x63; 10 x53; 5 x44; 7 x31; 14 x25; 9 x12; 18 x12; 13 x8; 20 x6; 22 x6; 56 x6; 52 x6; 60 x4; 80 x3; 48 x3
+distinct values: 39
+
+## easing: 51
+worst files: apps/client/src/App.css 18; apps/client/src/shell/shell.css 10; apps/client/src/trail/trail.css 4; apps/client/src/today/today.css 3; apps/client/src/components/text-view.css 2; apps/client/src/shell/flow.css 2; apps/client/src/shell/spaces.css 2; apps/client/src/characters/agentpane.css 1
+commonest values: linear x32; ease x11; ease-in-out x6; ease-out x2
+distinct values: 4
+
+## font-size-raw: 147
+worst files: apps/client/src/App.css 38; apps/client/src/panels/live.css 26; apps/client/src/shell/shell.css 19; apps/client/src/characters/agentpane.css 18; apps/client/src/components/sectionCrew.css 10; apps/client/src/chat/chat.css 4; apps/client/src/components/text-view.css 4; apps/client/src/notes/notepage.css 4
+commonest values: 12 x17; 20 x17; 10 x16; 16 x14; 18 x11; 13 x10; 11.5 x9; 13.5 x8; 15 x7; 12.5 x6; 14 x5; 11 x5; 9 x5; 22 x4; 9.5 x2; 8 x2
+distinct values: 24
+
+## weight: 1337
+worst files: apps/client/src/shell/shell.css 153; apps/client/src/panels/live.css 150; apps/client/src/chat/chat.css 121; apps/client/src/App.css 75; apps/client/src/components/sectionCrew.css 66; apps/client/src/today/today.css 50; apps/client/src/characters/council.css 48; apps/client/src/neuron/neuron.css 47
+commonest values: 600 x522; 400 x417; 500 x330; 700 x62; 300 x6
+distinct values: 5
+
+## font-size-offscale: 78
+worst files: apps/client/src/App.css 19; apps/client/src/panels/live.css 16; apps/client/src/shell/shell.css 16; apps/client/src/characters/agentpane.css 10; apps/client/src/shell/spaces.css 3; apps/client/src/chat/chat.css 2; apps/client/src/neuron/neuron.css 2; apps/client/src/notes/notepage.css 2
+commonest values: 10 x16; 18 x11; 11.5 x9; 13.5 x8; 15 x7; 12.5 x6; 9 x5; 22 x4; 9.5 x2; 8 x2; 26 x2; 16.5 x1; 17 x1; 72 x1; 52 x1; 10.5 x1
+distinct values: 17
+
+## blur: 21
+worst files: apps/client/src/panels/plancard.css 4; apps/client/src/components/progressive-image.css 3; apps/client/src/App.css 2; apps/client/src/panels/replay.css 2; apps/client/src/timeline/timeline.css 2; apps/client/src/today/today.css 2; apps/client/src/characters/council.css 1; apps/client/src/components/table-rules.css 1
+commonest values:  x8; 8px x5; 16px x2; 22px x2; 10px x1; 3px x1; 24px x1; 4px x1
+distinct values: 8
+
+## radius: 40
+worst files: apps/client/src/App.css 15; apps/client/src/neuron/neuron.css 4; apps/client/src/sheets/sheet.css 3; apps/client/src/notes/notes.css 2; apps/client/src/panels/live.css 2; apps/client/src/panels/replay.css 2; apps/client/src/settings/release-page.css 2; apps/client/src/shell/shell.css 2
+commonest values: 2px x21; 4px x12; 1px x7
+distinct values: 3
+
+## colour-named: 2
+worst files: apps/client/src/App.css 1; apps/client/src/shell/shell.css 1
+commonest values: black x1; white x1
+distinct values: 2
+
+## colour: 8
+worst files: apps/client/src/shell/shell.css 7; apps/client/src/App.css 1
+commonest values: rgb( x2; #fff x2; #34a853 x1; #e8a33d x1; #dfe7f5 x1; #9fb2d4 x1
+distinct values: 6
+
+## raw box-shadows that are only rings (0 0 0 Npx: an edge drawn as a shadow): 263 of 367; ring widths: 1px x174; 2px x45; 1.5px x27; 3px x12; 4px x7; 8px x5; 6px x5; 5px x4; 7px x2; 1.25px x1; 12px x1; 2.5px x1
+
+## tokens defined in tokens.css: 123
+never used outside tokens.css: 5: --color-carrier-grab(used inside tokens.css), --color-face-line(used inside tokens.css), --color-crew-3, --color-crew-4, --color-crew-5
+
+## custom properties declared in component CSS (not tokens.css): 55 distinct
+
+## var() names used but declared in no CSS file (set from script, or typos): 48
+--w x7, --dash x8, --wire-tone x50, --h x7, --view-scale x3, --peer x11, --color-crew- x22, --crew x91, --p x12, --text-18 x1, --arrive-step x12, --council-scale x8, --fig-ar x5, --i x30, --font-mono x6, --council-shift x2, --grab-x x7, --grab-y x7, --lean x12, --viz- x7, --floor-l x2, --floor-t x4, --floor-r x4, --floor-b x2, --tilt x2, --- x6, --text-px x5, --fx-pad x5, --n x2, --radius- x1, --color- x3, --screen-ar x4, --fan x4, --keyboard-fit x4, --need x3, --col-w x2, --view-h x2, --depth x21, --gp-ratio x3, --machine-ring x4, --inv-scale x4, --tl-foot x4, --pane-w x2, --age x2, --today-w x2, --dot-k x3, --dot-x x2, --dot-y x2
+
+## colour, shadow and glass tokens in the root block: 53; with no night value and no token inside (same in both rooms): 10
+--color-over-room: #fff
+--color-room-shade: #14110c
+--color-highlight: rgb(255 255 255 / 0.6)
+--shadow-sheet: 0 4px 12px -6px rgb(15 18 22 / 0.12), 0 1px 0 0 rgb(15 18 22 / 0.05)
+--shadow-lift: 0 1px 0 rgb(255 255 255 / 0.6) inset, 0 1px 0 rgb(32 30 25 / 0.06), 0 14px 28px -12px rgb(
+--shadow-glass: inset 0 1px 0 rgb(255 255 255 / 0.38), 0 14px 40px -18px rgb(0 0 0 / 0.5)
+--shadow-pane: inset 0 1px 0 rgb(255 255 255 / 0.3), 0 24px 50px -20px rgb(0 0 0 / 0.5)
+--glass-blur: blur(18px) saturate(1.4)
+--glass-blur-thin: blur(1.5px)
+--ring-w: 1px
+
+## border: 652 declarations, 121 distinct prop:value, in 63 files
+commonest: {border: 1px solid var(--color-line)} x184; {border-bottom: 1px solid var(--color-line)} x69; {border-top: 1px solid var(--color-line)} x67; {border: 1px solid var(--color-line-strong)} x45; {border: 1px solid var(--line)} x27; {border: 1px solid var(--line-strong)} x23; {border: 1px dashed var(--color-line-strong)} x17; {border: 1px solid var(--glass-edge)} x13; {border-left: 1px solid var(--color-line)} x12; {border: 1px solid transparent} x11; {border-bottom: 1px solid var(--line)} x10; {border-right: 1px solid var(--color-line)} x10; {border-top: 1px solid var(--line)} x6; {border: 1px solid var(--color-pulse)} x6
+files: apps/client/src/App.css 81; apps/client/src/shell/shell.css 69; apps/client/src/neuron/neuron.css 40; apps/client/src/panels/live.css 40; apps/client/src/chat/chat.css 28; apps/client/src/sheets/sheet.css 24; apps/client/src/trail/trail.css 18; apps/client/src/chat/tabs/slackguide.css 16; apps/client/src/timeline/timeline.css 16; apps/client/src/shell/spaces.css 15
+
+## hover: 561 declarations, 147 distinct prop:value, in 57 files
+commonest: {color: var(--color-frost)} x90; {opacity: 1} x48; {background: var(--color-pulse-dim)} x30; {border-color: var(--color-line-strong)} x27; {color: var(--color-pulse)} x22; {background: color-mix(in srgb, var(--color-frost) 6%, transparent)} x18; {color: var(--ink)} x16; {background: var(--color-raise)} x16; {background: color-mix(in srgb, var(--color-frost) 7%, transparent)} x16; {text-decoration: underline} x16; {transition-delay: 0s} x12; {background: color-mix(in srgb, var(--color-frost) 8%, transparent)} x11; {background: color-mix(in srgb, var(--color-frost) 5%, transparent)} x10; {background: var(--color-panel)} x10
+files: apps/client/src/App.css 152; apps/client/src/shell/shell.css 81; apps/client/src/chat/chat.css 41; apps/client/src/shell/spaces.css 29; apps/client/src/today/today.css 29; apps/client/src/components/sectionCrew.css 17; apps/client/src/panels/live.css 17; apps/client/src/characters/council.css 16; apps/client/src/neuron/neuron.css 13; apps/client/src/components/section-tools.css 12
+
+## focus: 461 declarations, 56 distinct prop:value, in 57 files
+commonest: {outline: 2px solid var(--color-pulse)} x136; {outline-offset: 2px} x83; {outline-offset: 1px} x38; {outline-offset: -2px} x35; {border-color: var(--color-pulse)} x30; {outline: none} x17; {outline: 2px solid var(--color-agent)} x16; {outline-offset: -1px} x16; {outline: 2px solid var(--color-frost)} x8; {outline: 2px solid var(--color-over-room)} x7; {outline: 2px solid transparent} x6; {box-shadow: none} x4; {border-color: var(--select)} x4; {box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent)} x4
+files: apps/client/src/chat/chat.css 75; apps/client/src/shell/shell.css 48; apps/client/src/App.css 43; apps/client/src/today/today.css 37; apps/client/src/panels/live.css 25; apps/client/src/settings/settings.css 21; apps/client/src/characters/council.css 14; apps/client/src/shell/spaces.css 12; apps/client/src/components/section-tools.css 10; apps/client/src/panels/character.css 10
+
+## outline: 235 declarations, 19 distinct prop:value, in 50 files
+commonest: {outline: 2px solid var(--color-pulse)} x139; {outline: 2px solid transparent} x23; {outline: 1px solid var(--color-media-outline, color-mix(in srgb, var(--color-frost) 10%, transparent))} x22; {outline: 2px solid var(--color-agent)} x17; {outline: 2px solid var(--color-frost)} x8; {outline: 2px solid var(--color-over-room)} x7; {outline: 1px solid var(--color-pulse)} x3; {outline: 2px solid var(--select)} x3; {outline: 1.5px solid var(--select)} x2; {outline: 1px solid var(--color-media-outline)} x2; {outline: 1px solid var(--color-bad)} x1; {outline: 1.5px solid var(--color-over-room)} x1; {outline: 2px solid var(--crew, var(--color-agent))} x1; {outline: 2px solid color-mix(in srgb, var(--color-pulse) 28%, transparent)} x1
+files: apps/client/src/chat/chat.css 42; apps/client/src/App.css 33; apps/client/src/shell/shell.css 17; apps/client/src/today/today.css 15; apps/client/src/settings/settings.css 9; apps/client/src/panels/character.css 8; apps/client/src/components/sectionCrew.css 6; apps/client/src/neuron/neuron.css 6; apps/client/src/panels/live.css 6; apps/client/src/panels/replay.css 6
+
+## selection: 91 declarations, 46 distinct prop:value, in 30 files
+commonest: {box-shadow: var(--shadow-sheet)} x11; {border-color: var(--color-pulse)} x10; {box-shadow: inset 0 0 0 1px var(--color-pulse)} x7; {border-color: var(--color-agent)} x5; {box-shadow: 0 0 0 1px var(--color-line)} x4; {border-color: var(--color-line-strong)} x4; {box-shadow: var(--shadow-sheet), 0 0 0 1px var(--color-line)} x3; {border-radius: var(--radius-pill)} x3; {box-shadow: inset 0 0 0 var(--ring-w) var(--ring-ink)} x3; {box-shadow: 0 0 0 2px var(--color-pulse)} x2; {box-shadow: inset 0 0 0 1.5px var(--color-pulse), inset 0 0 0 4px var(--color-raise), inset 0 0 0 8px var(--color-pulse)} x2; {box-shadow: 0 0 0 1px var(--color-agent)} x2; {box-shadow: inset 2px 0 0 var(--color-pulse)} x2; {border-color: color-mix(in srgb, var(--color-agent) 40%, transparent)} x1
+files: apps/client/src/shell/shell.css 10; apps/client/src/shell/spaces.css 10; apps/client/src/App.css 7; apps/client/src/panels/live.css 7; apps/client/src/components/sectionCrew.css 6; apps/client/src/trail/trail.css 6; apps/client/src/settings/settings.css 5; apps/client/src/chat/chat.css 4; apps/client/src/rune/rune.css 4; apps/client/src/characters/council.css 3
+
+## scrollbar: 32 declarations, 15 distinct prop:value, in 15 files
+commonest: {scrollbar-width: none} x10; {scrollbar-width: thin} x6; {display: none} x3; {background: transparent} x2; {scrollbar-gutter: stable} x1; {width: 8px} x1; {height: 8px} x1; {border: solid transparent} x1; {border-width: 5px 1px 1px 5px} x1; {border-radius: 0} x1; {background-color: transparent} x1; {background-clip: content-box} x1; {background-color: color-mix(in srgb, var(--color-frost) 28%, transparent)} x1; {scrollbar-color: transparent transparent} x1
+files: apps/client/src/shell/spaces.css 13; apps/client/src/today/today.css 4; apps/client/src/panels/pipeline.css 2; apps/client/src/settings/settings-space.css 2; apps/client/src/App.css 1; apps/client/src/characters/council.css 1; apps/client/src/chat/chat.css 1; apps/client/src/components/media-card.css 1; apps/client/src/neuron/neuron.css 1; apps/client/src/panels/collection.css 1
+
+hover rules (distinct file+selector): 387, gated in @media (hover: hover): 118
+properties a hover changes: background x165; color x160; border-color x58; opacity x51; box-shadow x17; text-decoration x16; transform x15; transition-delay x12; translate x11; visibility x6; clip-path x6; z-index x6; pointer-events x5; rotate x4
+
+selection ring weights: 1px x28; 2px x12; 1.5px x3; var(--ring-w) x3; 3px x1
+focus ring weights: 2px x315; 1px x59; 3px x8; 1.5px x5; 4px x1
+border weights: 1px x570; 2px x40; 1.5px x25; 3px x8; 2.5px x2; var(--ring-w) x1; 7px x1
+outline weights: 2px x201; 1px x31; 1.5px x3
+
+menu-like classes ending in menu/popover/dropdown: 15 in 9 files: sec-menu context-menu rich-more-menu pointer-demo-menu colhead-menu chat-menu sec-has-menu vm-menu text-fx-menu cardmenu-demo-menu top-more-menu tab-new-menu pane-more-menu tab-more-menu design-today-menu
+
+button-like classes ending in btn/button/pill: 57 in 38 files
+sec-face-btn icon-btn add-btn rich-btn rich-kind-btn confirm-btn float-btn note-md-btn note-bare-btn map-places-btn pin-btn f-pill room-pill agent-composer-btn council-bar-btn council-say-btn council-talk-who-btn run-trace-step-btn top-btn chat-head-btn chat-link-btn chat-seg-btn chat-icon-btn error-card-btn has-pill frame-it-btn sec-crew-btn pane-seg-btn f-stepper-btn neuron-crumb-btn grid-note-where-btn hdock-head-btn hhead-btn machine-hero-button machine-addr-btn machine-access-btn machine-cluster-btn local-pill node-btn ftool-pill server-switch-pill history-pill set-seg-btn sheet-open-btn crew-row-btn tab-pill hud-ask-pill pane-me-button win-btn clip-btn flowform-again-btn login-btn offline-pill upload-btn frame-engage-pill rail-btn today-btn
+
+button classes with a declared look: 100; distinct heights: var(--touch-min) x11; 28px x9; 26px x6; 24px x6; 22px x6; 30px x4; 20px x3; 36px x2; 32px x1; 2.5em x1; calc(36px * var(--hero-k)) x1; calc(34px * var(--bar-k)) x1; calc(32px * var(--access-k)) x1; calc(32px * var(--cl-k)) x1; 100% x1; var(--h-pill) x1; 40px x1; 18px x1
+distinct button radii: var(--radius-pill) x26; var(--radius-card) x5; var(--radius-paper) x5; 50% x2; 0 x1; var(--radius-pane) x1
+
+card/tile/panel rules drawing a full chrome (background+radius+border or shadow): 59; distinct (radius|border|shadow) combos: 41
+
+possible press targets declared under 24x24 px (selector names a control; excludes pointer:coarse blocks): 22 in 13 files; worst: apps/client/src/App.css 4; apps/client/src/shell/shell.css 4; apps/client/src/chat/chat.css 2; apps/client/src/components/sectionCrew.css 2; apps/client/src/timeline/timeline.css 2; apps/client/src/characters/council.css 1; apps/client/src/components/table-rules.css 1; apps/client/src/neuron/neuron.css 1
+sizes: 22pxx22px x6; 18pxx18px x4; 12pxx12px x3; 14pxx14px x3; 16pxx16px x2; 20pxx20px x2; 18pxx22px x1; 9pxx9px x1
+
+declarations inside @media (pointer: coarse): 76 in 1 files
+
+## motion
+CSS files with a transition or animation: 46; CSS files with their own prefers-reduced-motion block: 33 (tokens.css's global block collapses every CSS duration to 1 ms)
+infinite CSS animations: 80 in 28 files; stopped by a reduced-motion rule naming one of their classes: 47; under the global rule alone an infinite animation keeps cycling, at 1 ms a cycle, because the global block sets no iteration count
+token adoption (declarations naming a token of the family / declarations writing a raw number): spacing 2421/794; radius 964/36; font-size 1555/209; shadow 193/359; duration 218/151; z-index 0/232;
+script files that animate (requestAnimationFrame, motion/react, element.animate): 86; of them, naming reduced motion themselves: 15
+## theme-specific rules in component CSS
+selectors naming .is-night, .f-night or [data-theme]: 10 rules, 18 declarations in 3 files; worst: apps/client/src/shell/shell.css 12; apps/client/src/characters/council.css 4; apps/client/src/shell/spaces.css 2
+## TSX
+inline style={...}: 630 in 139 files; worst: apps/client/src/design/DesignPage.tsx 175; apps/client/src/design/SheetSpecimen.tsx 17; apps/client/src/design/CardChromeDemo.tsx 14; apps/client/src/design/SectionLinesDemo.tsx 12; apps/client/src/panels/ReplayView.tsx 12; apps/client/src/components/GridViewport.tsx 11; apps/client/src/sheets/SheetPage.tsx 11; apps/client/src/trail/TrailGrid.tsx 11
+numeric sizes written in inline style objects (fontSize/padding/margin/gap/radius/width/height/insets as numbers): 295
+title= attributes (the checklist asks for data-tip): 332 in 97 files; worst: apps/client/src/design/DesignPage.tsx 88; apps/client/src/shell/AddAgent.tsx 13; apps/client/src/chat/tabs/Agents.tsx 10; apps/client/src/panels/PanelView.tsx 8; apps/client/src/shell/SessionView.tsx 8; apps/client/src/panels/ChatCardView.tsx 8
+native <select>: 35 in 24 files; type="range": 0; zIndex numbers in TSX: 6
+data-tip= attributes: 536
+## z-index
+declarations 239, distinct values 54: 3 x26; 1 x20; 2 x20; 60 x14; 5 x13; 6 x13; 4 x12; 0 x12; -1 x9; 30 x9; 7 x7; auto x7; 70 x6; 40 x5; 20 x5; 35 x4; 9 x4; 80 x4; 8 x3; 900 x3; 200 x2; 100 x2; 10 x2; 36 x2; 90 x2; 12 x2; 1000 x2; 62 x2; 71 x2; 54 x1; 201 x1; 45 !important x1; 110 x1; 202 x1; 63 x1; calc(10 - var(--i)) x1; 905 x1; 61 x1; 32 x1; 69 x1; 42 x1; 41 x1; 1100 x1; 45 x1; 920 x1; 960 x1; 950 x1; 50 x1; 55 x1; 120 x1; -2 x1; 119 x1; 75 x1; 910 x1

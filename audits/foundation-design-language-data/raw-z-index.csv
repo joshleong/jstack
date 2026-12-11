@@ -1,0 +1,240 @@
+file,line,selector,prop,val
+apps/client/src/App.css,91,.world,z-index,1
+apps/client/src/App.css,131,.section-card::after,z-index,5
+apps/client/src/App.css,139,.section-card.section-dragging,z-index,40
+apps/client/src/App.css,169,.section-header,z-index,3
+apps/client/src/App.css,195,.section-card.is-chrome-open > .section-header,z-index,4
+apps/client/src/App.css,205,.section-head,z-index,3
+apps/client/src/App.css,939,.section-more,z-index,2
+apps/client/src/App.css,951,.section-card.expanded,z-index,8
+apps/client/src/App.css,979,.gutter,z-index,7
+apps/client/src/App.css,1006,.gutter-knob,z-index,5
+apps/client/src/App.css,1086,.gutter-trace,z-index,6
+apps/client/src/App.css,1129,.grid-frame,z-index,0
+apps/client/src/App.css,1136,".grid-line-v, .grid-line-h",z-index,0
+apps/client/src/App.css,1162,.track-label,z-index,0
+apps/client/src/App.css,1184,.empty-cell,z-index,0
+apps/client/src/App.css,1242,.cell-drop-highlight,z-index,35
+apps/client/src/App.css,1271,.wire-layer,z-index,-1
+apps/client/src/App.css,1274,.wire-layer.is-lifted,z-index,54
+apps/client/src/App.css,1294,.nub,z-index,7
+apps/client/src/App.css,1384,.menu-backdrop,z-index,200
+apps/client/src/App.css,1389,.context-menu,z-index,201
+apps/client/src/App.css,1767,.menu-bloom,z-index,200
+apps/client/src/App.css,1901,.frame-card > .rich-bar-slot.is-under,z-index,5
+apps/client/src/App.css,2015,.rich-more-menu,z-index,8
+apps/client/src/App.css,2077,.rich-kinds,z-index,70
+apps/client/src/App.css,2261,.empty-inline,z-index,1
+apps/client/src/App.css,2330,.confirm-pop,z-index,20
+apps/client/src/App.css,2457,.frame-header,z-index,4
+apps/client/src/App.css,2575,.frame-anchor.bar-rise > .frame-card::before,z-index,-1
+apps/client/src/App.css,2625,".frame-anchor.bar-rise:is(:hover, .is-hover, :focus-within, .dragging, .is-confirming, .bar-linger)",z-index,3
+apps/client/src/App.css,2634,.frame-tray,z-index,4
+apps/client/src/App.css,2677,.frame-card::after,z-index,6
+apps/client/src/App.css,2713,".section-body:has(> .section-content > .obj-slot > .frame-anchor.bar-rise:is(:hover, .is-hover, :focus-within, .dragging, .is-confirming, .bar-linger)), .section-body:has(> .section-content > .obj-slot > .frame-anchor > .frame-card.is-writing-bar)",z-index,4
+apps/client/src/App.css,2717,".section-card:not(.expanded, .section-dragging):has(> .section-body > .section-content > .obj-slot > .frame-anchor:is(.has-tray:hover, .has-tray.bar-linger)), .section-card:not(.expanded, .section-dragging):has(> .section-body > .section-content > .obj-slot > .frame-anchor > .frame-card.is-writing-bar)",z-index,6
+apps/client/src/App.css,2813,.context-menu.is-specimen,z-index,auto
+apps/client/src/App.css,2843,.chrome-icons .frame-card,z-index,1
+apps/client/src/App.css,2855,.frame-corner,z-index,4
+apps/client/src/App.css,3338,":is(.table-anchor:not(.is-pinned), .map-anchor) .table-header::before",z-index,-1
+apps/client/src/App.css,3355,":is(.table-anchor:not(.is-pinned) > .table-card, .map-anchor > .map-card)::before",z-index,-1
+apps/client/src/App.css,3603,.sel-ring,z-index,1
+apps/client/src/App.css,3705,.cell-editor,z-index,3
+apps/client/src/App.css,3729,.add-btn,z-index,4
+apps/client/src/App.css,4006,.lightbox,z-index,100
+apps/client/src/App.css,4132,.map-tray,z-index,6
+apps/client/src/App.css,4239,.map-drawer,z-index,7
+apps/client/src/App.css,4442,.map-shield,z-index,5
+apps/client/src/App.css,4501,.map-resize,z-index,6
+apps/client/src/App.css,4522,.frame-edge,z-index,5
+apps/client/src/App.css,4553,.frame-edge.is-sw,z-index,6
+apps/client/src/App.css,4615,".frame-card:has(> .rich-bar-slot.is-under) > :is(.frame-edge.is-s, .frame-edge.is-sw, .map-resize)",z-index,7
+apps/client/src/App.css,4633,.scroll-hint,z-index,5
+apps/client/src/App.css,4820,.note-writers,z-index,1
+apps/client/src/App.css,4873,.pinned-slot,z-index,0
+apps/client/src/App.css,4876,.section-content,z-index,1
+apps/client/src/App.css,5109,.yt-swap,z-index,5
+apps/client/src/App.css,5285,".table-anchor.is-sized .sheet :is(.colhead, .corner)",z-index,2
+apps/client/src/App.css,5290,".table-anchor.is-sized .sheet :is(.rownum, .corner)",z-index,2
+apps/client/src/App.css,5293,.table-anchor.is-sized .sheet .corner,z-index,3
+apps/client/src/App.css,5325,".obj-slot[data-float] > :is(.frame-anchor, .table-anchor, .map-anchor)",z-index,1
+apps/client/src/App.css,5328,".obj-slot[data-free] > :is(.frame-anchor, .table-anchor, .map-anchor)",z-index,2
+apps/client/src/App.css,5334,.section-head:has(.sec-layout.is-out),z-index,6
+apps/client/src/backend/backend.css,73,.tbi-pane,z-index,40
+apps/client/src/backend/backend.css,114,.gate-screen,z-index,900
+apps/client/src/backend/backend.css,232,.room-state,z-index,5
+apps/client/src/backend/backend.css,267,.room-pill,z-index,30
+apps/client/src/characters/council.css,157,.council-place,z-index,60
+apps/client/src/characters/council.css,165,.council-place.is-section,z-index,7
+apps/client/src/characters/council.css,174,.section-card[data-council],z-index,45 !important
+apps/client/src/characters/council.css,205,.council-stage,z-index,2
+apps/client/src/characters/council.css,306,.council-head,z-index,8
+apps/client/src/characters/council.css,335,.council-seat.is-saying .council-head,z-index,10
+apps/client/src/characters/council.css,532,.council-bar-wrap.is-saying,z-index,9
+apps/client/src/characters/council.css,598,.council-ghosts,z-index,0
+apps/client/src/characters/council.css,732,.council-card-slot,z-index,7
+apps/client/src/characters/council.css,873,.council-tools,z-index,6
+apps/client/src/characters/council.css,949,.council-tools-say,z-index,9
+apps/client/src/chat/bell.css,47,.chat-bell-anchor,z-index,900
+apps/client/src/chat/chat.css,31,.chatform,z-index,36
+apps/client/src/chat/chat.css,1145,.chat-hoverbar,z-index,3
+apps/client/src/chat/chat.css,1204,".chat-menu, .chat-pop",z-index,20
+apps/client/src/chat/chat.css,1772,.chat-lightbox,z-index,90
+apps/client/src/chat/chat.css,2061,.chat-ac,z-index,10
+apps/client/src/chat/chat.css,2209,.chat-jump,z-index,4
+apps/client/src/chat/chat.css,2374,.chat-modal-scrim,z-index,80
+apps/client/src/chat/chat.css,2663,.chat-tab-chat .chat-thread,z-index,12
+apps/client/src/chat/chat.css,2823,.chat-attach-from,z-index,30
+apps/client/src/chat/emoji-picker.css,5,.chat-emoji-picker,z-index,30
+apps/client/src/chat/emoji-picker.css,19,.chat-emoji-picker.is-on-page,z-index,70
+apps/client/src/chat/ping.css,4,.ping-pick,z-index,80
+apps/client/src/chat/sidechats.css,75,.chat-pin-gap::before,z-index,2
+apps/client/src/chat/sidechats.css,192,.held.chat-demo-held,z-index,auto
+apps/client/src/chat/tabs/slackguide.css,105,.fx-veil,z-index,60
+apps/client/src/chat/tabs/slackguide.css,558,.fx-nudge,z-index,20
+apps/client/src/components/image-view.css,8,.image-view,z-index,110
+apps/client/src/components/media-card.css,38,.media-stack-edges,z-index,-1
+apps/client/src/components/media-card.css,44,.media-stack-edges i,z-index,1
+apps/client/src/components/media-card.css,52,.media-stack-edges i + i,z-index,0
+apps/client/src/components/media-card.css,57,.media-stack-count,z-index,2
+apps/client/src/components/media-card.css,82,.frame-anchor.is-stack-target .media-host::after,z-index,3
+apps/client/src/components/media-card.css,212,.media-crop-edit,z-index,2
+apps/client/src/components/media-card.css,330,.media-pile,z-index,-1
+apps/client/src/components/media-card.css,376,.media-peel,z-index,80
+apps/client/src/components/media-card.css,497,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header::before,z-index,-1
+apps/client/src/components/media-card.css,501,.frame-anchor.bar-rise:has(> .frame-card.media-card.has-pill.ctx-active),z-index,3
+apps/client/src/components/media-card.css,535,.media-take,z-index,3
+apps/client/src/components/section-tools.css,19,.section-foot,z-index,3
+apps/client/src/components/section-tools.css,140,.picked-bar,z-index,30
+apps/client/src/components/section-tools.css,190,.tool-sheet,z-index,60
+apps/client/src/components/section-tools.css,346,.tool-sheet.is-static,z-index,auto
+apps/client/src/components/sectionCrew.css,83,.sec-crew,z-index,6
+apps/client/src/components/sectionCrew.css,361,.sa-panel,z-index,60
+apps/client/src/components/table-rules.css,5,.table-rules,z-index,202
+apps/client/src/components/text-view.css,145,.text-fx-menu,z-index,1000
+apps/client/src/design/text-demo.css,33,.text-fx-menu.is-specimen,z-index,auto
+apps/client/src/neuron/neuron.css,17,.neuron,z-index,62
+apps/client/src/neuron/neuron.css,30,.neuron.is-inline,z-index,auto
+apps/client/src/neuron/neuron.css,135,.neuron-field,z-index,2
+apps/client/src/neuron/neuron.css,182,.neuron-column,z-index,1
+apps/client/src/neuron/neuron.css,344,.neuron-node.is-held,z-index,5
+apps/client/src/neuron/neuron.css,602,.neuron-roads,z-index,0
+apps/client/src/neuron/neuron.css,759,.neuron-callout,z-index,6
+apps/client/src/neuron/neuron.css,1197,.neuron-ghost,z-index,63
+apps/client/src/neuron/neuron.css,1215,.neuron-col-grip,z-index,4
+apps/client/src/neuron/neuron.css,1247,.neuron-links,z-index,0
+apps/client/src/neuron/neuron.css,1265,.neuron-column-in,z-index,1
+apps/client/src/neuron/neuron.css,1294,.neuron-core-card,z-index,1
+apps/client/src/neuron/neuron.css,1320,.neuron-taps,z-index,3
+apps/client/src/neuron/neuron.css,1418,.neuron-tapghost,z-index,70
+apps/client/src/neuron/neuron.css,1488,.neuron-pane-grip,z-index,2
+apps/client/src/neuron/neuron.css,1672,.neuron-place,z-index,20
+apps/client/src/neuron/neuron.css,1781,.neuron-place-ghost,z-index,71
+apps/client/src/notes/blocks.css,148,.note-block-handle,z-index,3
+apps/client/src/notes/blocks.css,168,.note-block-drop,z-index,3
+apps/client/src/notes/blocks.css,179,.note-slash,z-index,60
+apps/client/src/notes/notepage.css,6,.note-page,z-index,4
+apps/client/src/notes/notepage.css,83,.note-page-body .rich-bar-slot,z-index,5
+apps/client/src/notes/notes.css,193,.note-rec-anchor,z-index,60
+apps/client/src/panels/chat-card.css,23,.chat-card.is-in-use::after,z-index,3
+apps/client/src/panels/chat-card.css,152,.chat-card-main > .chat-thread,z-index,2
+apps/client/src/panels/chat-card.css,227,.chat-card-quiet,z-index,1
+apps/client/src/panels/collection.css,95,.coll-stack .coll-tile,z-index,calc(10 - var(--i))
+apps/client/src/panels/huddlecall.css,121,.huddle-pop,z-index,20
+apps/client/src/panels/huddlecall.css,179,.huddle-place,z-index,30
+apps/client/src/panels/live.css,446,.huddle-pip,z-index,60
+apps/client/src/panels/live.css,648,.slack-places,z-index,2
+apps/client/src/panels/live.css,983,".machine-term-wrap.has-keys::after, .machine-desk-ring",z-index,3
+apps/client/src/panels/live.css,1060,.machine-keys,z-index,2
+apps/client/src/panels/live.css,2536,.machine-share,z-index,30
+apps/client/src/panels/plancard.css,453,.pc-tell,z-index,60
+apps/client/src/panels/plancard.css,557,.pc-full,z-index,90
+apps/client/src/panels/remote-desktop.css,23,.remote-signin,z-index,3
+apps/client/src/panels/replay.css,506,.rp-cursor,z-index,3
+apps/client/src/panels/replay.css,651,.rp-banner,z-index,40
+apps/client/src/panels/replay.css,710,.rp-floating,z-index,40
+apps/client/src/panels/replay.css,813,.rp-rewind-hud,z-index,60
+apps/client/src/rune/rune.css,11,.rune-canvas,z-index,0
+apps/client/src/server/server.css,8,.server-switch-place,z-index,905
+apps/client/src/server/server.css,307,.server-switch-place.is-bar,z-index,auto
+apps/client/src/server/server.css,333,".is-bar .server-switch-lift, .is-bar .server-switch[data-still] .server-switch-panel",z-index,70
+apps/client/src/settings/settings-space.css,5,.settings-space,z-index,36
+apps/client/src/sheets/sheet.css,6,.sheet-page,z-index,4
+apps/client/src/sheets/sheet.css,185,.sheet-heads,z-index,4
+apps/client/src/sheets/sheet.css,205,.sheet-corner,z-index,5
+apps/client/src/sheets/sheet.css,220,.sheet-num,z-index,3
+apps/client/src/sheets/sheet.css,269,".sheet-range, .sheet-active, .sheet-reads",z-index,2
+apps/client/src/sheets/sheet.css,286,.sheet-editor,z-index,3
+apps/client/src/sheets/sheet.css,522,.design-channel-wires,z-index,-1
+apps/client/src/sheets/sheet.css,526,.design-channel-wires.is-lifted,z-index,5
+apps/client/src/sheets/sheet.css,543,.design-channel-card,z-index,1
+apps/client/src/shell/crew.css,8,.crew-layer,z-index,61
+apps/client/src/shell/crew.css,105,.crew-guide-slot,z-index,32
+apps/client/src/shell/crew.css,450,.card-maker,z-index,1
+apps/client/src/shell/flow.css,12,.port-card,z-index,1000
+apps/client/src/shell/flow.css,127,.flow-chips,z-index,69
+apps/client/src/shell/flow.css,233,.wire-bar,z-index,71
+apps/client/src/shell/phone.css,45,html[data-floor] .floor-pane,z-index,42
+apps/client/src/shell/phone.css,64,.sheet-scrim,z-index,41
+apps/client/src/shell/phone.css,186,"html[data-floor="" ""] .chat-tab-chat .chat-thread",z-index,12
+apps/client/src/shell/phone.css,228,"html[data-floor="" ""] .chat-strip-search:is(:focus-within, :has(input:not(:placeholder-shown)))",z-index,3
+apps/client/src/shell/phone.css,270,.chat-view-back,z-index,2
+apps/client/src/shell/shell.css,50,.f-skip-link,z-index,1100
+apps/client/src/shell/shell.css,114,.world-mask,z-index,1
+apps/client/src/shell/shell.css,131,.floor-pane,z-index,40
+apps/client/src/shell/shell.css,152,.floor-edge,z-index,2
+apps/client/src/shell/shell.css,206,.top-bar,z-index,45
+apps/client/src/shell/shell.css,381,.window-controls,z-index,920
+apps/client/src/shell/shell.css,640,.profile-card,z-index,30
+apps/client/src/shell/shell.css,1315,.held,z-index,960
+apps/client/src/shell/shell.css,1392,.held-count,z-index,1
+apps/client/src/shell/shell.css,1594,.clip-card:hover,z-index,1
+apps/client/src/shell/shell.css,1772,.carry-ghost,z-index,950
+apps/client/src/shell/shell.css,1837,.hud,z-index,30
+apps/client/src/shell/shell.css,1881,.hud-room,z-index,30
+apps/client/src/shell/shell.css,2027,.search-pane.search-pop,z-index,50
+apps/client/src/shell/shell.css,2163,.peer-cursors,z-index,60
+apps/client/src/shell/shell.css,2196,.port-layer,z-index,-1
+apps/client/src/shell/shell.css,2200,".port-layer.is-lifted, .port-layer.port-over",z-index,55
+apps/client/src/shell/shell.css,2384,.pipe-tip,z-index,70
+apps/client/src/shell/shell.css,2513,.port,z-index,7
+apps/client/src/shell/shell.css,2644,.port:has(.port-label.is-open),z-index,9
+apps/client/src/shell/shell.css,2648,.port:hover,z-index,9
+apps/client/src/shell/shell.css,3360,.cmd-scrim,z-index,100
+apps/client/src/shell/shell.css,3507,.repo-drawer,z-index,70
+apps/client/src/shell/shell.css,3645,.toast,z-index,120
+apps/client/src/shell/shell.css,3667,.present,z-index,80
+apps/client/src/shell/shell.css,3826,.login,z-index,900
+apps/client/src/shell/shell.css,3836,.login-paper,z-index,-2
+apps/client/src/shell/shell.css,4128,.design-chapter-head,z-index,3
+apps/client/src/shell/shell.css,4972,.hosted-app,z-index,2
+apps/client/src/shell/shell.css,5143,.floor-demo .floor-pane,z-index,3
+apps/client/src/shell/shell.css,5146,.floor-demo .top-bar,z-index,4
+apps/client/src/shell/shell.css,5513,.upload-tray-place,z-index,62
+apps/client/src/shell/shell.css,6070,.held.design-held,z-index,0
+apps/client/src/shell/shell.css,6531,.remote-nudge-slot,z-index,119
+apps/client/src/shell/spaces.css,83,.tab-new-menu,z-index,60
+apps/client/src/shell/spaces.css,214,.space-move-pick,z-index,5
+apps/client/src/shell/spaces.css,320,.page-canvas,z-index,35
+apps/client/src/shell/spaces.css,351,.session-history,z-index,6
+apps/client/src/shell/spaces.css,711,.side-pane .pane-low-row .server-switch-place,z-index,1
+apps/client/src/shell/spaces.css,740,.side-pane .pane-pick,z-index,60
+apps/client/src/shell/spaces.css,775,.pane-more-menu,z-index,60
+apps/client/src/shell/spaces.css,892,.side-pane .grid-caret,z-index,1
+apps/client/src/shell/trailmarks.css,10,.trail-marks,z-index,0
+apps/client/src/shell/trailmarks.css,103,.trail-tip,z-index,3
+apps/client/src/shell/trailmarks.css,182,.trail-note-open,z-index,3
+apps/client/src/shell/trailmarks.css,186,":is(.frame-anchor, .table-anchor):has(.trail-chip-wrap:hover, .trail-chip-wrap:focus-within, .trail-note.is-open)",z-index,3
+apps/client/src/shell/trailmarks.css,302,.trail-demo-path .trail-path,z-index,1
+apps/client/src/timeline/timeline.css,25,.tl-band,z-index,35
+apps/client/src/timeline/timeline.css,272,.tl-playhead,z-index,3
+apps/client/src/timeline/timeline.css,298,.tl-begins,z-index,2
+apps/client/src/timeline/timeline.css,325,.tl-marker,z-index,2
+apps/client/src/timeline/timeline.css,342,.tl-tip,z-index,6
+apps/client/src/timeline/timeline.css,633,.tl-section,z-index,6
+apps/client/src/timeline/timeline.css,763,.tl-banner,z-index,60
+apps/client/src/today/today.css,7,.today,z-index,35
+apps/client/src/today/today.css,844,.today-edge,z-index,2
+apps/client/src/trail/trail.css,11,.trail,z-index,75
+apps/client/src/trail/trail.css,25,.trail.is-specimen,z-index,auto
+apps/client/src/update/update.css,8,.update-shelf,z-index,910

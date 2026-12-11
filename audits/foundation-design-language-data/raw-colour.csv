@@ -1,0 +1,9 @@
+file,line,selector,prop,val
+apps/client/src/App.css,3992,.link-chip.drive .link-ico,color,#34a853
+apps/client/src/shell/shell.css,1168,.search-tile-name,background,rgb(
+apps/client/src/shell/shell.css,1169,.search-tile-name,color,#fff
+apps/client/src/shell/shell.css,2119,.orb-sun,background,#e8a33d
+apps/client/src/shell/shell.css,2120,.orb-sun,box-shadow,rgb(
+apps/client/src/shell/shell.css,2123,.orb-moon,background,#dfe7f5
+apps/client/src/shell/shell.css,2124,.orb-moon,box-shadow,#9fb2d4
+apps/client/src/shell/shell.css,2662,.live-frame iframe,background,#fff

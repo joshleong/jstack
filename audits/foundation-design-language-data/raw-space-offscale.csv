@@ -1,0 +1,451 @@
+file,line,selector,prop,val
+apps/client/src/App.css,167,.section-header,padding,10
+apps/client/src/App.css,335,.section-name,padding,3
+apps/client/src/App.css,335,.section-name,padding,6
+apps/client/src/App.css,357,.section-name-input,padding,3
+apps/client/src/App.css,357,.section-name-input,padding,6
+apps/client/src/App.css,374,.section-coords,padding,6
+apps/client/src/App.css,382,.section-count,padding,5
+apps/client/src/App.css,407,.slack-mark,gap,5
+apps/client/src/App.css,409,.slack-mark,padding,7
+apps/client/src/App.css,409,.slack-mark,padding,6
+apps/client/src/App.css,905,".section-more, .section-back",gap,6
+apps/client/src/App.css,1039,.gutter-col .gutter-knob::after,margin,4.5
+apps/client/src/App.css,1048,.gutter-row .gutter-knob::after,margin,4.5
+apps/client/src/App.css,1183,.empty-cell,gap,10
+apps/client/src/App.css,1204,.empty-cell-add,padding,7
+apps/client/src/App.css,1391,.context-menu,padding,6
+apps/client/src/App.css,1403,.menu-item,gap,9
+apps/client/src/App.css,1406,.menu-item,padding,10
+apps/client/src/App.css,1466,.menu-heading,padding,6
+apps/client/src/App.css,1466,.menu-heading,padding,10
+apps/client/src/App.css,1613,.menu-iconrow,padding-top,6
+apps/client/src/App.css,1732,.menu-scope,padding,6
+apps/client/src/App.css,1732,.menu-scope,padding,10
+apps/client/src/App.css,1732,.menu-scope,padding,7
+apps/client/src/App.css,1770,.menu-bloom,margin,17
+apps/client/src/App.css,1770,.menu-bloom,margin,17
+apps/client/src/App.css,1815,".sec-agents-chip, .sec-rest-open",gap,6
+apps/client/src/App.css,1842,.sec-rest-open,padding,6
+apps/client/src/App.css,1871,.frame-card:fullscreen .rich-text.is-writing,padding-bottom,60
+apps/client/src/App.css,2053,.rich-btn.rich-kind-btn,gap,5
+apps/client/src/App.css,2054,.rich-btn.rich-kind-btn,padding,6
+apps/client/src/App.css,2054,.rich-btn.rich-kind-btn,padding,5
+apps/client/src/App.css,2100,.rich-kind-row,padding,3
+apps/client/src/App.css,2100,.rich-kind-row,padding,3
+apps/client/src/App.css,2100,.rich-kind-row,padding,3
+apps/client/src/App.css,2147,.rich-kind-label.is-quote,padding-left,7
+apps/client/src/App.css,2168,.rich-sizes,margin-left,3
+apps/client/src/App.css,2220,.rich-sep,margin,3
+apps/client/src/App.css,2283,.add-section-right,margin-top,13
+apps/client/src/App.css,2289,.add-section-below,margin-left,13
+apps/client/src/App.css,2295,.add-section-left,margin-top,13
+apps/client/src/App.css,2301,.add-section-above,margin-left,13
+apps/client/src/App.css,2333,.confirm-pop,gap,10
+apps/client/src/App.css,2334,.confirm-pop,padding,10
+apps/client/src/App.css,2348,.confirm-btn,padding,5
+apps/client/src/App.css,2464,.frame-header,padding,6
+apps/client/src/App.css,2464,.frame-header,padding,6
+apps/client/src/App.css,2619,.bar-rise .frame-header .grip.mini,gap,3
+apps/client/src/App.css,2775,[data-cad-looks] .is-file-demo .chrome-demo,margin-bottom,104
+apps/client/src/App.css,2799,.pointer-demo-menu,padding,84
+apps/client/src/App.css,2859,.frame-corner,gap,6
+apps/client/src/App.css,2861,.frame-corner,margin-right,6
+apps/client/src/App.css,2926,.grip.mini,gap,2.5
+apps/client/src/App.css,2927,.grip.mini,padding,3
+apps/client/src/App.css,2978,.note-rendered,padding,14
+apps/client/src/App.css,2978,.note-rendered,padding,18
+apps/client/src/App.css,2989,.note-rendered h1,margin,6
+apps/client/src/App.css,2990,.note-rendered h2,margin,5
+apps/client/src/App.css,2991,.note-rendered h3,margin,6
+apps/client/src/App.css,2992,.note-rendered h4,margin,6
+apps/client/src/App.css,2994,".note-rendered ul, .note-rendered ol",margin,20
+apps/client/src/App.css,3001,.note-rendered code,padding,5
+apps/client/src/App.css,3007,.note-rendered pre,padding,10
+apps/client/src/App.css,3008,.note-rendered pre,margin,6
+apps/client/src/App.css,3020,.note-rendered blockquote,margin,6
+apps/client/src/App.css,3032,.note-rendered hr,margin,10
+apps/client/src/App.css,3081,.note-rendered .md-table,margin,6
+apps/client/src/App.css,3085,".note-rendered th, .note-rendered td",padding,3
+apps/client/src/App.css,3085,".note-rendered th, .note-rendered td",padding,7
+apps/client/src/App.css,3148,.note-cm .cm-editor .cm-content,padding,14
+apps/client/src/App.css,3148,.note-cm .cm-editor .cm-content,padding,14
+apps/client/src/App.css,3151,.note-cm .cm-editor .cm-line,padding,18
+apps/client/src/App.css,3159,.note-cm-waiting,padding,14
+apps/client/src/App.css,3159,.note-cm-waiting,padding,18
+apps/client/src/App.css,3159,.note-cm-waiting,padding,14
+apps/client/src/App.css,3320,.table-header,gap,10
+apps/client/src/App.css,3321,.table-header,padding,14
+apps/client/src/App.css,3321,.table-header,padding,10
+apps/client/src/App.css,3390,.grip,gap,3
+apps/client/src/App.css,3391,.grip,padding,6
+apps/client/src/App.css,3411,.table-name,padding,6
+apps/client/src/App.css,3428,.table-name-input,padding,3
+apps/client/src/App.css,3428,.table-name-input,padding,6
+apps/client/src/App.css,3698,.cell-editor,padding,10
+apps/client/src/App.css,3758,.add-col,margin-top,13
+apps/client/src/App.css,3764,.add-row,margin-left,13
+apps/client/src/App.css,3775,.cell.has-img,padding,3
+apps/client/src/App.css,3775,.cell.has-img,padding,6
+apps/client/src/App.css,3945,.link-chip,gap,6
+apps/client/src/App.css,3948,.link-chip,padding,10
+apps/client/src/App.css,3975,.file-chip .file-chip-ext,padding,5
+apps/client/src/App.css,4011,.lightbox,gap,14
+apps/client/src/App.css,4321,.map-place-address,padding-left,18
+apps/client/src/App.css,4333,.map-place-card,padding,18
+apps/client/src/App.css,4444,.map-shield,padding,14
+apps/client/src/App.css,4477,.map-shield-hint,padding,5
+apps/client/src/App.css,4636,.scroll-hint,margin-top,19
+apps/client/src/App.css,4640,.scroll-hint,gap,3
+apps/client/src/App.css,4661,.scroll-hint-key,padding,3
+apps/client/src/App.css,4803,.note-caret-name,padding,6
+apps/client/src/App.css,4828,.note-writer,gap,5
+apps/client/src/App.css,4889,.table-anchor.is-pinned .table-header,padding,14
+apps/client/src/App.css,4889,.table-anchor.is-pinned .table-header,padding,18
+apps/client/src/App.css,5075,.yt-play,margin,22
+apps/client/src/App.css,5075,.yt-play,margin,22
+apps/client/src/App.css,5307,.section-rest .sec-agents-chip,padding,5
+apps/client/src/characters/council.css,195,.council.is-inline,margin-top,200
+apps/client/src/characters/council.css,196,.council.is-inline,margin-bottom,96
+apps/client/src/characters/council.css,352,.council-bar-who,padding,6
+apps/client/src/characters/council.css,549,.council-bar-say.is-morph .council-say,padding-left,9
+apps/client/src/characters/council.css,607,.council-ghosts.is-peek,margin-left,190
+apps/client/src/characters/council.css,737,.council-card-slot,margin-right,14
+apps/client/src/characters/council.css,1002,.council-talk-seat,padding,3
+apps/client/src/characters/council.css,1435,.run-steps,gap,3
+apps/client/src/characters/council.css,1667,.run-trace-mark,margin-top,5
+apps/client/src/characters/councilsession.css,239,.cs-pips,gap,3
+apps/client/src/chat/bell.css,180,.chat-bell-dot,margin-top,3
+apps/client/src/chat/chat.css,407,.chat-count,padding,5
+apps/client/src/chat/chat.css,827,.chat-msg-gutter-time,padding-top,3
+apps/client/src/chat/chat.css,2211,.chat-jump,margin-left,80
+apps/client/src/chat/chat.css,2809,.chat-cad-actions .f-pill,gap,6
+apps/client/src/chat/chat.css,2850,.chat-attach-row,padding,6
+apps/client/src/chat/tabs/agents.css,108,.cfa-row-words,gap,3
+apps/client/src/chat/tabs/slackguide.css,160,.fx-dots,gap,6
+apps/client/src/components/media-card.css,63,.media-stack-count,padding,6
+apps/client/src/components/media-card.css,136,.media-bar .rich-btn.is-word,gap,6
+apps/client/src/components/progressive-image.css,239,.prog-demo-badge,gap,5
+apps/client/src/components/progressive-image.css,241,.prog-demo-badge,padding,7
+apps/client/src/components/section-tools.css,169,.sec-tool.sec-more,padding,5
+apps/client/src/components/section-tools.css,225,.tool-sheet-head,padding,6
+apps/client/src/components/section-tools.css,250,.tool-sheet-label,padding,6
+apps/client/src/components/section-tools.css,250,.tool-sheet-label,padding,6
+apps/client/src/components/section-tools.css,315,.tool-tile-words,gap,3
+apps/client/src/components/section-tools.css,322,.tool-tile-title,gap,6
+apps/client/src/components/section-tools.css,333,.tool-tile-title kbd,padding,5
+apps/client/src/components/section-tools.css,457,.section-start-desc,padding,6
+apps/client/src/components/section-tools.css,572,.vm-weight-tag,gap,3
+apps/client/src/components/section-tools.css,580,.vm-hosted-none,padding,6
+apps/client/src/components/sectionCrew.css,82,.sec-crew,margin-bottom,5
+apps/client/src/components/sectionCrew.css,147,.sec-crew-team,gap,5
+apps/client/src/components/sectionCrew.css,154,.sec-crew-team.is-together .crew-face + .crew-face,margin-left,5
+apps/client/src/components/sectionCrew.css,593,.t3-agent-words,gap,6
+apps/client/src/components/sectionCrew.css,791,.sec-crew-demo .oncall-cell,padding-top,60
+apps/client/src/components/sectionCrew.css,1372,.bg-task.is-working .bg-task-text b::before,margin-right,6
+apps/client/src/components/stepper.css,73,.f-stepper-read,gap,3
+apps/client/src/components/table-rules.css,96,.colhead-rules,gap,3
+apps/client/src/design/text-demo.css,9,.text-demo-stage,padding,48
+apps/client/src/neuron/neuron.css,210,.neuron-council .council.is-inline,margin-top,56
+apps/client/src/neuron/neuron.css,491,.neuron-tag,padding,6
+apps/client/src/neuron/neuron.css,553,".neuron-sample th, .neuron-sample td",padding,3
+apps/client/src/neuron/neuron.css,794,.neuron-callout-type,padding,5
+apps/client/src/neuron/neuron.css,870,.neuron-repo-kind,padding,6
+apps/client/src/neuron/neuron.css,900,.neuron-commits,gap,3
+apps/client/src/neuron/neuron.css,902,.neuron-commits,padding,14
+apps/client/src/neuron/neuron.css,1348,.neuron-tap,padding,7
+apps/client/src/neuron/neuron.css,1348,.neuron-tap,padding,7
+apps/client/src/neuron/neuron.css,1532,.neuron-pane-count,padding,5
+apps/client/src/neuron/neuron.css,1717,.neuron-place-sec,padding,6
+apps/client/src/neuron/neuron.css,1946,".neuron-prim th, .neuron-prim td",padding,3
+apps/client/src/notes/blocks.css,5,".note-rendered li[data-indent="" ""]",margin-left,20
+apps/client/src/notes/blocks.css,6,".note-rendered li[data-indent="" ""]",margin-left,40
+apps/client/src/notes/blocks.css,7,".note-rendered li[data-indent="" ""]",margin-left,60
+apps/client/src/notes/blocks.css,8,".note-rendered li[data-indent="" ""]",margin-left,80
+apps/client/src/notes/blocks.css,51,.note-rendered .md-callout,padding,36
+apps/client/src/notes/blocks.css,82,.note-rendered .md-toggle-head,padding-left,22
+apps/client/src/notes/blocks.css,100,.note-rendered .md-toggle-body,padding-left,22
+apps/client/src/notes/blocks.css,102,.note-rendered .md-toggle-body,margin-left,7
+apps/client/src/notes/blocks.css,113,".note-rendered .md-page, .note-rendered .md-embed",padding,6
+apps/client/src/notes/blocks.css,113,".note-rendered .md-page, .note-rendered .md-embed",padding,10
+apps/client/src/notes/blocks.css,197,.note-slash-item,padding,6
+apps/client/src/notes/blocks.css,247,.note-slash-md,padding,5
+apps/client/src/notes/blocks.css,260,.note-page-gone,padding,6
+apps/client/src/notes/blocks.css,260,.note-page-gone,padding,18
+apps/client/src/notes/notepage.css,15,.note-page-col,padding,96
+apps/client/src/notes/notepage.css,34,.note-page-crumb,padding,6
+apps/client/src/notes/notepage.css,39,.note-page-crumb + .note-page-crumb::before,margin-right,6
+apps/client/src/notes/notepage.css,51,.note-page-title,padding,18
+apps/client/src/notes/notepage.css,57,.note-page-body .note-rendered,padding,18
+apps/client/src/notes/notepage.css,65,.note-page-wait,padding,18
+apps/client/src/notes/notepage.css,68,.note-page-col,padding,80
+apps/client/src/notes/notes.css,233,.note-rec-kind,gap,6
+apps/client/src/notes/notes.css,327,.note-rec-clock,gap,6
+apps/client/src/panels/chat-card.css,228,.chat-card-quiet,padding,3
+apps/client/src/panels/collection.css,306,.coll-machine,gap,6
+apps/client/src/panels/collection.css,308,.coll-machine,padding,10
+apps/client/src/panels/factorytwin.css,35,.ftwin-sim,padding,7
+apps/client/src/panels/huddlecall.css,81,.huddle-agent-mark,padding,5
+apps/client/src/panels/live.css,23,.huddle-status,gap,6
+apps/client/src/panels/live.css,25,.huddle-status,padding,9
+apps/client/src/panels/live.css,25,.huddle-status,padding,7
+apps/client/src/panels/live.css,41,.huddle-rec,gap,5
+apps/client/src/panels/live.css,43,.huddle-rec,padding,6
+apps/client/src/panels/live.css,77,.huddle-tab,padding,10
+apps/client/src/panels/live.css,119,.huddle-tab,padding,7
+apps/client/src/panels/live.css,194,.huddle-captions,padding,6
+apps/client/src/panels/live.css,194,.huddle-captions,padding,10
+apps/client/src/panels/live.css,363,".huddle-say input, .slack-filter",padding,10
+apps/client/src/panels/live.css,451,.huddle-pip,padding,6
+apps/client/src/panels/live.css,626,.slack-compose textarea,padding,10
+apps/client/src/panels/live.css,638,.slack-actions .f-pill:not(.slack-send),padding,9
+apps/client/src/panels/live.css,688,.slack-place.is-card,padding-left,30
+apps/client/src/panels/live.css,725,.machine-state,gap,6
+apps/client/src/panels/live.css,727,.machine-state,padding,9
+apps/client/src/panels/live.css,727,.machine-state,padding,7
+apps/client/src/panels/live.css,934,".machine-watching, .machine-people",padding,7
+apps/client/src/panels/live.css,1085,.machine-keys-out,gap,3
+apps/client/src/panels/live.css,1121,.machine-view-tab,padding,9
+apps/client/src/panels/live.css,1298,.machine-io,gap,3
+apps/client/src/panels/live.css,1350,.machine-io-x,padding,3
+apps/client/src/panels/live.css,1768,.machine-hero-terms li,gap,5
+apps/client/src/panels/live.css,1813,.machine-distro,gap,3
+apps/client/src/panels/live.css,1854,.machine-distro-feats,gap,5
+apps/client/src/panels/live.css,1855,.machine-distro-feats,margin-top,3
+apps/client/src/panels/live.css,2089,.machine-hero-button,padding,20
+apps/client/src/panels/live.css,2243,.machine-title-row,gap,10
+apps/client/src/panels/live.css,2250,.machine-title-row .machine-state,padding,11
+apps/client/src/panels/live.css,2250,.machine-title-row .machine-state,padding,9
+apps/client/src/panels/live.css,2252,.machine-title-row .machine-state,gap,7
+apps/client/src/panels/live.css,2287,.machine-actions,gap,6
+apps/client/src/panels/live.css,2293,.machine-act,gap,6
+apps/client/src/panels/live.css,2295,.machine-act,padding,13
+apps/client/src/panels/live.css,2295,.machine-act,padding,10
+apps/client/src/panels/live.css,2366,.machine-nav-row .machine-view,padding,3
+apps/client/src/panels/live.css,2367,.machine-nav-row .machine-view,gap,3
+apps/client/src/panels/live.css,2372,.machine-nav-row .machine-view-tab,gap,6
+apps/client/src/panels/live.css,2374,.machine-nav-row .machine-view-tab,padding,10
+apps/client/src/panels/live.css,2396,.machine-nav-row .machine-view-tab,padding,10
+apps/client/src/panels/live.css,2433,.machine-address-port,padding,6
+apps/client/src/panels/live.css,2465,.machine-address-public,gap,5
+apps/client/src/panels/live.css,2483,.machine-addr-btn,gap,6
+apps/client/src/panels/live.css,2516,.machine-addr-btn.is-share,padding,10
+apps/client/src/panels/live.css,2556,.machine-share-head,padding,6
+apps/client/src/panels/live.css,2564,.machine-share-row,padding,10
+apps/client/src/panels/live.css,2591,.machine-share-words,gap,3
+apps/client/src/panels/live.css,2622,.machine-share-btns,gap,6
+apps/client/src/panels/live.css,2689,.machine-access-row,gap,14
+apps/client/src/panels/live.css,2690,.machine-access-row,padding,14
+apps/client/src/panels/live.css,2771,.machine-access-btn,padding,14
+apps/client/src/panels/live.css,2777,.machine-access-shares,gap,6
+apps/client/src/panels/live.css,2811,.machine-hub,gap,6
+apps/client/src/panels/live.css,2817,.machine-hub-field,gap,10
+apps/client/src/panels/live.css,2819,.machine-hub-field,padding,6
+apps/client/src/panels/live.css,2819,.machine-hub-field,padding,14
+apps/client/src/panels/live.css,2891,.machine-hub-repo,padding,10
+apps/client/src/panels/live.css,2942,.machine-hub-badge,padding,7
+apps/client/src/panels/live.css,2953,.machine-hub-nums,gap,3
+apps/client/src/panels/live.css,2963,.machine-hub-tags,gap,6
+apps/client/src/panels/live.css,2964,.machine-hub-tags,padding,10
+apps/client/src/panels/live.css,2964,.machine-hub-tags,padding,10
+apps/client/src/panels/live.css,2964,.machine-hub-tags,padding,56
+apps/client/src/panels/live.css,2967,.machine-hub-size,margin-left,6
+apps/client/src/panels/live.css,2986,.machine-ports-field,gap,10
+apps/client/src/panels/live.css,2988,.machine-ports-field,padding,14
+apps/client/src/panels/live.css,3035,".machine-io-head, .machine-fns-head",gap,6
+apps/client/src/panels/live.css,3043,".machine-io-title, .machine-fns-title",gap,6
+apps/client/src/panels/live.css,3066,.machine-fns,margin-top,10
+apps/client/src/panels/live.css,3078,.machine-fns-setup,padding,10
+apps/client/src/panels/live.css,3089,.machine-fns-none,padding,14
+apps/client/src/panels/live.css,3098,.machine-fn,gap,10
+apps/client/src/panels/live.css,3099,.machine-fn,padding,14
+apps/client/src/panels/live.css,3131,.machine-fn-words,gap,3
+apps/client/src/panels/live.css,3142,.machine-fn-kinds,gap,6
+apps/client/src/panels/live.css,3148,.machine-fn-kind,padding,5
+apps/client/src/panels/live.css,3148,.machine-fn-kind,padding,10
+apps/client/src/panels/live.css,3156,.machine-fn-wires,gap,6
+apps/client/src/panels/live.css,3157,.machine-fn-wires,padding-left,52
+apps/client/src/panels/live.css,3182,.machine-fn-foot,padding-left,52
+apps/client/src/panels/live.css,3186,.machine-fn-run,padding,14
+apps/client/src/panels/live.css,3192,.machine-fn-last,gap,7
+apps/client/src/panels/live.css,3202,.machine-fn-said,margin-left,52
+apps/client/src/panels/live.css,3203,.machine-fn-said,padding,10
+apps/client/src/panels/live.css,3211,.machine-fn-text,margin,52
+apps/client/src/panels/live.css,3216,.machine-fn-text,padding,10
+apps/client/src/panels/live.css,3230,.machine-hero-button svg,margin-right,6
+apps/client/src/panels/live.css,3241,.machine-cluster,gap,10
+apps/client/src/panels/live.css,3242,.machine-cluster,padding,14
+apps/client/src/panels/live.css,3282,.machine-cluster-btn,padding,13
+apps/client/src/panels/live.css,3284,.machine-cluster-btn,gap,6
+apps/client/src/panels/live.css,3287,.machine-cluster-err,padding,10
+apps/client/src/panels/live.css,3303,.machine-cluster-node,padding,10
+apps/client/src/panels/live.css,3324,.machine-cluster-role,padding,3
+apps/client/src/panels/live.css,3344,".machine-cluster-sys, .machine-cluster-keep",gap,6
+apps/client/src/panels/live.css,3372,.machine-cluster-pod,gap,10
+apps/client/src/panels/live.css,3373,.machine-cluster-pod,padding,10
+apps/client/src/panels/live.css,3411,.machine-cluster-run,gap,10
+apps/client/src/panels/live.css,3422,.machine-cluster-run input:not([type]),padding,10
+apps/client/src/panels/local.css,45,.local-pill,gap,6
+apps/client/src/panels/local.css,116,.local-server,gap,6
+apps/client/src/panels/local.css,174,.local-meta,margin,20
+apps/client/src/panels/local.css,186,.local-state,gap,6
+apps/client/src/panels/local.css,205,.local-steps,margin,20
+apps/client/src/panels/local.css,270,.local-recap,margin,20
+apps/client/src/panels/local.css,370,.sec-local-chip,gap,6
+apps/client/src/panels/replay.css,52,.rp-check,gap,6
+apps/client/src/panels/replay.css,169,.rp-name,gap,6
+apps/client/src/panels/replay.css,200,.rp-line,padding,6
+apps/client/src/panels/replay.css,220,.rp-line b,gap,6
+apps/client/src/panels/replay.css,343,.rp-thumb,margin-left,7
+apps/client/src/panels/replay.css,513,.rp-cursor span,padding,6
+apps/client/src/panels/replay.css,529,.rp-clock,gap,6
+apps/client/src/panels/replay.css,530,.rp-clock,padding,10
+apps/client/src/panels/replay.css,602,.rp-clock-now,padding,3
+apps/client/src/panels/replay.css,602,.rp-clock-now,padding,10
+apps/client/src/panels/replay.css,656,.rp-banner,padding,6
+apps/client/src/panels/replay.css,693,.rp-banner-now,gap,6
+apps/client/src/panels/replay.css,694,.rp-banner-now,padding,5
+apps/client/src/panels/replay.css,714,.rp-floating,gap,6
+apps/client/src/panels/replay.css,724,.rp-stage.is-small .rp-faces,gap,6
+apps/client/src/panels/system-cards.css,200,.gp-sec,gap,3
+apps/client/src/panels/system-cards.css,239,.gp-cards,gap,3
+apps/client/src/panels/system-cards.css,248,.gp-card,gap,3
+apps/client/src/panels/system-cards.css,249,.gp-card,padding,3
+apps/client/src/privacy/privacy.css,7,.privacy-page,padding,56
+apps/client/src/settings/release-page.css,148,.release-tile-count,padding,6
+apps/client/src/settings/release-page.css,505,.history-changes li.history-more,padding-left,18
+apps/client/src/settings/release-page.css,607,.history-row-body,padding,52
+apps/client/src/settings/settings-space.css,75,.settings-body,padding,48
+apps/client/src/settings/settings.css,10,.settings-page,padding,56
+apps/client/src/settings/settings.css,119,.kb-chip,gap,6
+apps/client/src/settings/settings.css,253,.kb-col-count,padding,6
+apps/client/src/settings/settings.css,638,.releases-running,padding,6
+apps/client/src/sheets/sheet.css,371,.sheet-chip,padding,3
+apps/client/src/shell/crew.css,45,.crew-tag,gap,3
+apps/client/src/shell/crew.css,49,.crew-name,padding,3
+apps/client/src/shell/crew.css,49,.crew-name,padding,3
+apps/client/src/shell/crew.css,49,.crew-name,padding,7
+apps/client/src/shell/crew.css,63,.crew-doing,padding,3
+apps/client/src/shell/crew.css,216,.talk-level,gap,3
+apps/client/src/shell/crew.css,414,.crew-demo-sheet,gap,6
+apps/client/src/shell/crew.css,414,.crew-demo-sheet,gap,10
+apps/client/src/shell/crew.css,424,.crew-demo-note,gap,6
+apps/client/src/shell/crew.css,454,.card-maker,padding,7
+apps/client/src/shell/flow.css,16,.port-card,gap,6
+apps/client/src/shell/flow.css,19,.port-card,padding,10
+apps/client/src/shell/flow.css,36,.port-card .port-label-head,gap,6
+apps/client/src/shell/flow.css,80,".flow-sample th, .flow-sample td",padding,6
+apps/client/src/shell/flow.css,142,.flow-chip > span,gap,6
+apps/client/src/shell/flow.css,144,.flow-chip > span,padding,3
+apps/client/src/shell/flow.css,144,.flow-chip > span,padding,9
+apps/client/src/shell/flow.css,144,.flow-chip > span,padding,3
+apps/client/src/shell/flow.css,144,.flow-chip > span,padding,7
+apps/client/src/shell/flow.css,236,.wire-bar,gap,6
+apps/client/src/shell/flow.css,239,.wire-bar,padding,10
+apps/client/src/shell/flow.css,252,.wire-bar-head,gap,6
+apps/client/src/shell/flow.css,264,.wire-bar-actions,gap,6
+apps/client/src/shell/flow.css,274,.wire-bar button,padding,6
+apps/client/src/shell/flow.css,274,.wire-bar button,padding,10
+apps/client/src/shell/flow.css,300,.table-feed,gap,6
+apps/client/src/shell/flow.css,301,.table-feed,padding,7
+apps/client/src/shell/flow.css,301,.table-feed,padding,10
+apps/client/src/shell/flow.css,310,.table-feed-say,gap,7
+apps/client/src/shell/flow.css,352,.table-feed-lens label,gap,6
+apps/client/src/shell/flow.css,368,.table-feed-lens input,padding,5
+apps/client/src/shell/flow.css,368,.table-feed-lens input,padding,7
+apps/client/src/shell/phone.css,345,.server-note,padding-block,15
+apps/client/src/shell/phone.css,346,.server-note,margin-block,15
+apps/client/src/shell/phone.css,398,.side-pane .pane-foot,padding-right,7
+apps/client/src/shell/shell.css,328,.tab-close,margin-right,5
+apps/client/src/shell/shell.css,372,.has-window-controls .top-bar,padding-right,138
+apps/client/src/shell/shell.css,436,".has-window-controls .settings-page, .has-window-controls .design-page, .has-window-controls .privacy-page",padding-top,56
+apps/client/src/shell/shell.css,528,.pane-row.is-session .f-dot,margin,5
+apps/client/src/shell/shell.css,889,.session-suggest .f-pill,padding,6
+apps/client/src/shell/shell.css,1038,.session-mic,gap,6
+apps/client/src/shell/shell.css,1099,.search-chip,gap,5
+apps/client/src/shell/shell.css,1100,.search-chip,padding,10
+apps/client/src/shell/shell.css,1167,.search-tile-name,padding,14
+apps/client/src/shell/shell.css,1167,.search-tile-name,padding,6
+apps/client/src/shell/shell.css,1167,.search-tile-name,padding,5
+apps/client/src/shell/shell.css,1376,.held-main,gap,3
+apps/client/src/shell/shell.css,1397,.held-count,padding,6
+apps/client/src/shell/shell.css,1528,.clip-n,padding,6
+apps/client/src/shell/shell.css,1672,.clip-all b,padding,6
+apps/client/src/shell/shell.css,1690,.flowform-room > .search-row,padding-right,34
+apps/client/src/shell/shell.css,1693,.flowform-room.has-refresh > .search-row,padding-right,60
+apps/client/src/shell/shell.css,1745,.flowform-room-files,margin,18
+apps/client/src/shell/shell.css,1859,.hud-search,padding,6
+apps/client/src/shell/shell.css,2060,.presence-stack,padding-left,6
+apps/client/src/shell/shell.css,2076,.presence-avatar,margin-left,6
+apps/client/src/shell/shell.css,2177,.peer-name,padding,3
+apps/client/src/shell/shell.css,2385,.pipe-tip,margin,14
+apps/client/src/shell/shell.css,2385,.pipe-tip,margin,14
+apps/client/src/shell/shell.css,2391,.pipe-tip,padding,10
+apps/client/src/shell/shell.css,2466,.icon-btn.panel-chip,padding,6
+apps/client/src/shell/shell.css,2569,.port-label,padding,7
+apps/client/src/shell/shell.css,2569,.port-label,padding,9
+apps/client/src/shell/shell.css,2579,.port-label-head,gap,6
+apps/client/src/shell/shell.css,2589,.port-link,gap,5
+apps/client/src/shell/shell.css,3022,.tray-looks .tray-look,padding,6
+apps/client/src/shell/shell.css,3116,.connector-status,gap,6
+apps/client/src/shell/shell.css,3118,.connector-status,padding,9
+apps/client/src/shell/shell.css,3118,.connector-status,padding,7
+apps/client/src/shell/shell.css,3273,.agent-body,padding,44
+apps/client/src/shell/shell.css,3526,.thinking-dots,gap,3
+apps/client/src/shell/shell.css,3583,.repo-commit,padding,6
+apps/client/src/shell/shell.css,3609,.activity-row,padding,6
+apps/client/src/shell/shell.css,3975,.design-page,padding,72
+apps/client/src/shell/shell.css,3975,.design-page,padding,120
+apps/client/src/shell/shell.css,4063,.design-nav-chapter,padding,7
+apps/client/src/shell/shell.css,4084,.design-nav-section,padding,5
+apps/client/src/shell/shell.css,4084,.design-nav-section,padding,5
+apps/client/src/shell/shell.css,4117,.design-main,padding,64
+apps/client/src/shell/shell.css,4117,.design-main,padding,160
+apps/client/src/shell/shell.css,4132,.design-chapter-head,margin,64
+apps/client/src/shell/shell.css,4133,.design-chapter-head,padding,64
+apps/client/src/shell/shell.css,4190,.has-window-controls .design-main,padding-top,56
+apps/client/src/shell/shell.css,4411,.effect-label,padding,3
+apps/client/src/shell/shell.css,4484,.frame-body.oncall-body,padding,44
+apps/client/src/shell/shell.css,4663,.stage-status,padding,9
+apps/client/src/shell/shell.css,4687,.stage-owner,padding,9
+apps/client/src/shell/shell.css,4805,.artifact-meta,padding,6
+apps/client/src/shell/shell.css,4805,.artifact-meta,padding,5
+apps/client/src/shell/shell.css,4861,.stage-checklist button,padding,3
+apps/client/src/shell/shell.css,4991,.section-app-glyph,margin-right,6
+apps/client/src/shell/shell.css,5037,".connector-live, .connector-provenance",padding,7
+apps/client/src/shell/shell.css,5054,.connector-live::before,margin-right,5
+apps/client/src/shell/shell.css,5072,.connector-strip,gap,5
+apps/client/src/shell/shell.css,5102,.connector-list,gap,3
+apps/client/src/shell/shell.css,5106,.connector-list-item,padding-left,10
+apps/client/src/shell/shell.css,5182,.view-only,padding,7
+apps/client/src/shell/shell.css,5359,.offline-pill,padding,7
+apps/client/src/shell/shell.css,5429,.oncall-talking,padding-bottom,52
+apps/client/src/shell/shell.css,6337,.tool-log-head,gap,3
+apps/client/src/shell/spaces.css,557,.pane-badge,padding,5
+apps/client/src/shell/spaces.css,1296,.here-more,margin-left,3
+apps/client/src/shell/trailmarks.css,287,.trail-demo-open,padding-bottom,180
+apps/client/src/t3/t3threads.css,68,.t3t-row,padding,14
+apps/client/src/timeline/timeline.css,89,.tl-title,gap,6
+apps/client/src/timeline/timeline.css,269,.tl-playhead,margin-left,0.75
+apps/client/src/timeline/timeline.css,332,.tl-marker-name,padding,6
+apps/client/src/timeline/timeline.css,348,.tl-tip,padding,6
+apps/client/src/timeline/timeline.css,445,.tl-said,padding,6
+apps/client/src/timeline/timeline.css,503,.tl-note,padding,6
+apps/client/src/timeline/timeline.css,570,".tl-remote, .tl-gone",padding,6
+apps/client/src/timeline/timeline.css,659,.tl-section .tl-transport,gap,6
+apps/client/src/timeline/timeline.css,722,.sec-time-head,padding,5
+apps/client/src/timeline/timeline.css,772,.tl-banner,padding,6
+apps/client/src/timeline/timeline.css,828,.tl-banner-now,gap,6
+apps/client/src/timeline/timeline.css,829,.tl-banner-now,padding,5
+apps/client/src/today/today.css,81,.is-mac .today-top,padding-left,84
+apps/client/src/today/today.css,84,.has-window-controls .today-top,padding-right,138
+apps/client/src/today/today.css,134,.today-words,padding,40
+apps/client/src/today/today.css,134,.today-words,padding,48
+apps/client/src/today/today.css,349,.today-source,padding-left,14
+apps/client/src/today/today.css,610,.today-chip,gap,6
+apps/client/src/today/today.css,1248,.today-tab-n,padding,5
+apps/client/src/today/today.css,1657,.today-goal-link,padding,22
+apps/client/src/today/today.css,1691,.today-picker,margin,22
+apps/client/src/trail/trail.css,415,.trail-chip.is-small,margin-left,3
+apps/client/src/trail/trail.css,593,.trail-capsule-mark,margin-top,11
+apps/client/src/trail/trail.css,884,.trail-dots,gap,3

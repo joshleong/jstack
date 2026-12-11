@@ -1,0 +1,443 @@
+file,line,selector,prop,val
+apps/client/src/App.css,103,.section-card,box-shadow,"0 0 0 var(--sec-rim, 0px) var(--carrier),
+    0 10px 30px color-mix(in srgb, var"
+apps/client/src/App.css,147,.section-card.dropping,box-shadow,"inset 0 0 0 2px var(--select),
+    0 14px 44px color-mix(in srgb, var(--color-pu"
+apps/client/src/App.css,154,.section-card.active,box-shadow,"0 0 0 var(--sec-rim, 0px) var(--carrier),
+    0 14px 44px color-mix(in srgb, var"
+apps/client/src/App.css,355,.section-name-input,box-shadow,0 0 0 1.5px var(--select)
+apps/client/src/App.css,365,.section-name-input:focus-visible,box-shadow,0 0 0 2px var(--color-pulse-dim)
+apps/client/src/App.css,457,.slack-mark.is-waiting .slack-mark-dot,box-shadow,inset 0 0 0 1.5px var(--color-warn)
+apps/client/src/App.css,525,.section-tools .sec-group.sec-add:not(:empty),box-shadow,inset 0 0 0 1px var(--face-line)
+apps/client/src/App.css,557,.sec-tool.sec-lay-opt.is-on,box-shadow,inset 0 0 0 1px var(--face-line)
+apps/client/src/App.css,999,.gutter-knob,box-shadow,"0 2px 8px color-mix(in srgb, var(--color-frost) 14%, transparent)"
+apps/client/src/App.css,1210,.empty-cell-add,box-shadow,"0 2px 8px color-mix(in srgb, var(--color-frost) 8%, transparent)"
+apps/client/src/App.css,1260,50%,box-shadow,"0 0 0 10px color-mix(in srgb, var(--color-pulse) 0%, transparent)"
+apps/client/src/App.css,1291,.nub,box-shadow,"0 1px 3px color-mix(in srgb, var(--color-frost) 14%, transparent)"
+apps/client/src/App.css,1358,".table-card.ctx-active, .map-card.ctx-active",box-shadow,"0 0 0 var(--ring-w) var(--ring-ink),
+    0 2px 4px color-mix(in srgb, var(--colo"
+apps/client/src/App.css,1365,.frame-card.ctx-active,box-shadow,"0 2px 4px color-mix(in srgb, var(--color-frost) 8%, transparent),
+    0 16px 32p"
+apps/client/src/App.css,1861,.rich-text:focus-visible,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/App.css,2579,.frame-anchor.bar-rise > .frame-card::before,box-shadow,"0 0 0 var(--ring-x, 0px) var(--carrier),
+    0 calc(-1 * min(var(--ring-top, 0px"
+apps/client/src/App.css,3134,.note-cm:focus-within,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/App.css,3433,.table-name-input:focus-visible,box-shadow,0 0 0 2px var(--color-pulse-dim)
+apps/client/src/App.css,3500,".corner, .colhead",box-shadow,inset 0 2px 0 var(--line-strong)
+apps/client/src/App.css,3657,.cell.is-carry-target,box-shadow,inset 0 0 0 2px var(--select)
+apps/client/src/App.css,3706,.cell-editor,box-shadow,"0 4px 16px color-mix(in srgb, var(--color-pulse) 18%, transparent)"
+apps/client/src/App.css,3726,.add-btn,box-shadow,"0 2px 8px color-mix(in srgb, var(--color-frost) 10%, transparent)"
+apps/client/src/App.css,3752,.add-btn.is-armed,box-shadow,0 0 0 4px var(--color-pulse-dim)
+apps/client/src/App.css,3771,.cell.droppable,box-shadow,inset 0 0 0 2px var(--select)
+apps/client/src/App.css,3937,.cell-img,box-shadow,"0 1px 4px color-mix(in srgb, var(--color-frost) 25%, transparent)"
+apps/client/src/App.css,3957,.link-chip,box-shadow,"0 1px 3px color-mix(in srgb, var(--color-frost) 10%, transparent)"
+apps/client/src/App.css,4194,.map-search:focus-visible,box-shadow,0 0 0 2px var(--color-pulse-dim)
+apps/client/src/App.css,4365,.map-place-color,box-shadow,0 0 0 1px var(--line)
+apps/client/src/App.css,4369,".map-place-color[aria-checked="" ""]",box-shadow,0 0 0 1.5px var(--ink)
+apps/client/src/App.css,4411,.map-place-pin.is-picked .pin-dot,box-shadow,0 0 0 2px var(--ink)
+apps/client/src/App.css,4478,.map-shield-hint,box-shadow,"0 2px 10px color-mix(in srgb, var(--color-frost) 12%, transparent)"
+apps/client/src/App.css,4769,.pin-label,box-shadow,"0 2px 8px color-mix(in srgb, var(--color-frost) 18%, transparent)"
+apps/client/src/App.css,4833,.note-writer,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--peer) 45%, transparent)"
+apps/client/src/App.css,5025,.wiring-link,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/App.css,5032,.wiring-link:hover:not(:disabled),box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/App.css,5216,".frame-card.note-card.is-bare > .frame-header :is(.icon-btn, .frame-title, .grip):is(:hover, :focus-visible)",box-shadow,0 0 0 1px var(--line-strong)
+apps/client/src/App.css,5257,.dock-guide-name,box-shadow,0 0 0 1px var(--line)
+apps/client/src/App.css,5264,.dock-guide.is-over .dock-guide-name,box-shadow,0 0 0 1px var(--color-pulse)
+apps/client/src/characters/agentpane.css,33,.agent-profile-figure,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--crew) 35%, var(--color-line))"
+apps/client/src/characters/agentpane.css,97,.agent-tag,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,247,.agent-prose pre,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,262,.agent-prose img,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,361,.agent-thought,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,448,.agent-tool-act,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/agentpane.css,454,".agent-tool.is-write .agent-tool-act, .agent-tool.is-script .agent-tool-act",box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-agent) 50%, var(--color-line))"
+apps/client/src/characters/agentpane.css,458,.agent-tool.is-bad .agent-tool-act,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-bad) 55%, var(--color-line))"
+apps/client/src/characters/agentpane.css,468,.agent-tool-target,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,491,.agent-tool-body,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,570,.agent-plan-mark,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/agentpane.css,588,.agent-error,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-bad) 40%, var(--color-line))"
+apps/client/src/characters/agentpane.css,611,.agent-work-fold,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/agentpane.css,654,.agent-composer-box,box-shadow,"0 0 0 1px var(--color-line-strong),
+    var(--shadow-card)"
+apps/client/src/characters/agentpane.css,660,.agent-composer-box:focus-within,box-shadow,"0 0 0 1.5px var(--color-agent),
+    var(--shadow-card)"
+apps/client/src/characters/agentpane.css,665,.agent-composer.is-over .agent-composer-box,box-shadow,"0 0 0 1.5px var(--color-agent),
+    0 0 0 5px var(--color-agent-dim)"
+apps/client/src/characters/agentpane.css,754,.agent-attachment,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/council.css,63,from,filter,brightness(0.2) blur(3px)
+apps/client/src/characters/council.css,327,.council-bar,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/characters/council.css,341,.council-bar.is-working,box-shadow,"var(--shadow-lift),
+    0 0 0 1.5px var(--crew)"
+apps/client/src/characters/council.css,375,.council-seat:focus-within .council-bar,box-shadow,"var(--shadow-lift),
+    0 0 0 2px var(--color-agent)"
+apps/client/src/characters/council.css,390,.council-mark.is-off,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-bad) 55%, var(--color-line))"
+apps/client/src/characters/council.css,409,.council-mark.is-plus,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--color-agent) 50%, va"
+apps/client/src/characters/council.css,567,.council-bar-say .council-say,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line-strong)"
+apps/client/src/characters/council.css,572,.council-bar-say .council-say:focus-within,box-shadow,"var(--shadow-lift),
+    0 0 0 2px var(--color-agent),
+    0 0 0 5px var(--color-"
+apps/client/src/characters/council.css,581,.council-tools-say .council-say,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line-strong)"
+apps/client/src/characters/council.css,586,.council-tools-say .council-say:focus-within,box-shadow,"var(--shadow-lift),
+    0 0 0 2px var(--color-agent),
+    0 0 0 5px var(--color-"
+apps/client/src/characters/council.css,796,.council-seat.is-idle .council-dot,box-shadow,inset 0 0 0 1.5px var(--crew)
+apps/client/src/characters/council.css,817,.council-say,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/council.css,820,.council-say:focus-within,box-shadow,"inset 0 0 0 2px var(--color-agent),
+    0 0 0 3px var(--color-agent-dim)"
+apps/client/src/characters/council.css,888,.council-tools,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/characters/council.css,1006,.council-talk-seat,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/council.css,1013,.council-talk-seat.is-on,box-shadow,inset 0 0 0 1px var(--color-agent)
+apps/client/src/characters/council.css,1200,.agent-info-other.is-on,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/characters/council.css,1348,.run-card,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--crew, var(--color-ag"
+apps/client/src/characters/council.css,1365,.run-card.is-seat,box-shadow,"var(--shadow-lift),
+    0 0 0 1px color-mix(in srgb, var(--crew, var(--color-age"
+apps/client/src/characters/council.css,1454,.run-step-mark,box-shadow,inset 0 0 0 1.25px var(--color-line-strong)
+apps/client/src/characters/council.css,1474,.run-step.is-active .run-step-mark,box-shadow,"inset 0 0 0 2px var(--crew, var(--color-agent))"
+apps/client/src/characters/council.css,1511,.run-card.is-row,box-shadow,"0 0 0 1px color-mix(in srgb, var(--crew, var(--color-agent)) 30%, var(--color-li"
+apps/client/src/characters/council.css,1572,.run-trace-outcome,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/council.css,1577,.run-trace-outcome.is-good,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-ok) 45%, var(--color-line))"
+apps/client/src/characters/council.css,1582,.run-trace-outcome.is-bad,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-bad) 50%, var(--color-line))"
+apps/client/src/characters/council.css,1586,.run-trace-outcome.is-live,box-shadow,inset 0 0 0 1px var(--color-agent)
+apps/client/src/characters/council.css,1670,.run-trace-mark,box-shadow,0 0 0 1.5px var(--color-line-strong)
+apps/client/src/characters/council.css,1677,.run-trace-step.is-thought .run-trace-mark,box-shadow,0 0 0 1.5px var(--color-agent)
+apps/client/src/characters/councilsession.css,10,.cs-role,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/councilsession.css,33,.cs-role-pick,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/councilsession.css,49,.cs-role-pick.is-on,box-shadow,inset 0 0 0 1px var(--color-frost)
+apps/client/src/characters/councilsession.css,64,.cs-sheet,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/councilsession.css,93,".cs-field textarea, .cs-field input",box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/councilsession.css,138,.council-session,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/councilsession.css,175,.cs-nomark,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/characters/councilsession.css,245,.cs-pips i,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/characters/councilsession.css,288,.add-name input,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/bell.css,193,.chat-bell-mark,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/bell.css,229,.chat-mentions-list .chat-bell-row + .chat-bell-row,box-shadow,0 -1px 0 var(--color-line)
+apps/client/src/chat/bell.css,241,.chat-confirm.chat-everyone-ask,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-pulse) 35%, transparent)"
+apps/client/src/chat/chat.css,13,.top-today.top-chat.is-on,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/chat/chat.css,371,.chat-side-count-mark,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,412,.chat-count,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,450,.chat-avatar.is-ghost,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/chat/chat.css,465,.chat-ghost-bead,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/chat/chat.css,482,.chat-presence,box-shadow,"inset 0 0 0 1.5px var(--color-dim),
+    0 0 0 2px var(--color-void)"
+apps/client/src/chat/chat.css,488,.chat-presence.is-on,box-shadow,0 0 0 2px var(--color-void)
+apps/client/src/chat/chat.css,579,.chat-head-topic-field,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/chat/chat.css,613,.chat-head-btn.is-count,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,686,.chat-intro-mark,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,734,.chat-day span,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,806,.chat-msg.is-flash::before,box-shadow,inset 2px 0 0 var(--color-pulse)
+apps/client/src/chat/chat.css,1105,.chat-thread-face,box-shadow,0 0 0 1.5px var(--color-void)
+apps/client/src/chat/chat.css,1153,.chat-hoverbar,box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-sheet)"
+apps/client/src/chat/chat.css,1207,".chat-menu, .chat-pop",box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-lift)"
+apps/client/src/chat/chat.css,1392,.chat-confirm,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-bad) 30%, transparent)"
+apps/client/src/chat/chat.css,1417,.chat-confirm-no,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,1431,.chat-edit textarea,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/chat/chat.css,1524,.chat-huddle,box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-sheet)"
+apps/client/src/chat/chat.css,1529,.chat-huddle.is-live,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-ok) 45%, var(--color-line)),
+    var(--"
+apps/client/src/chat/chat.css,1590,.chat-picture,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,1595,.chat-picture:hover,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/chat/chat.css,1634,.chat-file-row,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,1834,.chat-compose:focus-within,box-shadow,"0 0 0 3px var(--color-pulse-dim),
+    var(--shadow-sheet)"
+apps/client/src/chat/chat.css,1981,.chat-chip,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,1984,.chat-chip.is-bad,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-bad) 50%, transparent)"
+apps/client/src/chat/chat.css,2066,.chat-ac,box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-lift)"
+apps/client/src/chat/chat.css,2333,.chat-hit + .chat-hit,box-shadow,0 -1px 0 var(--color-line)
+apps/client/src/chat/chat.css,2394,.chat-modal,box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-lift)"
+apps/client/src/chat/chat.css,2572,.chat-modal.chat-switcher,box-shadow,"0 0 0 1px var(--glass-edge),
+    var(--shadow-glass)"
+apps/client/src/chat/chat.css,2717,.chat-demo-frame,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,2742,.chat-demo-bar,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css,3098,.chat-sidebar.is-icons .chat-side-row.is-unread:not(:has(.chat-count))::after,box-shadow,0 0 0 2px var(--color-void)
+apps/client/src/chat/emoji-picker.css,11,.chat-emoji-picker,box-shadow,"0 0 0 1px var(--color-line),
+    var(--shadow-lift)"
+apps/client/src/chat/ping.css,28,.ping-pick-filter,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/ping.css,34,.ping-pick-filter:focus,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/chat/sidechats.css,47,.chat-pin-huddle,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-ok) 24%, transparent)"
+apps/client/src/chat/sidechats.css,101,.side-pane .pane-scroll.is-chat-target,box-shadow,"inset 0 0 0 2px var(--color-pulse),
+    inset 0 0 0 8px var(--color-pulse-dim)"
+apps/client/src/chat/sidechats.css,112,50%,box-shadow,"inset 0 0 0 2px var(--color-pulse),
+      inset 0 0 0 12px var(--color-pulse-dim"
+apps/client/src/chat/sidechats.css,187,.side-pane.chat-demo-pane,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/sidechats.css,212,.chat-demo-figures,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/chat/sidechats.css,254,.chat-demo-where,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/tabs/agents.css,237,.cfa-face,box-shadow,0 1px 0 var(--figure-line)
+apps/client/src/chat/tabs/agents.css,269,50%,box-shadow,"0 1px 0 var(--color-agent), 0 3px 6px -3px var(--color-agent)"
+apps/client/src/chat/tabs/history.css,61,.hist-drop.is-over,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/components/media-card.css,66,.media-stack-count,box-shadow,inset 0 0 0 1px var(--face-line)
+apps/client/src/components/media-card.css,77,.frame-anchor.is-stack-target > .frame-card.media-card,box-shadow,0 0 0 2.5px var(--select)
+apps/client/src/components/media-card.css,193,.media-tray-thumb,box-shadow,0 0 0 1px var(--face-line)
+apps/client/src/components/media-card.css,205,.media-tray-thumb.is-on,box-shadow,0 0 0 2px var(--color-pulse)
+apps/client/src/components/media-card.css,224,.media-crop-box,box-shadow,"0 0 0 9999px color-mix(in srgb, var(--color-room-shade) 55%, transparent)"
+apps/client/src/components/media-card.css,240,.media-crop-grip::after,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-room-shade) 60%, transparent)"
+apps/client/src/components/media-card.css,308,.frame-anchor.bar-rise > .frame-card.media-card::after,box-shadow,"0 0 0 1px color-mix(in srgb, var(--select) 55%, transparent)"
+apps/client/src/components/media-card.css,340,.media-pile > i,box-shadow,"0 0 0 1px var(--face-line),
+    var(--shadow-sheet)"
+apps/client/src/components/media-card.css,409,.media-pile > i,box-shadow,"0 0 0 1px var(--face-line),
+    var(--shadow-pile)"
+apps/client/src/components/progressive-image.css,58,.f-prog-img.is-preview,filter,blur(8px)
+apps/client/src/components/progressive-image.css,144,.media-body img.f-img-preview,filter,blur(8px)
+apps/client/src/components/progressive-image.css,168,.media-body img.f-img-preview.is-inverted,filter,blur(8px) invert(var(--night-hard)) hue-rotate(calc(var(--night-hard) * 180deg))
+apps/client/src/components/progressive-image.css,202,.prog-demo-stage,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/components/progressive-image.css,212,.prog-demo-frame,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/components/progressive-image.css,277,.prog-demo-live,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/components/progressive-image.css,336,.prog-demo-wave,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/components/section-tools.css,388,.section-start-tile.is-hover .tool-art,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/components/sectionCrew.css,22,.crew-face,box-shadow,0 0 0 1.5px var(--color-raise)
+apps/client/src/components/sectionCrew.css,296,.agents-team.is-together,box-shadow,inset 2px 0 0 var(--crew)
+apps/client/src/components/sectionCrew.css,500,.sa-starter:hover,box-shadow,0 0 0 1px var(--color-agent)
+apps/client/src/components/sectionCrew.css,536,.panel-card.kind-crew,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-agent) 30%, transparent), var(--shadow-"
+apps/client/src/components/sectionCrew.css,607,.t3-work,box-shadow,inset 2px 0 0 var(--crew)
+apps/client/src/components/sectionCrew.css,673,.t3-ask,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/components/sectionCrew.css,676,.t3-ask:focus-within,box-shadow,0 0 0 2px var(--color-agent)
+apps/client/src/components/sectionCrew.css,735,.t3-add,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/components/sectionCrew.css,859,.agents-tab.is-on,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/components/sectionCrew.css,918,.add-step,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/components/sectionCrew.css,921,.add-step.is-open,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-pulse) 45%, var(--color-line))"
+apps/client/src/components/sectionCrew.css,979,.add-kind,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/components/sectionCrew.css,996,.add-kind.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1036,.add-chip-dot,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/components/sectionCrew.css,1125,.add-index-dot,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/components/sectionCrew.css,1312,.add-avatar.is-on,box-shadow,0 0 0 2px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1389,.add-way,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/components/sectionCrew.css,1392,.add-way.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/components/sectionCrew.css,1413,.add-way-radio,box-shadow,inset 0 0 0 1.5px var(--color-line-strong)
+apps/client/src/components/sectionCrew.css,1416,.add-way.is-on .add-way-radio,box-shadow,"inset 0 0 0 1.5px var(--color-pulse),
+    inset 0 0 0 4px var(--color-raise),
+  "
+apps/client/src/components/sectionCrew.css,1462,.way-step-n,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/components/table-rules.css,51,.table-rules-tone,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--mark) 60%, transparent)"
+apps/client/src/components/table-rules.css,83,.table-rules-swatch,box-shadow,inset 0 0 0 1px var(--mark)
+apps/client/src/notes/notepage.css,55,.note-page-title:focus-visible,box-shadow,inset 0 -2px 0 var(--color-pulse)
+apps/client/src/panels/character.css,72,.char-name:not(:read-only):hover,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/character.css,210,".char-words[contenteditable="" ""]:hover",box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/character.css,385,.char-pick.is-on,box-shadow,0 0 0 1px var(--color-agent)
+apps/client/src/panels/chat-card.css,24,.chat-card.is-in-use::after,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/panels/chat-card.css,107,.chat-card-face,box-shadow,"0 0 0 2px var(--chat-card-cut, var(--color-void))"
+apps/client/src/panels/chat-card.css,116,.chat-card-face.is-here,box-shadow,"0 0 0 1.5px var(--chat-card-cut, var(--color-void)),
+    0 0 0 3px var(--color-o"
+apps/client/src/panels/chat-card.css,180,.chat-card-foot .chat-compose.is-drop,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/panels/collection.css,136,.coll-pic,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/panels/collection.css,168,.coll-tile.kind-character .coll-pic,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--color-agent) 40%, va"
+apps/client/src/panels/collection.css,194,.coll-tile.is-movable:hover .coll-pic,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line-strong)"
+apps/client/src/panels/huddlecall.css,60,.huddle-tile.is-agent,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 30%, transparent)"
+apps/client/src/panels/huddlecall.css,64,.huddle-tile.is-agent.is-talking,box-shadow,inset 0 0 0 2px var(--color-agent)
+apps/client/src/panels/huddlecall.css,368,.huddle-devices .f-dot,box-shadow,0 0 0 2px var(--color-raise)
+apps/client/src/panels/live.css,88,.huddle-tab.is-on,box-shadow,0 1px 0 var(--color-line)
+apps/client/src/panels/live.css,370,".huddle-say input:focus-visible, .slack-filter:focus-visible, .slack-compose textarea:focus-visible",box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent)"
+apps/client/src/panels/live.css,847,.machine-chip.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/panels/live.css,867,.machine-field:focus-visible,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent)"
+apps/client/src/panels/live.css,1132,.machine-view-tab.is-on,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/panels/live.css,1241,.machine-agent,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 32%, transparent)"
+apps/client/src/panels/live.css,1470,.machine-ask.is-waiting,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 32%, transparent)"
+apps/client/src/panels/live.css,1664,.machine-hero-mark,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/live.css,1832,.machine-distro.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/panels/live.css,2207,.machine-io-last pre,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/live.css,2827,.machine-hub-field:focus-within,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent)"
+apps/client/src/panels/live.css,3013,.machine-ports-field:focus-within,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-pulse) 24%, transparent)"
+apps/client/src/panels/local-vm.css,30,.vm-tabs button[aria-selected=true],box-shadow,inset 0 -2px var(--color-pulse)
+apps/client/src/panels/node.css,158,from,box-shadow,"inset 0 0 0 2px color-mix(in srgb, var(--node-tone) 70%, transparent)"
+apps/client/src/panels/node.css,161,to,box-shadow,inset 0 0 0 2px transparent
+apps/client/src/panels/pipeline.css,20,.pipe-node.is-inline,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/panels/pipeline.css,25,.pipe-node.is-inline.is-out,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--color-agent) 45%, va"
+apps/client/src/panels/pipeline.css,323,.pipe-pick.is-on,box-shadow,0 0 0 1px var(--color-agent)
+apps/client/src/panels/pipeline.css,409,.studio-demo-frame,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/panels/plancard.css,18,.pc,box-shadow,inset 0 0 0 2px transparent
+apps/client/src/panels/plancard.css,25,.pc.is-refused,box-shadow,inset 0 0 0 2px var(--color-bad)
+apps/client/src/panels/plancard.css,464,.pc-tell,box-shadow,"var(--shadow-glass), inset 0 0 0 1px var(--glass-edge)"
+apps/client/src/panels/remote-desktop.css,5,.remote-peer.is-chosen,box-shadow,0 0 0 1px var(--color-pulse) inset
+apps/client/src/panels/replay.css,108,.rp-tile,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/replay.css,112,.rp-tile.is-saying,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/panels/replay.css,118,.rp-tile.is-agent.is-saying,box-shadow,inset 0 0 0 2px var(--color-agent)
+apps/client/src/panels/replay.css,540,.rp-clock.is-rewound,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/panels/review.css,245,".review-status-opt[aria-pressed="" ""]",box-shadow,inset 0 -2px 0 var(--review-tone)
+apps/client/src/panels/system-cards.css,190,.grid-preview,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/panels/system-cards.css,194,.grid-link-preview:hover .grid-preview,box-shadow,0 0 0 1px var(--color-pulse)
+apps/client/src/panels/system-cards.css,204,.gp-sec,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/panels/system-cards.css,252,.gp-card,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/system-cards.css,367,.subgrid-demo-card,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/panels/system-cards.css,374,.subgrid-demo-section,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/panels/uploader.css,276,.up-pic,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--color-agent) 40%, va"
+apps/client/src/panels/uploader.css,381,.section-card.is-wire-target,box-shadow,"0 0 0 2px var(--viz-8),
+    0 0 0 8px color-mix(in srgb, var(--viz-8) 18%, trans"
+apps/client/src/rune/rune.css,123,.rune-option.is-current,box-shadow,"0 0 0 1px var(--color-pulse),
+    var(--shadow-sheet)"
+apps/client/src/rune/rune.css,249,.rune-state.is-off::before,box-shadow,inset 0 0 0 1.5px var(--color-dim)
+apps/client/src/server/server.css,60,".server-switch-pill[aria-expanded="" ""]",box-shadow,"var(--shadow-glass), inset 0 0 0 1px var(--color-pulse)"
+apps/client/src/server/server.css,259,".server-switch-kinds .server-switch-kind[aria-checked="" ""]",box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-pulse) 45%, transparent)"
+apps/client/src/server/server.css,319,.is-bar .server-switch-pill,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/server/server.css,325,".is-bar .server-switch-pill[aria-expanded="" ""]",box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/settings/release-page.css,28,.release-cover,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/settings/release-page.css,111,.release-tile,box-shadow,"var(--shadow-sheet),
+    inset 0 0 0 1px var(--color-line)"
+apps/client/src/settings/release-page.css,121,.release-tile:hover,box-shadow,"var(--shadow-sheet),
+      inset 0 0 0 1px var(--color-line-strong)"
+apps/client/src/settings/settings-space.css,122,.set-rows,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/settings/settings-space.css,163,.set-seg,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/settings/settings-space.css,215,.set-t3,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/settings/settings-space.css,276,.avatar-tile,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/settings/settings-space.css,323,.provider-mark,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line-strong)"
+apps/client/src/settings/settings-space.css,345,.design-grid-link,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/settings/settings.css,715,.places-field,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/settings/settings.css,727,.places-field:focus-visible,box-shadow,0 0 0 1px var(--color-pulse)
+apps/client/src/shell/agentSetup.css,85,.setup-confirm,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-bad) 40%, transparent)"
+apps/client/src/shell/agentSetup.css,140,.setup-model.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/agentSetup.css,146,.setup-model-radio,box-shadow,inset 0 0 0 1.5px var(--color-line-strong)
+apps/client/src/shell/agentSetup.css,149,.setup-model.is-on .setup-model-radio,box-shadow,"inset 0 0 0 1.5px var(--color-pulse),
+    inset 0 0 0 4px var(--color-raise),
+  "
+apps/client/src/shell/agentSetup.css,189,.setup-mcp,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/agentSetup.css,245,.setup-t3-agent,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/agentSetup.css,266,.setup-t3-agent.is-on,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/agentSetup.css,321,.add-kind-t3,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/browser-tool.css,78,.btool-tab.is-on,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/browser-tool.css,83,.btool-tab.is-agent,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-agent) 50%, transparent)"
+apps/client/src/shell/browser-tool.css,188,.btool-page.has-keys::after,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/shell/browser-tool.css,198,.btool-held,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/browser-tool.css,232,.btool-did,box-shadow,"var(--shadow-sheet),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/browser-tool.css,285,.btool-sheet,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/browser-tool.css,351,.use-key-held .host-page-view:hover .host-page-live,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/shell/browser-tool.css,387,".host-page-seen, .host-page-note",box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/crew.css,25,.crew-arrow,filter,"drop-shadow(0 2px 3px color-mix(in srgb, var(--color-frost) 22%, transparent))"
+apps/client/src/shell/crew.css,35,.crew-spark,box-shadow,"0 0 0 3px color-mix(in srgb, var(--crew) 22%, transparent)"
+apps/client/src/shell/crew.css,55,.crew-name,box-shadow,"0 1px 0 color-mix(in srgb, var(--color-frost) 10%, transparent)"
+apps/client/src/shell/crew.css,123,.crew-guide,box-shadow,"var(--shadow-glass), 0 0 0 1px color-mix(in srgb, var(--crew) 36%, transparent)"
+apps/client/src/shell/crew.css,139,.crew-guide-dot,box-shadow,"0 0 0 4px color-mix(in srgb, var(--crew) 18%, transparent)"
+apps/client/src/shell/crew.css,204,".talk-sheet[data-mode="" ""]",box-shadow,"var(--shadow-glass), 0 0 0 1.5px var(--color-agent), 0 0 0 6px var(--color-agent"
+apps/client/src/shell/crew.css,294,.crew-row.is-working .crew-row-dot,box-shadow,"0 0 0 3px color-mix(in srgb, var(--crew) 22%, transparent)"
+apps/client/src/shell/crew.css,513,50%,box-shadow,"0 0 0 7px color-mix(in srgb, var(--crew) 16%, transparent)"
+apps/client/src/shell/crew.css,616,.level-make,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/flow.css,186,100%,box-shadow,0 0 0 8px transparent
+apps/client/src/shell/guidecard.css,17,.guide-card,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/phone.css,395,.side-pane .night-orb,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,420,"html[data-theme="" ""] .window-controls:not(.f-day, .is-demo) .win-btn",filter,"drop-shadow(0 1px 1.5px color-mix(in srgb, var(--color-room-shade) 70%, transpar"
+apps/client/src/shell/shell.css,521,.pane-row.is-current,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,781,.plan,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1012,.session-input,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1015,.session-input:focus-within,box-shadow,"0 0 0 2px var(--color-agent),
+    0 0 0 5px var(--color-agent-dim)"
+apps/client/src/shell/shell.css,1070,.search-head,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1073,.search-head:focus-within,box-shadow,"0 0 0 2px var(--color-pulse),
+    0 0 0 4px var(--color-pulse-dim)"
+apps/client/src/shell/shell.css,1152,.search-tile,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1184,.search-tile:hover,box-shadow,0 0 0 1.5px var(--color-pulse)
+apps/client/src/shell/shell.css,1214,.search-row-glyph,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1269,.clip-btn,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1293,.clip-btn:hover,box-shadow,0 0 0 1px var(--color-pulse)
+apps/client/src/shell/shell.css,1335,.held-face,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/shell/shell.css,1413,.held.is-lifted .held-face,box-shadow,"var(--shadow-lift), 0 0 0 1px var(--color-line)"
+apps/client/src/shell/shell.css,1440,.held.is-waiting .held-face,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line-strong)"
+apps/client/src/shell/shell.css,1493,.clipboard,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1509,.clipboard.is-hit-target,box-shadow,"inset 0 0 0 2px var(--color-pulse),
+    0 0 0 6px var(--color-pulse-dim)"
+apps/client/src/shell/shell.css,1534,.clip-n,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,1576,.clip-card,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/shell/shell.css,1597,.clip-card:hover,box-shadow,"var(--shadow-lift), 0 0 0 1px var(--color-line-strong)"
+apps/client/src/shell/shell.css,1650,.clip-all i,box-shadow,"var(--shadow-sheet), 0 0 0 1px var(--color-line-strong)"
+apps/client/src/shell/shell.css,1757,"[data-section-id].is-hit-target, [data-section-id].is-carry-target",box-shadow,"0 0 0 2px var(--color-pulse), 0 0 0 8px var(--color-pulse-dim) !important"
+apps/client/src/shell/shell.css,1830,[data-space-drop].is-carry-target,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/shell.css,1965,.hud-ask-pill:focus-within,box-shadow,"0 0 0 1.5px var(--color-agent),
+    0 0 0 6px var(--color-agent-dim)"
+apps/client/src/shell/shell.css,2018,.hud-search.is-on,box-shadow,0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/shell.css,2037,.search-pane.search-pop,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/shell.css,2120,.orb-sun,box-shadow,0 0 10px 2px rgb(232 163 61 / 0.45)
+apps/client/src/shell/shell.css,2124,.orb-moon,box-shadow,inset -4px -2px 0 0 #9fb2d4
+apps/client/src/shell/shell.css,2506,.port,box-shadow,"inset 0 1px 1px var(--color-highlight),
+    0 1px 3px color-mix(in srgb, var(--c"
+apps/client/src/shell/shell.css,2547,body.is-connecting .port-in.is-target,box-shadow,"0 0 0 4px color-mix(in srgb, var(--wire-tone) 22%, transparent)"
+apps/client/src/shell/shell.css,2551,body.is-connecting .port-in.is-snap,box-shadow,"0 0 0 6px color-mix(in srgb, var(--wire-tone) 32%, transparent)"
+apps/client/src/shell/shell.css,2669,.live-frame.is-engaged,box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/shell/shell.css,2947,.tray-look.is-on,box-shadow,inset 0 0 0 1px var(--line-strong)
+apps/client/src/shell/shell.css,3386,.cmd-field:focus-within,box-shadow,inset 0 -2px 0 var(--color-pulse)
+apps/client/src/shell/shell.css,3793,.f-input:focus-visible,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/shell/shell.css,3904,.login-fields .f-input,box-shadow,"inset 0 1px 2px color-mix(in srgb, var(--color-frost) 6%, transparent)"
+apps/client/src/shell/shell.css,4018,.design-search:focus-within,box-shadow,"0 0 0 3px color-mix(in srgb, var(--color-pulse) 18%, transparent)"
+apps/client/src/shell/shell.css,4594,.panel-card.kind-stage.status-open,box-shadow,"0 0 0 3px var(--color-pulse-dim), var(--shadow-sheet)"
+apps/client/src/shell/shell.css,4635,.stage-edit:focus-visible,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/shell/shell.css,4779,.artifact.is-chosen,box-shadow,0 0 0 2px var(--color-pulse-dim)
+apps/client/src/shell/shell.css,5140,.floor-demo,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,5164,.floor-demo-card,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,5168,.floor-demo-card.is-touched,box-shadow,"0 0 0 2px var(--color-agent), 0 0 0 7px var(--color-agent-dim)"
+apps/client/src/shell/shell.css,5387,.hud-talk.is-on,box-shadow,"0 0 0 1.5px var(--color-agent), 0 0 0 6px var(--color-agent-dim)"
+apps/client/src/shell/shell.css,5413,.hud-heard-dot,box-shadow,0 0 0 4px var(--color-agent-dim)
+apps/client/src/shell/shell.css,5876,.places-approve-field,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,5887,.places-approve-field:focus,box-shadow,inset 0 0 0 1.5px var(--color-pulse)
+apps/client/src/shell/shell.css,5892,.places-approve-field:focus-visible,box-shadow,0 0 0 3px var(--color-pulse-dim)
+apps/client/src/shell/shell.css,5939,".use-key-held .frame-engage:hover, .use-key-held .map-shield:hover",box-shadow,inset 0 0 0 2px var(--color-pulse)
+apps/client/src/shell/shell.css,6100,.tool-btn-dot,box-shadow,0 0 0 1.5px var(--color-void)
+apps/client/src/shell/shell.css,6263,".tool-addr-field, .tool-filter",box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css,6270,".tool-addr-field:focus, .tool-filter:focus",box-shadow,inset 0 0 0 1.5px var(--color-pulse)
+apps/client/src/shell/shell.css,6368,.tool-log-body,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,93,.tab-new-menu,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/spaces.css,184,.space-row.is-current .space-open,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,365,.session-history,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/spaces.css,416,.pane-place.is-current,box-shadow,0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,457,.space-row.is-over .space-open,box-shadow,"0 0 0 2px var(--color-pulse),
+    0 0 0 6px var(--color-pulse-dim)"
+apps/client/src/shell/spaces.css,463,.pane-seg-btn.is-over,box-shadow,0 0 0 2px var(--color-pulse)
+apps/client/src/shell/spaces.css,501,.pane-today,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/spaces.css,504,.pane-today.is-current,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 60%, var(--color-line-stro"
+apps/client/src/shell/spaces.css,519,.shiba-dot,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 30%, transparent)"
+apps/client/src/shell/spaces.css,601,.detail-code,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,704,.side-pane .pane-low-row .pane-place.is-current::before,box-shadow,inset 2px 0 0 var(--color-pulse)
+apps/client/src/shell/spaces.css,726,.side-pane .pane-pick .pane-seg,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/spaces.css,785,.pane-more-menu,box-shadow,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/spaces.css,828,.pane-more-item.is-on .pane-more-glyph,box-shadow,inset 0 0 0 1px var(--color-pulse)
+apps/client/src/shell/spaces.css,914,".side-pane .space-row.is-current .space-open, .side-pane .pane-place.is-current",box-shadow,inset 2px 0 0 var(--color-pulse)
+apps/client/src/shell/spaces.css,950,.side-pane .pane-today.is-current,box-shadow,inset 2px 0 0 var(--color-agent)
+apps/client/src/shell/spaces.css,1050,.top-today.is-on,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--color-agent) 55%, var(--color-line-stro"
+apps/client/src/shell/spaces.css,1073,.top-chat-solo,box-shadow,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/spaces.css,1105,.tab-pill,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/spaces.css,1247,.search-pane .search-chip,box-shadow,inset 0 0 0 1px var(--color-line-strong)
+apps/client/src/shell/spaces.css,1279,.here-face,box-shadow,0 0 0 1.5px var(--color-void)
+apps/client/src/shell/trailmarks.css,77,".trail-chip.is-path, .trail-chip:focus-visible",box-shadow,"0 0 0 3px var(--color-agent-dim), var(--shadow-card)"
+apps/client/src/t3/t3threads.css,79,.t3t-row:focus-visible,box-shadow,inset 0 0 0 1.5px var(--select)
+apps/client/src/t3/t3threads.css,125,50%,box-shadow,0 0 0 3px var(--color-agent-dim)
+apps/client/src/timeline/timeline.css,282,.tl-playhead-knob,box-shadow,0 0 0 2px var(--color-void)
+apps/client/src/timeline/timeline.css,795,30%,box-shadow,"0 0 0 4px var(--color-pulse-dim), var(--shadow-glass)"
+apps/client/src/today/today.css,221,.today-composer:focus-within,box-shadow,0 0 0 4px var(--color-agent-dim)
+apps/client/src/today/today.css,408,[data-pointed],box-shadow,"0 0 0 2px var(--color-agent),
+    0 0 0 7px var(--color-agent-dim)"
+apps/client/src/today/today.css,415,50%,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-agent) 55%, transparent),
+      0 0 0 5"
+apps/client/src/today/today.css,778,".today .today-words, .today .today-state, .today.is-narrow .today-state",text-shadow,"0 1px 10px color-mix(in srgb, var(--color-room-shade) 42%, transparent)"
+apps/client/src/today/today.css,795,.today .today-composer,box-shadow,"inset 0 1px 0 color-mix(in srgb, var(--color-over-room) 30%, transparent),
+    0"
+apps/client/src/today/today.css,801,.today .today-composer:focus-within,box-shadow,"inset 0 1px 0 color-mix(in srgb, var(--color-over-room) 30%, transparent),
+    0"
+apps/client/src/today/today.css,1112,.shell.is-place-today .side-pane .me-avatar,box-shadow,"0 0 0 1px color-mix(in srgb, var(--color-over-room) 60%, transparent)"
+apps/client/src/today/today.css,1395,.today-glyph > .today-dot,box-shadow,"0 0 0 2px color-mix(in srgb, var(--color-room-shade) 70%, transparent)"
+apps/client/src/trail/trail.css,256,from,filter,blur(4px)
+apps/client/src/trail/trail.css,393,.trail-chip,box-shadow,0 0 0 2px var(--color-raise)
+apps/client/src/trail/trail.css,402,.trail-chip.is-here,box-shadow,"0 0 0 2px var(--color-raise),
+    0 0 0 4px color-mix(in srgb, var(--crew) 40%, "
+apps/client/src/trail/trail.css,416,.trail-chip.is-small,box-shadow,0 0 0 1.5px var(--color-raise)
+apps/client/src/trail/trail.css,778,.trail-run.is-on,box-shadow,"var(--shadow-lift),
+    0 0 0 3px color-mix(in srgb, var(--crew) 18%, transparen"

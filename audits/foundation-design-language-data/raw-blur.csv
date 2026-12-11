@@ -1,0 +1,22 @@
+file,line,selector,prop,val
+apps/client/src/App.css,1393,.context-menu,backdrop-filter,16px
+apps/client/src/App.css,4013,.lightbox,backdrop-filter,10px
+apps/client/src/characters/council.css,63,from,filter,3px
+apps/client/src/components/progressive-image.css,58,.f-prog-img.is-preview,filter,8px
+apps/client/src/components/progressive-image.css,144,.media-body img.f-img-preview,filter,8px
+apps/client/src/components/progressive-image.css,168,.media-body img.f-img-preview.is-inverted,filter,8px
+apps/client/src/components/table-rules.css,12,.table-rules,backdrop-filter,16px
+apps/client/src/notes/notes.css,156,.note-video-play,backdrop-filter,8px
+apps/client/src/panels/plancard.css,462,.pc-tell,backdrop-filter,
+apps/client/src/panels/plancard.css,463,.pc-tell,-webkit-backdrop-filter,
+apps/client/src/panels/plancard.css,562,.pc-full,backdrop-filter,
+apps/client/src/panels/plancard.css,563,.pc-full,-webkit-backdrop-filter,
+apps/client/src/panels/replay.css,659,.rp-banner,backdrop-filter,
+apps/client/src/panels/replay.css,718,.rp-floating,backdrop-filter,
+apps/client/src/shell/shell.css,4136,.design-chapter-head,backdrop-filter,8px
+apps/client/src/shell/spaces.css,1360,"html[data-theme="" ""] .pane-more-menu",backdrop-filter,24px
+apps/client/src/timeline/timeline.css,351,.tl-tip,backdrop-filter,
+apps/client/src/timeline/timeline.css,775,.tl-banner,backdrop-filter,
+apps/client/src/today/today.css,792,.today .today-composer,-webkit-backdrop-filter,22px
+apps/client/src/today/today.css,793,.today .today-composer,backdrop-filter,22px
+apps/client/src/trail/trail.css,256,from,filter,4px

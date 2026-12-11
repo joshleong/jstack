@@ -1,0 +1,64 @@
+rule,background,radius,border,shadow
+apps/client/src/App.css|.section-card,"color-mix(in srgb, var(--color-raise) 72%, transparent)",var(--radius-pane),1px solid var(--face-line),"0 0 0 var(--sec-rim, 0px) var(--carrier),
+    0 10px 30px color-mix(in srgb, var"
+apps/client/src/App.css|.frame-card,var(--paper-raised),var(--radius-card),1px solid var(--face-line),var(--shadow-card)
+apps/client/src/App.css|.table-card,var(--paper-raised),var(--radius-card),1px solid var(--line-strong),var(--shadow-card)
+apps/client/src/App.css|.map-card,var(--paper-raised),var(--radius-card),1px solid var(--face-line),var(--shadow-card)
+apps/client/src/App.css|.table-anchor.is-pinned .table-card,transparent,0,0,none
+apps/client/src/backend/backend.css|.tbi-card,var(--paper-raised),var(--radius-card),1px dashed var(--line-strong),
+apps/client/src/backend/backend.css|.gate-card,var(--paper-raised),var(--radius-card),1px solid var(--line),var(--shadow-card)
+apps/client/src/backend/backend.css|.room-state-card,var(--paper-raised),var(--radius-card),1px solid var(--line),var(--shadow-pane)
+apps/client/src/characters/council.css|.run-card,var(--color-raise),var(--radius-pane),0,"var(--shadow-sheet),
+    0 0 0 1px color-mix(in srgb, var(--crew, var(--color-ag"
+apps/client/src/characters/councilsession.css|.cs-sheet,var(--color-panel),var(--radius-pane),,inset 0 0 0 1px var(--color-line)
+apps/client/src/chat/chat.css|.chat-server-demo-card,var(--color-panel),var(--radius-pane),1px solid var(--color-line),
+apps/client/src/chat/tabs/slackguide.css|.fx-sheet,var(--color-abyss),var(--radius-pane),1px solid var(--color-line),var(--shadow-pane)
+apps/client/src/components/errorCard.css|.error-card,"color-mix(in srgb, var(--color-bad) 7%, transparent)",var(--radius-card),"1px solid color-mix(in srgb, var(--color-bad) 38%, var(--color-line))",
+apps/client/src/components/errorCard.css|.error-card-btn,transparent,var(--radius-pill),0,
+apps/client/src/components/section-tools.css|.tool-sheet,var(--color-raise),var(--radius-pane),1px solid var(--line-strong),var(--shadow-pane)
+apps/client/src/components/section-tools.css|.tool-tile,transparent,var(--radius-card),1px solid transparent,
+apps/client/src/components/sectionCrew.css|.sa-panel,var(--color-raise),var(--radius-pane),"1px solid color-mix(in srgb, var(--color-agent) 34%, var(--color-line))",var(--shadow-lift)
+apps/client/src/design/usability.css|.usability-card,var(--color-void),var(--radius-pane),1px solid var(--color-line),var(--shadow-sheet)
+apps/client/src/design/usability.css|.usability-panel,var(--color-abyss),var(--radius-pane),1px solid var(--color-line),
+apps/client/src/neuron/neuron.css|.neuron-core-card,var(--color-raise),var(--radius-pane),1px solid var(--color-line-strong),var(--shadow-sheet)
+"apps/client/src/neuron/neuron.css|.neuron-card-chip, .neuron-end",var(--color-abyss),var(--radius-card),1px solid var(--color-line),
+apps/client/src/neuron/neuron.css|.neuron-place-sheet,var(--color-raise),var(--radius-pane),1px solid var(--color-line-strong),var(--shadow-sheet)
+apps/client/src/neuron/neuron.css|.neuron-prim-sheet,var(--color-panel),var(--radius-card),,var(--shadow-sheet)
+"apps/client/src/panels/chat-card.css|.chat-card-notice.is-locked, .chat-card-notice.is-elsewhere",var(--color-abyss),var(--radius-card),1px dashed var(--color-line-strong),
+apps/client/src/panels/chat-card.css|.chat-card-filter,var(--color-abyss),var(--radius-card),1px solid var(--color-line),
+apps/client/src/panels/chat-card.css|.chat-card-row,none,var(--radius-paper),0,
+apps/client/src/panels/huddlecall.css|.hcard,var(--color-raise),var(--radius-pane),1px solid var(--color-line),
+apps/client/src/panels/pipeline.css|.pipe-tile-pic,var(--color-abyss),var(--radius-paper),1px solid var(--color-line),
+apps/client/src/panels/plancard.css|.pc-demo-card,var(--paper-raised),var(--radius-card),,var(--shadow-card)
+apps/client/src/panels/replay.css|.rp-tile,var(--color-panel),var(--radius-card),,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/replay.css|.rp-card,var(--paper-raised),var(--radius-card),1px solid var(--line-strong),var(--shadow-card)
+apps/client/src/panels/replay.css|.rpdemo-card,var(--color-panel),var(--radius-card),1px solid var(--color-line-strong),var(--shadow-lift)
+apps/client/src/panels/system-cards.css|.gp-card,var(--color-abyss),3px,,inset 0 0 0 1px var(--color-line)
+apps/client/src/panels/system-cards.css|.subgrid-demo-card,var(--color-abyss),var(--radius-card),,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/settings/release-page.css|.release-tile,var(--color-raise),var(--radius-card),0,"var(--shadow-sheet),
+    inset 0 0 0 1px var(--color-line)"
+apps/client/src/settings/release-page.css|.cardmenu-demo-section,var(--color-abyss),var(--radius-pane),1px solid var(--color-line-strong),
+apps/client/src/settings/release-page.css|.cardmenu-demo-folded .frame-card,var(--color-raise),var(--radius-card),1px solid var(--color-line-strong),var(--shadow-sheet)
+apps/client/src/settings/settings-space.css|.avatar-tile,var(--color-raise),var(--radius-card),,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/settings/settings.css|.kb-card,var(--color-raise),var(--radius-card),1px solid var(--color-line),var(--shadow-sheet)
+apps/client/src/sheets/sheet.css|.sheet-bar,var(--color-panel),var(--radius-paper),1px solid var(--color-line),
+apps/client/src/sheets/sheet.css|.sheet-suggest,var(--color-raise),var(--radius-pill),1px solid var(--color-line),
+apps/client/src/sheets/sheet.css|.sheet-scroll,var(--paper-raised),var(--radius-paper),1px solid var(--color-line),
+apps/client/src/sheets/sheet.css|.sheet-reads,"color-mix(in srgb, var(--color-wire-formula) 10%, transparent)",2px,"1.5px dashed color-mix(in srgb, var(--color-wire-formula) 75%, transparent)",
+apps/client/src/sheets/sheet.css|.sheet-editor,var(--paper-raised),2px,2px solid var(--color-pulse),var(--shadow-lift)
+apps/client/src/sheets/sheet.css|.sheet-chip,var(--color-raise),var(--radius-paper),1px solid var(--color-line),
+apps/client/src/sheets/sheet.css|.sheet-find,var(--color-panel),var(--radius-paper),1px solid transparent,
+apps/client/src/sheets/sheet.css|.design-channel-card,var(--paper-raised),var(--radius-card),1px solid var(--line-strong),var(--shadow-card)
+apps/client/src/shell/browser-tool.css|.btool-sheet,var(--color-panel),var(--radius-pane),,"var(--shadow-lift),
+    0 0 0 1px var(--color-line)"
+apps/client/src/shell/flow.css|.port-card,var(--color-raise),var(--radius-card),"1px solid color-mix(in srgb, var(--wire-tone) 40%, var(--color-line))",var(--shadow-lift)
+apps/client/src/shell/guidecard.css|.guide-card,var(--color-panel),var(--radius-card),,inset 0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css|.profile-card,var(--color-raise),var(--radius-pane),1px solid var(--color-line),var(--shadow-pane)
+apps/client/src/shell/shell.css|.search-tile,var(--color-panel),var(--radius-card),0,0 0 0 1px var(--color-line)
+apps/client/src/shell/shell.css|.clip-card,var(--color-raise),var(--radius-card),,"var(--shadow-sheet), 0 0 0 1px var(--color-line)"
+apps/client/src/shell/shell.css|.motion-card,var(--color-raise),var(--radius-card),1px solid var(--color-line),
+apps/client/src/shell/shell.css|.effect-card,var(--color-abyss),var(--radius-pane),1px solid var(--color-line),
+apps/client/src/shell/shell.css|.adapt-panel,var(--color-raise),var(--radius-card),1px solid var(--color-line),
+apps/client/src/shell/shell.css|.floor-demo-card,var(--color-raise),var(--radius-card),,0 0 0 1px var(--color-line)
+apps/client/src/today/today.css|.today-card-head,transparent,var(--radius-card),0,
+apps/client/src/update/update.css|.update-card-close,transparent,var(--radius-pill),0,

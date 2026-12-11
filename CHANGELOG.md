@@ -1,5 +1,37 @@
 # Changelog
 
+## 2.0.0 (2026-12-10)
+
+Asked for by Josh Leong, 2026-12-10: "that skill is no where near as detailed as pstack … bring in
+all of the skills of PSTACK and it's detailed introduction … the design skill is very lacking as
+well … let's build a more robust jstack skill for design and engineering, be thorough."
+
+- **All of pstack, adapted for Claude Code:** 22 playbooks beside our cleanup, design, model and
+  improve; 24 principles, one file each, beside 10 of our own; 35 skills under `skill/skills/`;
+  `worker.md`, `harness.md`, reviewer roles in `skill/agents/`. Pushing, merging and anything
+  paid wait for the person's word in every playbook that lands work.
+- **A design skill in five parts:** taste (our chapters, with `tables.md`, `sections.md`,
+  `canvas.md`, `css-traps.md` and `language.md` new), craft and review adapted from impeccable
+  for application UI, motion and design engineering adapted from Emil Kowalski's skills.
+  `design/README.md` is the map. The design playbook gains the 2× close-up of every state, every
+  theme at once, the whole job on the surface, and pulling each correction out as a rule the same
+  day.
+- **The introduction and a guide:** `README.md` and `guide/` (eleven chapters).
+- **Every diverged copy folded in:** adapters for HomeForm and MetalForm, the others refreshed from
+  their repositories; a repository's own playbooks and design chapters live in `projects/<app>/`
+  and install as `project/`. `audits/consolidation-2026-12-10.md` records what each copy had.
+- **The installer** installs `projects/<app>/`, has `--list`, names the first differing file on
+  `--check`, and has tests (`node --test test/install.test.mjs`). `scripts/check.mjs` checks the
+  source: every named file exists and is reachable from `SKILL.md`, no product paths in the core,
+  no long dashes, no unknown dials.
+- **An audit of Foundation's design language** (`audits/foundation-design-language-2026-12-10.md`),
+  whose twelve general rules are `skill/design/language.md`.
+- `skill/principles.md` is replaced by `skill/principles/`. `UPSTREAM.md` pins the three sources.
+- Not done: Control has no jstack reader yet (the README describes one); the contract for it is
+  in the consolidation record. `statechart` needs TLC or Lean installed to draw. `watch-pr` is
+  described in `harness.md`, not shipped.
+
+
 ## 1.0.0 (2026-12-07)
 
 The first central version. Before it, Control, Vision, Foundation and Creation each carried their

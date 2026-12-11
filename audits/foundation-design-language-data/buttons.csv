@@ -1,0 +1,101 @@
+button,height,radius,font
+apps/client/src/App.css|sec-face-btn,28px,var(--radius-card),
+apps/client/src/App.css|icon-btn,26px,var(--radius-paper),12px
+apps/client/src/App.css|add-btn,26px,50%,15px
+apps/client/src/App.css|menu-iconbtn,30px,var(--radius-card),500 var(--text-13) / 1 var(--font-sans)
+apps/client/src/App.css|rich-btn,26px,var(--radius-paper),var(--text-12)
+apps/client/src/App.css|confirm-btn,,var(--radius-card),12px
+apps/client/src/App.css|float-btn,,,12px
+apps/client/src/App.css|note-bare-btn,,,
+apps/client/src/App.css|map-places-btn,,,
+apps/client/src/App.css|pin-btn,,,
+apps/client/src/backend/backend.css|f-pill,,,
+apps/client/src/backend/backend.css|room-pill,30px,var(--radius-pill),500 var(--text-12) / 1 var(--font-sans)
+apps/client/src/characters/agentpane.css|agent-composer-btn,32px,var(--radius-pill),
+apps/client/src/characters/council.css|council-bar-btn,20px,var(--radius-pill),600 var(--text-11) / 1 var(--font-sans)
+apps/client/src/characters/council.css|council-say-btn,24px,var(--radius-pill),
+apps/client/src/characters/council.css|council-talk-who-btn,,,600 var(--text-12) / 1.45 var(--font-sans)
+apps/client/src/characters/council.css|run-trace-step-btn,22px,var(--radius-pill),
+apps/client/src/chat/bell.css|top-btn,28px,var(--radius-pill),
+apps/client/src/chat/bell.css|f-pill,,,
+apps/client/src/chat/chat.css|chat-head-btn,28px,var(--radius-pill),600 var(--text-12) / 1 var(--font-sans)
+apps/client/src/chat/chat.css|chat-link-btn,,,600 var(--text-12) / 1.4 var(--font-sans)
+apps/client/src/chat/chat.css|f-pill,,,
+apps/client/src/chat/chat.css|chat-seg-btn,26px,var(--radius-pill),500 var(--text-12) / 1 var(--font-sans)
+apps/client/src/chat/chat.css|chat-icon-btn,28px,var(--radius-paper),
+apps/client/src/chat/tabs/inbox.css|f-pill,,,
+apps/client/src/components/errorCard.css|error-card-btn,20px,var(--radius-pill),500 var(--text-11) / 1 var(--font-sans)
+apps/client/src/components/image-view.css|top-btn,,,var(--text-16)
+apps/client/src/components/media-card.css|rich-btn,28px,var(--radius-pill),var(--text-13)
+apps/client/src/components/media-card.css|has-pill,,,
+apps/client/src/components/media-card.css|float-btn,,,
+apps/client/src/components/media-card.css|icon-btn,28px,var(--radius-pill),
+apps/client/src/components/section-tools.css|f-pill,,,
+apps/client/src/components/section-tools.css|add-btn,,,
+apps/client/src/components/sectionCrew.css|sec-crew-btn,22px,50%,
+apps/client/src/components/sectionCrew.css|top-btn,,,
+apps/client/src/components/sectionCrew.css|pane-seg-btn,,,
+apps/client/src/components/sectionCrew.css|f-pill,,,
+apps/client/src/components/stepper.css|f-stepper-btn,,0,500 var(--text-14) / 1 var(--font-sans)
+apps/client/src/components/text-view.css|icon-btn,,,
+apps/client/src/neuron/neuron.css|neuron-crumb-btn,,var(--radius-card),500 var(--text-13) / 1.2 var(--font-sans)
+apps/client/src/neuron/neuron.css|f-pill,2.5em,,0.9em
+apps/client/src/notes/blocks.css|grid-note-where-btn,24px,,600 var(--text-11) / 1 var(--font-sans)
+apps/client/src/notes/notepage.css|f-pill,,,
+apps/client/src/panels/character.css|f-pill,,,
+apps/client/src/panels/chat-card.css|chat-head-btn,,,
+apps/client/src/panels/chat-card.css|f-pill,,,
+apps/client/src/panels/huddlecall.css|hdock-head-btn,24px,,
+apps/client/src/panels/huddlecall.css|hhead-btn,,,
+apps/client/src/panels/live.css|f-pill,30px,,
+apps/client/src/panels/live.css|machine-hero-button,calc(36px * var(--hero-k)),,calc(13.5px * var(--hero-k))
+apps/client/src/panels/live.css|machine-addr-btn,calc(34px * var(--bar-k)),var(--radius-pill),600 calc(13px * var(--bar-k)) / 1 var(--font-sans)
+apps/client/src/panels/live.css|machine-access-btn,calc(32px * var(--access-k)),,600 calc(13px * var(--access-k)) / 1 var(--font-sans)
+apps/client/src/panels/live.css|machine-cluster-btn,calc(32px * var(--cl-k)),,600 calc(12.5px * var(--cl-k)) / 1 var(--font-sans)
+apps/client/src/panels/local.css|local-pill,22px,var(--radius-pill),600 var(--text-11) / 1 var(--font-sans)
+apps/client/src/panels/node.css|node-btn,20px,var(--radius-pill),var(--text-11)
+apps/client/src/panels/remote-desktop.css|f-pill,,,
+apps/client/src/panels/tool.css|ftool-pill,,var(--radius-pill),var(--text-11)
+apps/client/src/server/server.css|server-switch-pill,22px,var(--radius-pill),var(--text-11)
+apps/client/src/server/server.css|f-pill,,,
+apps/client/src/settings/release-page.css|history-pill,,var(--radius-pill),600 var(--text-11) / 1.5 var(--font-code)
+apps/client/src/settings/settings-space.css|set-seg-btn,26px,var(--radius-pill),500 var(--text-12) / 1 var(--font-sans)
+apps/client/src/settings/settings.css|f-pill,,,
+apps/client/src/shell/agentSetup.css|f-pill,,,
+apps/client/src/shell/agentSetup.css|top-btn,,,
+apps/client/src/shell/crew.css|f-pill,28px,,
+apps/client/src/shell/crew.css|crew-row-btn,22px,var(--radius-pill),600 var(--text-11) / 1 var(--font-sans)
+apps/client/src/shell/phone.css|top-btn,var(--touch-min),,
+apps/client/src/shell/phone.css|tab-pill,var(--touch-min),,
+apps/client/src/shell/phone.css|hud-ask-pill,var(--touch-min),,
+apps/client/src/shell/phone.css|pane-seg-btn,var(--touch-min),,
+apps/client/src/shell/phone.css|server-switch-pill,var(--touch-min),,
+apps/client/src/shell/phone.css|chat-link-btn,var(--touch-min),,
+apps/client/src/shell/phone.css|f-pill,var(--touch-min),,
+apps/client/src/shell/phone.css|grid-note-where-btn,var(--touch-min),,
+apps/client/src/shell/phone.css|pane-me-button,var(--touch-min),,
+apps/client/src/shell/phone.css|chat-head-btn,var(--touch-min),,
+apps/client/src/shell/phone.css|chat-seg-btn,var(--touch-min),,
+apps/client/src/shell/shell.css|top-btn,30px,var(--radius-card),500 var(--text-14) / 1 var(--font-sans)
+apps/client/src/shell/shell.css|win-btn,100%,,
+apps/client/src/shell/shell.css|pane-me-button,,var(--radius-pane),
+apps/client/src/shell/shell.css|f-pill,var(--h-pill),,
+apps/client/src/shell/shell.css|clip-btn,22px,var(--radius-pill),600 var(--text-12) / 1 var(--font-sans)
+apps/client/src/shell/shell.css|flowform-again-btn,24px,var(--radius-paper),var(--text-14)
+apps/client/src/shell/shell.css|hud-ask-pill,36px,var(--radius-pill),
+apps/client/src/shell/shell.css|add-btn,,,
+apps/client/src/shell/shell.css|icon-btn,,,700 9.5px / 1 var(--font-sans)
+apps/client/src/shell/shell.css|login-btn,40px,,var(--text-13)
+apps/client/src/shell/shell.css|offline-pill,18px,var(--radius-pill),600 10px / 1 var(--font-sans)
+apps/client/src/shell/shell.css|upload-btn,28px,var(--radius-pill),500 var(--text-13) / 1 var(--font-sans)
+apps/client/src/shell/shell.css|frame-engage-pill,,,
+apps/client/src/shell/shell.css|chat-head-btn,,,
+apps/client/src/shell/shell.css|pane-seg-btn,,,
+apps/client/src/shell/spaces.css|pane-seg-btn,24px,var(--radius-pill),500 var(--text-12) / 1 var(--font-sans)
+apps/client/src/shell/spaces.css|top-btn,26px,,var(--text-13)
+apps/client/src/shell/spaces.css|tab-pill,28px,var(--radius-pill),600 var(--text-13) / 1 var(--font-sans)
+apps/client/src/shell/spaces.css|rail-btn,36px,var(--radius-paper),
+apps/client/src/timeline/timeline.css|add-btn,,,
+apps/client/src/today/today.css|f-pill,,,
+apps/client/src/today/today.css|today-btn,24px,var(--radius-pill),600 var(--text-12) / 1 var(--font-sans)
+apps/client/src/update/update.css|f-pill,,,

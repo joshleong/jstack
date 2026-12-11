@@ -1,0 +1,52 @@
+file,line,selector,prop,val
+apps/client/src/App.css,222,.section-head,transition,linear
+apps/client/src/App.css,431,.slack-mark.is-busy .slack-glyph,animation,linear
+apps/client/src/App.css,1002,.gutter-knob,transition,ease
+apps/client/src/App.css,1002,.gutter-knob,transition,ease
+apps/client/src/App.css,1185,.empty-cell,transition,ease
+apps/client/src/App.css,1213,.empty-cell-add,transition,ease
+apps/client/src/App.css,1243,.cell-drop-highlight,animation,ease-in-out
+apps/client/src/App.css,1333,.port-grab,transition,ease
+apps/client/src/App.css,1350,.rebind-highlight,animation,ease-in-out
+apps/client/src/App.css,2429,.frame-card,transition,ease
+apps/client/src/App.css,2441,.frame-anchor.dragging .frame-card,transition,ease
+apps/client/src/App.css,2542,.frame-anchor.bar-rise:not(.is-folded) > .frame-card > .frame-header,transition,linear
+apps/client/src/App.css,2645,.frame-tray,transition,linear
+apps/client/src/App.css,3308,.table-card,transition,ease
+apps/client/src/App.css,3673,.cell.pulse,animation,ease-out
+apps/client/src/App.css,4067,.map-card,transition,ease
+apps/client/src/App.css,4481,.map-shield-hint,transition,ease
+apps/client/src/App.css,4738,.pin-pulse,animation,ease-out
+apps/client/src/characters/agentpane.css,782,.agent-attachment-bar,transition,linear
+apps/client/src/characters/council.css,697,.council-ghost .council-figure > *,animation,ease-in-out
+apps/client/src/components/media-card.css,466,.frame-anchor.bar-rise > .frame-card.media-card.has-pill > .frame-header,transition,linear
+apps/client/src/components/section-tools.css,29,.section-foot,transition,linear
+apps/client/src/components/text-view.css,101,.fx-type .text-letter,animation,linear
+apps/client/src/components/text-view.css,113,.fx-shimmer,animation,linear
+apps/client/src/notes/notes.css,374,.note-rec-meter span,transition,linear
+apps/client/src/panels/chat-card.css,193,.chat-card-foot .chat-compose-foot,transition,linear
+apps/client/src/panels/factorytwin.css,95,.ftwin-bar > span,transition,linear
+apps/client/src/panels/huddlecall.css,430,.huddle-level > span,transition,linear
+apps/client/src/panels/local.css,91,.local-shot-wait,animation,linear
+apps/client/src/settings/settings.css,387,.kb-spin,animation,linear
+apps/client/src/shell/flow.css,201,.flow-chip.is-working > span::before,animation,linear
+apps/client/src/shell/flow.css,342,.table-feed.is-working .table-feed-dot,animation,linear
+apps/client/src/shell/shell.css,676,.profile-photo-hint,transition,ease
+apps/client/src/shell/shell.css,1343,.held-face,transition,linear
+apps/client/src/shell/shell.css,1786,.carry-lift,transition,linear
+apps/client/src/shell/shell.css,2170,.peer-cursor,transition,linear
+apps/client/src/shell/shell.css,2288,.pipe.is-sending .pipe-pulse,animation,linear
+apps/client/src/shell/shell.css,2293,.wire-layer .pipe.is-hover .pipe-pulse,animation,linear
+apps/client/src/shell/shell.css,2728,.frame-poster-loading,animation,linear
+apps/client/src/shell/shell.css,2848,.upload-bar::after,transition,linear
+apps/client/src/shell/shell.css,3411,.cmd-spin,animation,linear
+apps/client/src/shell/shell.css,5554,.upload-spin,animation,linear
+apps/client/src/shell/spaces.css,531,.shiba-dot::before,animation,linear
+apps/client/src/shell/spaces.css,535,.shiba-dot::after,animation,linear
+apps/client/src/today/today.css,39,.shiba-fallback,animation,ease-in-out
+apps/client/src/today/today.css,252,".today-mic[aria-pressed="" ""]",animation,ease-in-out
+apps/client/src/today/today.css,411,[data-pointed],animation,ease-in-out
+apps/client/src/trail/trail.css,173,.trail-edge.is-active,animation,linear
+apps/client/src/trail/trail.css,358,.trail-ring-arc,animation,linear
+apps/client/src/trail/trail.css,441,.trail-busy i,animation,linear
+apps/client/src/trail/trail.css,814,.trail-face-ring,animation,linear

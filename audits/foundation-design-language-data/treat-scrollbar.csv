@@ -1,0 +1,33 @@
+file,line,selector,prop,val
+apps/client/src/App.css,3142,".note-cm .cm-editor .cm-scroller, .note-cm-waiting",scrollbar-gutter,stable
+apps/client/src/characters/council.css,751,.run-card.is-seat .run-steps,scrollbar-width,none
+apps/client/src/chat/chat.css,3047,.chat-sidebar.is-icons .chat-side-scroll,scrollbar-width,none
+apps/client/src/components/media-card.css,183,.media-tray-strip,scrollbar-width,none
+apps/client/src/neuron/neuron.css,1331,.neuron-taps,scrollbar-width,none
+apps/client/src/panels/collection.css,245,.coll-grid,scrollbar-width,thin
+apps/client/src/panels/pipeline.css,81,.pipe-tiles,scrollbar-width,thin
+apps/client/src/panels/pipeline.css,245,.pipe-new,scrollbar-width,thin
+apps/client/src/settings/settings-space.css,28,.settings-strip,scrollbar-width,none
+apps/client/src/settings/settings-space.css,31,.settings-strip::-webkit-scrollbar,display,none
+apps/client/src/sheets/sheet.css,441,.sheet-tabs,scrollbar-width,none
+apps/client/src/shell/browser-tool.css,38,.btool-tabs,scrollbar-width,none
+apps/client/src/shell/shell.css,259,.tabs,scrollbar-width,none
+apps/client/src/shell/spaces.css,377,::-webkit-scrollbar,width,8px
+apps/client/src/shell/spaces.css,378,::-webkit-scrollbar,height,8px
+apps/client/src/shell/spaces.css,379,::-webkit-scrollbar,background,transparent
+apps/client/src/shell/spaces.css,383,"::-webkit-scrollbar-track, ::-webkit-scrollbar-corner",background,transparent
+apps/client/src/shell/spaces.css,389,::-webkit-scrollbar-thumb,border,solid transparent
+apps/client/src/shell/spaces.css,390,::-webkit-scrollbar-thumb,border-width,5px 1px 1px 5px
+apps/client/src/shell/spaces.css,391,::-webkit-scrollbar-thumb,border-radius,0
+apps/client/src/shell/spaces.css,392,::-webkit-scrollbar-thumb,background-color,transparent
+apps/client/src/shell/spaces.css,393,::-webkit-scrollbar-thumb,background-clip,content-box
+apps/client/src/shell/spaces.css,398,":hover::-webkit-scrollbar-thumb, .is-scrolling::-webkit-scrollbar-thumb",background-color,"color-mix(in srgb, var(--color-frost) 28%, transparent)"
+apps/client/src/shell/spaces.css,403,*,scrollbar-width,thin
+apps/client/src/shell/spaces.css,404,*,scrollbar-color,transparent transparent
+apps/client/src/shell/spaces.css,408,"*:hover, .is-scrolling",scrollbar-color,"color-mix(in srgb, var(--color-frost) 28%, transparent) transparent"
+apps/client/src/t3/t3threads.css,41,.t3t-list,scrollbar-width,thin
+apps/client/src/timeline/timeline.css,431,.tl-moment-list,scrollbar-width,thin
+apps/client/src/today/today.css,599,.today-chips,scrollbar-width,none
+apps/client/src/today/today.css,604,.today-chips::-webkit-scrollbar,display,none
+apps/client/src/today/today.css,1196,.today-tabs,scrollbar-width,none
+apps/client/src/today/today.css,1200,.today-tabs::-webkit-scrollbar,display,none

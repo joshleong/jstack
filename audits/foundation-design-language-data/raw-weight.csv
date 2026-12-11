@@ -1,0 +1,1338 @@
+file,line,selector,prop,val
+apps/client/src/App.css,329,.section-name,font-weight,600
+apps/client/src/App.css,350,.section-name-input,font-weight,600
+apps/client/src/App.css,370,.section-coords,font-weight,600
+apps/client/src/App.css,390,.section-count,font-weight,600
+apps/client/src/App.css,414,.slack-mark,font,600
+apps/client/src/App.css,473,.slack-agents,font,400
+apps/client/src/App.css,704,.empty-title,font,600
+apps/client/src/App.css,827,.empty-action b,font,600
+apps/client/src/App.css,869,.shelf-app,font,500
+apps/client/src/App.css,891,.shelf-mark,font,700
+apps/client/src/App.css,912,".section-more, .section-back",font,500
+apps/client/src/App.css,1158,.track-label,font-weight,700
+apps/client/src/App.css,1195,.empty-cell-label,font-weight,700
+apps/client/src/App.css,1203,.empty-cell-add,font-weight,600
+apps/client/src/App.css,1253,".cell-drop-highlight.is-edge, .cell-drop-highlight:has(> span)",font,600
+apps/client/src/App.css,1412,.menu-item,font-weight,500
+apps/client/src/App.css,1468,.menu-heading,font,600
+apps/client/src/App.css,1533,.menu-page-part,font-weight,500
+apps/client/src/App.css,1547,.menu-page-arrow,font,500
+apps/client/src/App.css,1629,.menu-iconbtn,font,500
+apps/client/src/App.css,1704,.menu-iconbtn.is-word,font,500
+apps/client/src/App.css,1748,.menu-scope-kind,font,600
+apps/client/src/App.css,1756,.menu-scope-name,font,600
+apps/client/src/App.css,1821,".sec-agents-chip, .sec-rest-open",font,600
+apps/client/src/App.css,2059,.rich-kind-name,font,500
+apps/client/src/App.css,2069,.rich-kind-short,font,700
+apps/client/src/App.css,2073,.rich-kind-short.is-p,font-weight,500
+apps/client/src/App.css,2132,.rich-kind-label,font,500
+apps/client/src/App.css,2137,.rich-kind-label.is-h1,font-weight,700
+apps/client/src/App.css,2152,.rich-kind-label.is-pre,font,500
+apps/client/src/App.css,2155,.rich-kind-hint,font,400
+apps/client/src/App.css,2172,.rich-size.is-down,font-weight,600
+apps/client/src/App.css,2176,.rich-size.is-up,font-weight,600
+apps/client/src/App.css,2197,.rich-btn,font,500
+apps/client/src/App.css,2201,.rich-btn b,font-weight,700
+apps/client/src/App.css,2206,.rich-btn.is-word,font-weight,600
+apps/client/src/App.css,2231,.rich-style,font,500
+apps/client/src/App.css,2256,.rich-link-field,font,400
+apps/client/src/App.css,2347,.confirm-btn,font-weight,600
+apps/client/src/App.css,3066,.md-img-remote-label b,font-weight,600
+apps/client/src/App.css,3090,.note-rendered th,font-weight,600
+apps/client/src/App.css,3165,.note-cm .md-h,font-weight,700
+apps/client/src/App.css,3166,.note-cm .md-strong,font-weight,700
+apps/client/src/App.css,3200,.media-upload-label,font,600
+apps/client/src/App.css,3509,".colhead, .rownum",font-weight,600
+apps/client/src/App.css,3578,.cell.err,font-weight,600
+apps/client/src/App.css,3592,.cell.is-head,font-weight,600
+apps/client/src/App.css,3631,.cell[data-mark],font-weight,500
+apps/client/src/App.css,3823,.colhead-type,font,600
+apps/client/src/App.css,3910,.cell-add-img,font,500
+apps/client/src/App.css,3981,.file-chip .file-chip-ext,font-weight,700
+apps/client/src/App.css,4044,.lightbox-name,font-weight,500
+apps/client/src/App.css,4085,.map-bind,font-weight,500
+apps/client/src/App.css,4113,.map-3d,font-weight,700
+apps/client/src/App.css,4186,.map-search,font,400
+apps/client/src/App.css,4205,.map-said,font,400
+apps/client/src/App.css,4231,.map-places-n,font,600
+apps/client/src/App.css,4251,.map-drawer,font,400
+apps/client/src/App.css,4264,.map-drawer-title,font,600
+apps/client/src/App.css,4267,.map-drawer-n,font,500
+apps/client/src/App.css,4303,.map-place-head,font,600
+apps/client/src/App.css,4342,.map-place-field,font,400
+apps/client/src/App.css,4379,.map-place-remove,font,500
+apps/client/src/App.css,4666,.scroll-hint-key,font,600
+apps/client/src/App.css,4683,.scroll-hint-x,font,600
+apps/client/src/App.css,4807,.note-caret-name,font,600
+apps/client/src/App.css,4835,.note-writer,font,600
+apps/client/src/App.css,4900,.table-pinned-tag,font,500
+apps/client/src/App.css,4992,.wiring-port-head,font,600
+apps/client/src/App.css,4995,.wiring-port-head code,font,500
+apps/client/src/App.css,5012,.wiring-none,font,400
+apps/client/src/App.css,5027,.wiring-link,font,400
+apps/client/src/App.css,5039,.wiring-link b,font-weight,600
+apps/client/src/App.css,5043,.wiring-arrow,font-weight,700
+apps/client/src/App.css,5258,.dock-guide-name,font,600
+apps/client/src/backend/backend.css,12,.tbi-badge,font,600
+apps/client/src/backend/backend.css,49,.tbi-title,font,600
+apps/client/src/backend/backend.css,133,.gate-card h1,font,600
+apps/client/src/backend/backend.css,190,.ff-switch-avatar,font,600
+apps/client/src/backend/backend.css,255,.room-state-title,font,600
+apps/client/src/backend/backend.css,275,.room-pill,font,500
+apps/client/src/characters/agentpane.css,57,.agent-profile-name b,font,600
+apps/client/src/characters/agentpane.css,63,.agent-profile-name > span,font,400
+apps/client/src/characters/agentpane.css,98,.agent-tag,font,500
+apps/client/src/characters/agentpane.css,116,.agent-tag code,font,400
+apps/client/src/characters/agentpane.css,157,.agent-history > summary,font,500
+apps/client/src/characters/agentpane.css,187,.agent-talk-empty p,font,400
+apps/client/src/characters/agentpane.css,195,.agent-eyebrow,font,500
+apps/client/src/characters/agentpane.css,228,".agent-prose, .agent-prose.note-rendered",font,400
+apps/client/src/characters/agentpane.css,248,.agent-prose pre,font,400
+apps/client/src/characters/agentpane.css,321,.agent-ask-text,font-weight,600
+apps/client/src/characters/agentpane.css,348,.agent-step.is-quiet,font,400
+apps/client/src/characters/agentpane.css,368,.agent-thought-head,font,600
+apps/client/src/characters/agentpane.css,373,.agent-thought-head i,font,400
+apps/client/src/characters/agentpane.css,380,".agent-thought-text, .agent-thought-text.note-rendered",font,400
+apps/client/src/characters/agentpane.css,396,.agent-more,font,500
+apps/client/src/characters/agentpane.css,418,.agent-tool-head,font,400
+apps/client/src/characters/agentpane.css,435,.agent-tool-head b,font-weight,500
+apps/client/src/characters/agentpane.css,469,.agent-tool-target,font,400
+apps/client/src/characters/agentpane.css,473,.agent-tool-count,font,400
+apps/client/src/characters/agentpane.css,480,.agent-tool-state,font,500
+apps/client/src/characters/agentpane.css,505,.agent-tool-args dt,font,400
+apps/client/src/characters/agentpane.css,512,.agent-tool-args dd,font,400
+apps/client/src/characters/agentpane.css,520,.agent-tool-body pre,font,400
+apps/client/src/characters/agentpane.css,539,.agent-tool-result p,font,400
+apps/client/src/characters/agentpane.css,556,.agent-plan,font,400
+apps/client/src/characters/agentpane.css,589,.agent-error,font,400
+apps/client/src/characters/agentpane.css,594,.agent-error b,font-weight,600
+apps/client/src/characters/agentpane.css,612,.agent-work-fold,font,500
+apps/client/src/characters/agentpane.css,635,.agent-turn-foot,font,400
+apps/client/src/characters/agentpane.css,678,.agent-composer textarea,font,400
+apps/client/src/characters/agentpane.css,725,.agent-composer-hint,font,400
+apps/client/src/characters/agentpane.css,769,.agent-attachment-name,font,400
+apps/client/src/characters/agentpane.css,789,.agent-attachment-failed,font,500
+apps/client/src/characters/council.css,17,.avatar-none,font,500
+apps/client/src/characters/council.css,219,.council-none,font,400
+apps/client/src/characters/council.css,369,.council-mark-name,font,600
+apps/client/src/characters/council.css,422,.council-bar-doing,font,400
+apps/client/src/characters/council.css,501,.council-bar-btn,font,600
+apps/client/src/characters/council.css,772,.council-name,font,500
+apps/client/src/characters/council.css,777,.council-name > b,font-weight,600
+apps/client/src/characters/council.css,800,.council-says,font,400
+apps/client/src/characters/council.css,831,.council-say-text,font,400
+apps/client/src/characters/council.css,921,.council-tool-n,font,600
+apps/client/src/characters/council.css,985,.council-talk-title,font,600
+apps/client/src/characters/council.css,988,.council-talk-title i,font,400
+apps/client/src/characters/council.css,1008,.council-talk-seat,font,500
+apps/client/src/characters/council.css,1034,.council-talk-empty,font,400
+apps/client/src/characters/council.css,1044,.council-talk-said,font,400
+apps/client/src/characters/council.css,1052,.council-talk-said small,font,500
+apps/client/src/characters/council.css,1071,.council-talk-reply,font,400
+apps/client/src/characters/council.css,1076,.council-talk-reply b,font-weight,600
+apps/client/src/characters/council.css,1083,.council-talk-who-btn,font,600
+apps/client/src/characters/council.css,1115,.council-talk-now,font,400
+apps/client/src/characters/council.css,1120,.council-talk-now b,font-weight,600
+apps/client/src/characters/council.css,1149,.council-talk-to,font,500
+apps/client/src/characters/council.css,1194,.agent-info-other,font,500
+apps/client/src/characters/council.css,1210,.agent-info-facts,font,400
+apps/client/src/characters/council.css,1232,.agent-info-pick,font,500
+apps/client/src/characters/council.css,1240,.agent-info-did h3,font,600
+apps/client/src/characters/council.css,1250,.agent-info-did p,font,400
+apps/client/src/characters/council.css,1262,.agent-info-talk h3,font,600
+apps/client/src/characters/council.css,1274,.agent-info-talk-said,font,400
+apps/client/src/characters/council.css,1285,.agent-info-talk-back,font,400
+apps/client/src/characters/council.css,1352,.run-card,font,400
+apps/client/src/characters/council.css,1389,.run-chip-mark,font,700
+apps/client/src/characters/council.css,1394,".run-chip-text, .run-wait-text",font,600
+apps/client/src/characters/council.css,1416,.run-goal,font,600
+apps/client/src/characters/council.css,1425,.run-count,font,600
+apps/client/src/characters/council.css,1456,.run-step-mark,font,700
+apps/client/src/characters/council.css,1471,.run-step.is-active,font-weight,600
+apps/client/src/characters/council.css,1550,.run-trace.is-empty h3,font,600
+apps/client/src/characters/council.css,1555,.run-trace.is-empty p,font,400
+apps/client/src/characters/council.css,1570,.run-trace-outcome,font,600
+apps/client/src/characters/council.css,1590,.run-trace-when,font,400
+apps/client/src/characters/council.css,1618,.run-trace-ask,font,500
+apps/client/src/characters/council.css,1644,.run-trace-step,font,400
+apps/client/src/characters/council.css,1652,.run-trace-step b,font-weight,600
+apps/client/src/characters/council.css,1712,.run-trace-args,font,400
+apps/client/src/characters/council.css,1725,.run-trace-more,font,500
+apps/client/src/characters/council.css,1752,.thinking-module-title,font-weight,600
+apps/client/src/characters/council.css,1779,.council-bar-answer,font,400
+apps/client/src/characters/councilsession.css,12,.cs-role,font,500
+apps/client/src/characters/councilsession.css,35,.cs-role-pick,font,400
+apps/client/src/characters/councilsession.css,45,.cs-role-pick b,font-weight,600
+apps/client/src/characters/councilsession.css,71,.cs-sheet-head,font,600
+apps/client/src/characters/councilsession.css,85,.cs-field,font,500
+apps/client/src/characters/councilsession.css,95,".cs-field textarea, .cs-field input",font,400
+apps/client/src/characters/councilsession.css,103,.cs-turns small,font,400
+apps/client/src/characters/councilsession.css,118,.cs-cast li,font,400
+apps/client/src/characters/councilsession.css,124,".cs-note, .cs-warn",font,400
+apps/client/src/characters/councilsession.css,139,.council-session,font,400
+apps/client/src/characters/councilsession.css,151,".cs-proof b, .cs-phase h4, .cs-disputed b",font,600
+apps/client/src/characters/councilsession.css,185,.cs-turn-head b,font-weight,600
+apps/client/src/characters/councilsession.css,215,.cs-answer b,font-weight,600
+apps/client/src/characters/councilsession.css,253,.cs-back,font-weight,600
+apps/client/src/characters/councilsession.css,280,".add-name, .add-role",font,500
+apps/client/src/characters/councilsession.css,290,.add-name input,font,400
+apps/client/src/characters/new-avatar.css,22,".new-avatar-field, .new-avatar-set",font,400
+apps/client/src/characters/new-avatar.css,42,.new-avatar-opt,font,500
+apps/client/src/characters/new-avatar.css,57,.new-avatar-note,font,400
+apps/client/src/chat/bell.css,90,.chat-bell-head h2,font,600
+apps/client/src/chat/bell.css,138,.chat-bell-who,font,400
+apps/client/src/chat/bell.css,146,.chat-bell-who b,font,600
+apps/client/src/chat/bell.css,160,.chat-bell-text,font,400
+apps/client/src/chat/bell.css,170,.chat-bell-when,font,400
+apps/client/src/chat/bell.css,195,.chat-bell-mark,font,600
+apps/client/src/chat/bell.css,200,.chat-bell-empty,font,400
+apps/client/src/chat/bell.css,268,.chat-picture-failed,font,400
+apps/client/src/chat/bell.css,337,.chat-bell-place,font,500
+apps/client/src/chat/chat.css,37,.chatform,font,400
+apps/client/src/chat/chat.css,56,.chat-strip h1,font,600
+apps/client/src/chat/chat.css,77,.chat-tabs .settings-tab,font,500
+apps/client/src/chat/chat.css,124,.chat-strip-search input,font,400
+apps/client/src/chat/chat.css,174,.chat-tab-empty h2,font,600
+apps/client/src/chat/chat.css,181,.chat-tab-empty p,font,400
+apps/client/src/chat/chat.css,240,.chat-side-fold,font,600
+apps/client/src/chat/chat.css,258,.chat-side-headcount,font-weight,500
+apps/client/src/chat/chat.css,300,.chat-side-row,font,500
+apps/client/src/chat/chat.css,328,.chat-side-row.is-unread,font-weight,700
+apps/client/src/chat/chat.css,373,.chat-side-count-mark,font,600
+apps/client/src/chat/chat.css,379,.chat-side-empty,font,400
+apps/client/src/chat/chat.css,414,.chat-count,font,700
+apps/client/src/chat/chat.css,434,.chat-avatar,font-weight,600
+apps/client/src/chat/chat.css,452,.chat-avatar.is-ghost,font-weight,700
+apps/client/src/chat/chat.css,467,.chat-ghost-bead,font,700
+apps/client/src/chat/chat.css,523,.chat-head-name,font,600
+apps/client/src/chat/chat.css,534,.chat-head-tag,font,600
+apps/client/src/chat/chat.css,548,.chat-head-topic,font,400
+apps/client/src/chat/chat.css,578,.chat-head-topic-field,font,400
+apps/client/src/chat/chat.css,606,.chat-head-btn,font,600
+apps/client/src/chat/chat.css,637,.chat-offline,font,500
+apps/client/src/chat/chat.css,670,.chat-older,font,400
+apps/client/src/chat/chat.css,695,.chat-intro h3,font,600
+apps/client/src/chat/chat.css,703,.chat-intro p,font,400
+apps/client/src/chat/chat.css,736,.chat-day span,font,600
+apps/client/src/chat/chat.css,762,.chat-new-rule span,font,700
+apps/client/src/chat/chat.css,829,.chat-msg-gutter-time,font,500
+apps/client/src/chat/chat.css,853,.chat-msg-name,font,700
+apps/client/src/chat/chat.css,867,.chat-agent-mark,font,600
+apps/client/src/chat/chat.css,871,.chat-msg-for,font,400
+apps/client/src/chat/chat.css,875,.chat-msg-time,font,500
+apps/client/src/chat/chat.css,882,.chat-pinned-mark,font,600
+apps/client/src/chat/chat.css,887,.chat-text,font,400
+apps/client/src/chat/chat.css,928,.chat-edited,font,400
+apps/client/src/chat/chat.css,935,.chat-mention,font-weight,600
+apps/client/src/chat/chat.css,943,.chat-channel-ref,font-weight,500
+apps/client/src/chat/chat.css,948,.chat-removed,font,400
+apps/client/src/chat/chat.css,959,.chat-system,font,400
+apps/client/src/chat/chat.css,977,.chat-pending-state,font,400
+apps/client/src/chat/chat.css,981,.chat-pending-bad,font-weight,600
+apps/client/src/chat/chat.css,988,.chat-link-btn,font,600
+apps/client/src/chat/chat.css,1001,.chat-link-btn.is-quiet,font-weight,500
+apps/client/src/chat/chat.css,1050,.chat-reaction-n,font,600
+apps/client/src/chat/chat.css,1078,.chat-thread-summary,font,400
+apps/client/src/chat/chat.css,1107,.chat-thread-face,font,600
+apps/client/src/chat/chat.css,1115,.chat-thread-count,font-weight,700
+apps/client/src/chat/chat.css,1230,.chat-menu-item,font,500
+apps/client/src/chat/chat.css,1262,.chat-pop-head,font,600
+apps/client/src/chat/chat.css,1273,.chat-pop-note,font,400
+apps/client/src/chat/chat.css,1308,.chat-member-name,font,500
+apps/client/src/chat/chat.css,1312,.chat-member-you,font-weight,400
+apps/client/src/chat/chat.css,1335,.chat-pin-who,font,500
+apps/client/src/chat/chat.css,1342,.chat-pin-text,font,400
+apps/client/src/chat/chat.css,1366,.chat-seg-btn,font,500
+apps/client/src/chat/chat.css,1393,.chat-confirm,font,400
+apps/client/src/chat/chat.css,1407,".chat-confirm-yes, .chat-confirm-no",font,600
+apps/client/src/chat/chat.css,1430,.chat-edit textarea,font,400
+apps/client/src/chat/chat.css,1443,.chat-edit-foot,font,400
+apps/client/src/chat/chat.css,1489,.chat-place-label,font,600
+apps/client/src/chat/chat.css,1493,.chat-place-where,font,400
+apps/client/src/chat/chat.css,1502,.chat-outbound,font,600
+apps/client/src/chat/chat.css,1540,.chat-huddle-title,font,600
+apps/client/src/chat/chat.css,1544,.chat-huddle-when,font,400
+apps/client/src/chat/chat.css,1556,.chat-huddle-rec,font,700
+apps/client/src/chat/chat.css,1561,.chat-huddle-people,font,400
+apps/client/src/chat/chat.css,1651,.chat-file-mark,font,700
+apps/client/src/chat/chat.css,1665,.chat-file-name,font,600
+apps/client/src/chat/chat.css,1669,.chat-file-meta,font,400
+apps/client/src/chat/chat.css,1745,.chat-preview-site,font,600
+apps/client/src/chat/chat.css,1748,.chat-preview-title,font,600
+apps/client/src/chat/chat.css,1756,.chat-preview-desc,font,400
+apps/client/src/chat/chat.css,1801,.chat-lightbox figcaption,font,600
+apps/client/src/chat/chat.css,1859,.chat-compose-field,font,400
+apps/client/src/chat/chat.css,1896,.chat-tool,font,600
+apps/client/src/chat/chat.css,1949,.chat-drop-hint,font,600
+apps/client/src/chat/chat.css,1956,.chat-typing,font,400
+apps/client/src/chat/chat.css,2002,.chat-chip-thumb.is-file,font,700
+apps/client/src/chat/chat.css,2015,.chat-chip-name,font,600
+apps/client/src/chat/chat.css,2019,.chat-chip-meta,font,400
+apps/client/src/chat/chat.css,2073,.chat-ac-head,font,600
+apps/client/src/chat/chat.css,2099,.chat-ac-label,font,600
+apps/client/src/chat/chat.css,2108,.chat-ac-detail,font,400
+apps/client/src/chat/chat.css,2112,.chat-ac-detail.is-agent,font-weight,600
+apps/client/src/chat/chat.css,2122,.chat-ac-glyph,font,700
+apps/client/src/chat/chat.css,2152,.chat-thread-title,font,600
+apps/client/src/chat/chat.css,2160,.chat-thread-where,font,400
+apps/client/src/chat/chat.css,2184,.chat-thread-rule,font,500
+apps/client/src/chat/chat.css,2218,.chat-jump,font,600
+apps/client/src/chat/chat.css,2240,.chat-view-head h2,font,600
+apps/client/src/chat/chat.css,2247,.chat-view-head p,font,400
+apps/client/src/chat/chat.css,2259,.chat-view-empty,font,400
+apps/client/src/chat/chat.css,2305,.chat-browse-name,font,600
+apps/client/src/chat/chat.css,2312,.chat-browse-meta,font,400
+apps/client/src/chat/chat.css,2317,.chat-browse-joined,font,500
+apps/client/src/chat/chat.css,2348,.chat-hit-where,font,500
+apps/client/src/chat/chat.css,2355,.chat-hit-text,font,400
+apps/client/src/chat/chat.css,2362,.chat-hit-text mark,font-weight,600
+apps/client/src/chat/chat.css,2366,.chat-hit-meta,font,400
+apps/client/src/chat/chat.css,2400,.chat-modal-title,font,600
+apps/client/src/chat/chat.css,2406,.chat-modal-lede,font,400
+apps/client/src/chat/chat.css,2412,.chat-modal-why,font,500
+apps/client/src/chat/chat.css,2426,.chat-field > span:first-child,font,600
+apps/client/src/chat/chat.css,2450,.chat-field-input input,font,400
+apps/client/src/chat/chat.css,2457,.chat-field-mark,font,600
+apps/client/src/chat/chat.css,2461,.chat-field-note,font,400
+apps/client/src/chat/chat.css,2496,.chat-people-field input,font,400
+apps/client/src/chat/chat.css,2510,.chat-people-chip,font,600
+apps/client/src/chat/chat.css,2546,.chat-people-row,font,500
+apps/client/src/chat/chat.css,2560,.chat-people-none,font,400
+apps/client/src/chat/chat.css,2583,.chat-switcher-field,font,400
+apps/client/src/chat/chat.css,2623,.chat-switcher-name,font,600
+apps/client/src/chat/chat.css,2632,.chat-switcher-detail,font,400
+apps/client/src/chat/chat.css,2637,.chat-switcher-none,font,400
+apps/client/src/chat/chat.css,2648,.chat-switcher-foot,font,400
+apps/client/src/chat/chat.css,2731,.chat-demo-cap,font,600
+apps/client/src/chat/chat.css,2785,.chat-cad-ext,font,700
+apps/client/src/chat/chat.css,2879,.chat-attach-head,font,600
+apps/client/src/chat/chat.css,2899,.chat-side-where,font,500
+apps/client/src/chat/chat.css,2907,.chat-signin strong,font-weight,600
+apps/client/src/chat/chat.css,2949,.chat-signin-dev-cap,font,600
+apps/client/src/chat/emoji-picker.css,33,.chat-emoji-search,font,400
+apps/client/src/chat/emoji-picker.css,50,.chat-emoji-scroll h4,font,600
+apps/client/src/chat/emoji-picker.css,84,.chat-emoji-none,font,400
+apps/client/src/chat/ping.css,19,.ping-pick-what,font,600
+apps/client/src/chat/ping.css,30,.ping-pick-filter,font,400
+apps/client/src/chat/ping.css,48,.ping-pick-title,font,600
+apps/client/src/chat/ping.css,63,.ping-pick-row,font,500
+apps/client/src/chat/ping.css,88,.ping-pick-detail,font,400
+apps/client/src/chat/ping.css,93,.ping-pick-empty,font,400
+apps/client/src/chat/sidechats.css,25,.chat-pin.is-unread .pane-label,font-weight,700
+apps/client/src/chat/sidechats.css,229,.chat-demo-head b,font,600
+apps/client/src/chat/sidechats.css,233,.chat-demo-head small,font,400
+apps/client/src/chat/sidechats.css,244,.chat-demo-fig figcaption,font,500
+apps/client/src/chat/sidechats.css,261,.chat-pins-head,font-weight,600
+apps/client/src/chat/tabs/agents.css,48,.cfa-part-head,font,600
+apps/client/src/chat/tabs/agents.css,71,.cfa-row,font,500
+apps/client/src/chat/tabs/agents.css,101,.cfa-row.is-unread .cfa-row-name,font-weight,700
+apps/client/src/chat/tabs/agents.css,114,.cfa-row-name,font-weight,600
+apps/client/src/chat/tabs/agents.css,124,.cfa-row-sub,font,400
+apps/client/src/chat/tabs/agents.css,176,.cfa-badge,font,600
+apps/client/src/chat/tabs/agents.css,185,.cfa-group-head,font,600
+apps/client/src/chat/tabs/agents.css,192,".cfa-empty, .cfa-why",font,400
+apps/client/src/chat/tabs/agents.css,293,.cfa-head-name,font,600
+apps/client/src/chat/tabs/agents.css,300,.cfa-head-line,font,400
+apps/client/src/chat/tabs/agents.css,315,".cfa-stop, .cfa-ghost",font,600
+apps/client/src/chat/tabs/agents.css,341,.cfa-intro,font,400
+apps/client/src/chat/tabs/agents.css,350,.cfa-foot-note,font,400
+apps/client/src/chat/tabs/history.css,10,.hist h3,font,600
+apps/client/src/chat/tabs/history.css,15,.hist h4,font,600
+apps/client/src/chat/tabs/history.css,21,.hist code,font,500
+apps/client/src/chat/tabs/history.css,31,.hist-steps,font,400
+apps/client/src/chat/tabs/history.css,38,".hist-note, .hist-why",font,400
+apps/client/src/chat/tabs/history.css,68,.hist-drop-title,font,500
+apps/client/src/chat/tabs/history.css,111,.hist-check,font,400
+apps/client/src/chat/tabs/history.css,140,.hist-stat-k,font,600
+apps/client/src/chat/tabs/history.css,206,.hist-job,font,400
+apps/client/src/chat/tabs/huddles.css,31,.htab-h,font,600
+apps/client/src/chat/tabs/huddles.css,38,.htab-sub,font,600
+apps/client/src/chat/tabs/huddles.css,46,.htab-note,font,400
+apps/client/src/chat/tabs/huddles.css,51,.htab-dim,font,400
+apps/client/src/chat/tabs/huddles.css,64,.htab-search,font,400
+apps/client/src/chat/tabs/huddles.css,94,.htab-where,font,600
+apps/client/src/chat/tabs/huddles.css,131,.htab-row-main,font,400
+apps/client/src/chat/tabs/huddles.css,145,.htab-row-when,font-weight,600
+apps/client/src/chat/tabs/huddles.css,180,.htab-back,font,500
+apps/client/src/chat/tabs/huddles.css,226,.htab-recording figcaption,font,500
+apps/client/src/chat/tabs/inbox.css,24,.inbox-lede,font,400
+apps/client/src/chat/tabs/inbox.css,59,.inbox-head h2,font,600
+apps/client/src/chat/tabs/inbox.css,63,.inbox-state,font,600
+apps/client/src/chat/tabs/inbox.css,77,.inbox-detail,font,400
+apps/client/src/chat/tabs/inbox.css,107,.inbox-need code,font,500
+apps/client/src/chat/tabs/inbox.css,112,.inbox-need-set,font,600
+apps/client/src/chat/tabs/inbox.css,131,.inbox-steps,font,400
+apps/client/src/chat/tabs/inbox.css,178,.inbox-portal-name,font,600
+apps/client/src/chat/tabs/inbox.css,204,.inbox-tag,font,600
+apps/client/src/chat/tabs/inbox.css,215,.inbox-window,font,600
+apps/client/src/chat/tabs/inbox.css,233,.inbox-unread,font,700
+apps/client/src/chat/tabs/inbox.css,266,.inbox-account-name,font,600
+apps/client/src/chat/tabs/inbox.css,301,".inbox-connect input, .inbox-start input, .inbox-start textarea, .inbox-settings select, .chat-draft-edit textarea",font,400
+apps/client/src/chat/tabs/inbox.css,337,.inbox-settings summary,font,600
+apps/client/src/chat/tabs/inbox.css,355,.inbox-setting-name,font,600
+apps/client/src/chat/tabs/inbox.css,372,.inbox-chip,font,500
+apps/client/src/chat/tabs/inbox.css,399,.inbox-seg button,font,500
+apps/client/src/chat/tabs/slackguide.css,15,.fx-mono,font,700
+apps/client/src/chat/tabs/slackguide.css,20,.inbox-head h2,font-weight,600
+apps/client/src/chat/tabs/slackguide.css,25,.inbox-line,font,400
+apps/client/src/chat/tabs/slackguide.css,38,".inbox-server code, .inbox-detail code",font,400
+apps/client/src/chat/tabs/slackguide.css,61,.inbox-inline-input,font,400
+apps/client/src/chat/tabs/slackguide.css,74,.inbox-link,font,500
+apps/client/src/chat/tabs/slackguide.css,155,.fx-head h2,font,600
+apps/client/src/chat/tabs/slackguide.css,202,.fx-eyebrow,font,600
+apps/client/src/chat/tabs/slackguide.css,208,.fx-title,font,600
+apps/client/src/chat/tabs/slackguide.css,216,.fx-text,font,400
+apps/client/src/chat/tabs/slackguide.css,222,".fx-text code, .fx-ways code, .fx-quiet code",font,400
+apps/client/src/chat/tabs/slackguide.css,250,.fx-label,font,600
+apps/client/src/chat/tabs/slackguide.css,254,.fx-label code,font,400
+apps/client/src/chat/tabs/slackguide.css,262,.fx-value,font,400
+apps/client/src/chat/tabs/slackguide.css,283,".fx-field input, .fx-body select",font,400
+apps/client/src/chat/tabs/slackguide.css,316,.fx-said,font,400
+apps/client/src/chat/tabs/slackguide.css,344,.fx-ways,font,400
+apps/client/src/chat/tabs/slackguide.css,383,.fx-path,font,400
+apps/client/src/chat/tabs/slackguide.css,390,.fx-path b,font,600
+apps/client/src/chat/tabs/slackguide.css,429,.fx-scopes code,font,400
+apps/client/src/chat/tabs/slackguide.css,436,.fx-status,font,400
+apps/client/src/chat/tabs/slackguide.css,448,.fx-pre,font,400
+apps/client/src/chat/tabs/slackguide.css,488,.fx-ok,font-weight,600
+apps/client/src/chat/tabs/slackguide.css,522,.fx-link-name,font,600
+apps/client/src/chat/tabs/slackguide.css,580,.fx-nudge-text,font,400
+apps/client/src/chat/tabs/slackguide.css,618,.design-chat-inbox .design-sub,font,600
+apps/client/src/components/errorCard.css,25,.error-card-code,font,600
+apps/client/src/components/errorCard.css,43,.error-card-btn,font,500
+apps/client/src/components/image-view.css,11,.image-view,font,400
+apps/client/src/components/image-view.css,27,.image-view-name,font-weight,600
+apps/client/src/components/media-card.css,68,.media-stack-count,font,600
+apps/client/src/components/media-card.css,90,.frame-anchor.is-stack-target .media-host::after,font,600
+apps/client/src/components/media-card.css,149,.media-bar-word,font,600
+apps/client/src/components/media-card.css,169,.media-step-at,font,600
+apps/client/src/components/progressive-image.css,227,.prog-demo-meta,font,500
+apps/client/src/components/progressive-image.css,232,.prog-demo-note,font,400
+apps/client/src/components/progressive-image.css,246,.prog-demo-badge,font,600
+apps/client/src/components/progressive-image.css,319,.prog-demo-stat b,font,600
+apps/client/src/components/progressive-image.css,325,.prog-demo-stat span,font,500
+apps/client/src/components/section-tools.css,63,".sec-foot-tool, .sec-word",font,600
+apps/client/src/components/section-tools.css,113,.section-head .sec-agents-chip,font,600
+apps/client/src/components/section-tools.css,148,.picked-bar,font,600
+apps/client/src/components/section-tools.css,161,.picked-bar-why,font-weight,500
+apps/client/src/components/section-tools.css,174,.sec-more-n,font-weight,600
+apps/client/src/components/section-tools.css,229,.tool-sheet-eyebrow,font-weight,600
+apps/client/src/components/section-tools.css,252,.tool-sheet-label,font-weight,600
+apps/client/src/components/section-tools.css,324,.tool-tile-title,font-weight,600
+apps/client/src/components/section-tools.css,331,.tool-tile-title kbd,font-weight,500
+apps/client/src/components/section-tools.css,401,.section-start-pick,font,500
+apps/client/src/components/section-tools.css,466,.section-start-desc b,font-weight,600
+apps/client/src/components/section-tools.css,555,.vm-choice-title,font-weight,600
+apps/client/src/components/section-tools.css,560,.vm-weight-word,font-weight,500
+apps/client/src/components/section-tools.css,575,.vm-weight-tag,font-weight,500
+apps/client/src/components/sectionCrew.css,19,.crew-face,font,700
+apps/client/src/components/sectionCrew.css,94,.sec-crew,font,500
+apps/client/src/components/sectionCrew.css,165,.sec-crew-more,font-weight,600
+apps/client/src/components/sectionCrew.css,210,.agents-head,font,600
+apps/client/src/components/sectionCrew.css,215,.agents-head-n,font,500
+apps/client/src/components/sectionCrew.css,232,.agents-empty,font,400
+apps/client/src/components/sectionCrew.css,258,.agents-place-name,font,600
+apps/client/src/components/sectionCrew.css,277,.agents-place-words,font,500
+apps/client/src/components/sectionCrew.css,282,.agents-place-none,font,400
+apps/client/src/components/sectionCrew.css,302,.agents-team-label,font,600
+apps/client/src/components/sectionCrew.css,307,.agents-team-label span,font-weight,500
+apps/client/src/components/sectionCrew.css,318,.agent-row-name,font,600
+apps/client/src/components/sectionCrew.css,323,.agent-row-role,font,500
+apps/client/src/components/sectionCrew.css,327,.agent-row-doing,font,400
+apps/client/src/components/sectionCrew.css,340,.agent-row-task,font,400
+apps/client/src/components/sectionCrew.css,390,.sa-title,font,500
+apps/client/src/components/sectionCrew.css,398,".sa-title b, .sa-card-head b",font-weight,600
+apps/client/src/components/sectionCrew.css,432,.sa-none,font,400
+apps/client/src/components/sectionCrew.css,437,.sa-none b,font-weight,600
+apps/client/src/components/sectionCrew.css,441,.sa-label,font,600
+apps/client/src/components/sectionCrew.css,456,.sa-line,font,400
+apps/client/src/components/sectionCrew.css,461,.sa-who,font-weight,600
+apps/client/src/components/sectionCrew.css,496,.sa-starter,font,500
+apps/client/src/components/sectionCrew.css,526,.sa-card-head,font,500
+apps/client/src/components/sectionCrew.css,546,.t3-title,font,600
+apps/client/src/components/sectionCrew.css,556,.t3-words,font,400
+apps/client/src/components/sectionCrew.css,595,.t3-agent-words,font,400
+apps/client/src/components/sectionCrew.css,608,.t3-work,font,400
+apps/client/src/components/sectionCrew.css,632,.t3-off,font,400
+apps/client/src/components/sectionCrew.css,639,.t3-where,font,600
+apps/client/src/components/sectionCrew.css,684,.t3-ask-text,font,400
+apps/client/src/components/sectionCrew.css,705,".t3-ask-model, .t3-field select, .t3-field input",font,400
+apps/client/src/components/sectionCrew.css,717,.t3-ask-note,font,400
+apps/client/src/components/sectionCrew.css,760,".t3-add-words, .t3-add-note",font,400
+apps/client/src/components/sectionCrew.css,773,.t3-field,font,500
+apps/client/src/components/sectionCrew.css,849,.agents-tab,font,500
+apps/client/src/components/sectionCrew.css,882,".add-lede, .add-note",font,400
+apps/client/src/components/sectionCrew.css,890,.add-note code,font,400
+apps/client/src/components/sectionCrew.css,930,.add-step-head,font,600
+apps/client/src/components/sectionCrew.css,941,.add-step-n,font,700
+apps/client/src/components/sectionCrew.css,959,.add-step-sum,font,400
+apps/client/src/components/sectionCrew.css,1004,.add-kind-text,font,400
+apps/client/src/components/sectionCrew.css,1009,.add-kind-text b,font,600
+apps/client/src/components/sectionCrew.css,1023,.add-chip,font,400
+apps/client/src/components/sectionCrew.css,1057,.add-head-text b,font,600
+apps/client/src/components/sectionCrew.css,1064,.add-head-text p,font,400
+apps/client/src/components/sectionCrew.css,1068,.add-head .add-link,font,400
+apps/client/src/components/sectionCrew.css,1111,.add-index-item button,font,400
+apps/client/src/components/sectionCrew.css,1127,.add-index-dot,font,600
+apps/client/src/components/sectionCrew.css,1148,.add-index-item.is-open .add-index-label,font-weight,600
+apps/client/src/components/sectionCrew.css,1170,.add-label,font,400
+apps/client/src/components/sectionCrew.css,1240,.add-other-text,font,400
+apps/client/src/components/sectionCrew.css,1245,.add-other-text b,font,400
+apps/client/src/components/sectionCrew.css,1269,.add-foot-why,font,400
+apps/client/src/components/sectionCrew.css,1319,.add-check,font,400
+apps/client/src/components/sectionCrew.css,1333,.bg-head,font,600
+apps/client/src/components/sectionCrew.css,1337,.bg-state,font,400
+apps/client/src/components/sectionCrew.css,1358,.bg-task-text,font,400
+apps/client/src/components/sectionCrew.css,1362,.bg-task-text b,font,500
+apps/client/src/components/sectionCrew.css,1429,.add-way-text,font,400
+apps/client/src/components/sectionCrew.css,1433,.add-way-text b,font,600
+apps/client/src/components/sectionCrew.css,1464,.way-step-n,font,600
+apps/client/src/components/sectionCrew.css,1486,.way-step-body,font,400
+apps/client/src/components/sectionCrew.css,1490,.way-step-body > b,font,600
+apps/client/src/components/sectionCrew.css,1494,.way-step.is-done .way-step-body > b,font-weight,500
+apps/client/src/components/sectionCrew.css,1527,.add-cmd code,font,500
+apps/client/src/components/stepper.css,45,.f-stepper .f-stepper-btn,font,500
+apps/client/src/components/text-view.css,34,.text-inner,font-weight,600
+apps/client/src/components/text-view.css,77,.text-placeholder,font-weight,400
+apps/client/src/components/text-view.css,157,.text-fx-eyebrow,font-weight,600
+apps/client/src/components/text-view.css,186,.text-fx-name,font-weight,600
+apps/client/src/design/usability.css,35,.usability-card-head b,font,600
+apps/client/src/design/usability.css,39,.usability-card-sub,font,400
+apps/client/src/design/usability.css,65,.usability-row,font,500
+apps/client/src/design/usability.css,69,.usability-row code,font,500
+apps/client/src/design/usability.css,73,.usability-ratio,font,600
+apps/client/src/design/usability.css,92,.usability-fill-chip,font,600
+apps/client/src/design/usability.css,108,.usability-panel p,font,400
+apps/client/src/design/usability.css,128,.usability-focus-ring-sample,font,500
+apps/client/src/design/usability.css,140,.usability-input,font,400
+apps/client/src/design/usability.css,167,.usability-readout,font,500
+apps/client/src/neuron/neuron.css,23,.neuron,font,400
+apps/client/src/neuron/neuron.css,75,.neuron-crumb-btn,font,500
+apps/client/src/neuron/neuron.css,84,".neuron-crumb-btn[aria-current="" ""]",font-weight,600
+apps/client/src/neuron/neuron.css,243,.neuron-title,font,600
+apps/client/src/neuron/neuron.css,293,".neuron-card-chip, .neuron-end",font,500
+apps/client/src/neuron/neuron.css,307,.neuron-end-where,font-weight,400
+apps/client/src/neuron/neuron.css,410,.neuron-state,font,500
+apps/client/src/neuron/neuron.css,448,.neuron-steps > li::before,font,600
+apps/client/src/neuron/neuron.css,459,.neuron-inline-code,font,400
+apps/client/src/neuron/neuron.css,467,.neuron-node .neuron-end,font-weight,600
+apps/client/src/neuron/neuron.css,495,.neuron-tag,font,500
+apps/client/src/neuron/neuron.css,549,.neuron-sample table,font,400
+apps/client/src/neuron/neuron.css,563,.neuron-sample th,font-weight,600
+apps/client/src/neuron/neuron.css,589,.neuron-address code,font,400
+apps/client/src/neuron/neuron.css,714,.neuron-road-text-top,font,600
+apps/client/src/neuron/neuron.css,723,.neuron-road-text-type,font,500
+apps/client/src/neuron/neuron.css,729,.neuron-road-text-says,font,400
+apps/client/src/neuron/neuron.css,783,.neuron-callout-top,font,600
+apps/client/src/neuron/neuron.css,787,.neuron-callout-top > b,font-weight,600
+apps/client/src/neuron/neuron.css,798,.neuron-callout-type,font,500
+apps/client/src/neuron/neuron.css,874,.neuron-repo-kind,font,500
+apps/client/src/neuron/neuron.css,882,.neuron-repo-name,font,600
+apps/client/src/neuron/neuron.css,891,".neuron-repo-branch, .neuron-repo-flag",font,400
+apps/client/src/neuron/neuron.css,937,.neuron-commit-sha,font,400
+apps/client/src/neuron/neuron.css,985,.neuron-wire-mark,font,600
+apps/client/src/neuron/neuron.css,1000,.neuron-wire-text > b,font-weight,500
+apps/client/src/neuron/neuron.css,1045,.neuron-console-lines,font,400
+apps/client/src/neuron/neuron.css,1057,.neuron-console-line > b,font-weight,500
+apps/client/src/neuron/neuron.css,1161,.host-page-first-title,font,600
+apps/client/src/neuron/neuron.css,1281,.neuron-backname,font,600
+apps/client/src/neuron/neuron.css,1336,.neuron-taps-cap,font,500
+apps/client/src/neuron/neuron.css,1382,.neuron-tap-type,font,600
+apps/client/src/neuron/neuron.css,1389,.neuron-tap-name,font,500
+apps/client/src/neuron/neuron.css,1514,.neuron-pane-tab,font,500
+apps/client/src/neuron/neuron.css,1633,.neuron-term-mode,font,500
+apps/client/src/neuron/neuron.css,1646,.neuron-term-seat,font,500
+apps/client/src/neuron/neuron.css,1699,.neuron-place-head > b,font,600
+apps/client/src/neuron/neuron.css,1722,.neuron-place-sec,font,500
+apps/client/src/neuron/neuron.css,1765,".neuron-place-chip, .neuron-place-ghost",font,500
+apps/client/src/neuron/neuron.css,1836,.neuron-node.is-template .neuron-end,font-weight,600
+apps/client/src/neuron/neuron.css,1876,.neuron-start-field,font,400
+apps/client/src/neuron/neuron.css,1908,.neuron-prim,font,400
+apps/client/src/neuron/neuron.css,1954,.neuron-prim th,font-weight,600
+apps/client/src/neuron/neuron.css,1966,.neuron-prim th > i,font,500
+apps/client/src/neuron/neuron.css,2066,.neuron-io-cap,font,500
+apps/client/src/neuron/neuron.css,2114,.neuron-give-head b,font,600
+apps/client/src/neuron/neuron.css,2145,.neuron-give-shape,font,600
+apps/client/src/notes/blocks.css,63,.note-rendered .md-callout::before,font-weight,700
+apps/client/src/notes/blocks.css,83,.note-rendered .md-toggle-head,font-weight,600
+apps/client/src/notes/blocks.css,128,.note-rendered .md-page-title,font-weight,600
+apps/client/src/notes/blocks.css,130,.note-rendered .md-page.is-locked .md-page-title,font-weight,500
+apps/client/src/notes/blocks.css,133,.note-rendered .md-embed-host,font-weight,600
+apps/client/src/notes/blocks.css,217,.note-slash-glyph,font-weight,700
+apps/client/src/notes/blocks.css,240,.note-slash-name,font-weight,600
+apps/client/src/notes/blocks.css,290,.side-pane .grid-note-where-btn,font,600
+apps/client/src/notes/blocks.css,315,.side-pane .grid-note-row .pane-row,font-weight,400
+apps/client/src/notes/blocks.css,318,.note-page-crumb.is-grid,font-weight,600
+apps/client/src/notes/notepage.css,49,.note-page-title,font-weight,700
+apps/client/src/notes/notes.css,99,.voice-speed,font,600
+apps/client/src/notes/notes.css,204,.note-rec,font,400
+apps/client/src/notes/notes.css,239,.note-rec-kind,font,600
+apps/client/src/notes/notes.css,294,".note-rec-record, .note-rec-stop",font,600
+apps/client/src/notes/notes.css,329,.note-rec-clock,font-weight,600
+apps/client/src/notes/notes.css,332,.note-rec-clock .is-quiet,font-weight,400
+apps/client/src/notes/notes.css,352,.note-rec-countdown,font-weight,600
+apps/client/src/panels/character.css,15,.char-body,font,400
+apps/client/src/panels/character.css,66,.char-name,font,600
+apps/client/src/panels/character.css,94,.char-tags,font,500
+apps/client/src/panels/character.css,124,.char-mood,font,500
+apps/client/src/panels/character.css,161,.char-eyebrow,font,600
+apps/client/src/panels/character.css,169,".char-aside, .char-said",font-weight,400
+apps/client/src/panels/character.css,177,.char-said.is-saved,font-weight,600
+apps/client/src/panels/character.css,260,.char-stage-mark,font,600
+apps/client/src/panels/character.css,289,.char-stage-words > b,font,600
+apps/client/src/panels/character.css,344,.char-thumb > figcaption,font,500
+apps/client/src/panels/character.css,404,.char-approval,font,400
+apps/client/src/panels/character.css,423,.char-foot,font,400
+apps/client/src/panels/chat-card.css,13,.chat-card,font,400
+apps/client/src/panels/chat-card.css,90,.chat-card-title,font,600
+apps/client/src/panels/chat-card.css,132,.chat-card-more,font,600
+apps/client/src/panels/chat-card.css,263,.chat-card-notice b,font,600
+apps/client/src/panels/collection.css,13,.coll-body,font,400
+apps/client/src/panels/collection.css,24,.coll-kind,font,600
+apps/client/src/panels/collection.css,38,.coll-from,font,400
+apps/client/src/panels/collection.css,67,.coll-empty > p,font,400
+apps/client/src/panels/collection.css,116,.coll-stack-n,font,600
+apps/client/src/panels/collection.css,184,.coll-words > b,font,600
+apps/client/src/panels/collection.css,188,.coll-words > span,font,400
+apps/client/src/panels/collection.css,215,.coll-out,font,600
+apps/client/src/panels/collection.css,269,.coll-into,font,600
+apps/client/src/panels/collection.css,280,.coll-into > select,font,400
+apps/client/src/panels/collection.css,288,.coll-go,font,600
+apps/client/src/panels/collection.css,313,.coll-machine,font,600
+apps/client/src/panels/factorytwin.css,41,.ftwin-sim,font,600
+apps/client/src/panels/factorytwin.css,47,.ftwin-state,font,600
+apps/client/src/panels/factorytwin.css,60,.ftwin-task,font,600
+apps/client/src/panels/factorytwin.css,68,".ftwin-where, .ftwin-step",font,400
+apps/client/src/panels/factorytwin.css,72,.ftwin-where b,font-weight,600
+apps/client/src/panels/factorytwin.css,99,.ftwin-time,font,400
+apps/client/src/panels/factorytwin.css,120,.ftwin-hint,font,400
+apps/client/src/panels/factorytwin.css,162,.ftwin-format,font,600
+apps/client/src/panels/factorytwin.css,166,.ftwin-cad-label,font,500
+apps/client/src/panels/factorytwin.css,173,.ftwin-cad-what,font,400
+apps/client/src/panels/factorytwin.css,200,.ftwin-specimen figcaption,font,400
+apps/client/src/panels/huddlecall.css,53,.huddle-ctl-text,font,700
+apps/client/src/panels/huddlecall.css,85,.huddle-agent-mark,font,700
+apps/client/src/panels/huddlecall.css,132,.huddle-pop-note,font,400
+apps/client/src/panels/huddlecall.css,136,.huddle-pop-head,font,600
+apps/client/src/panels/huddlecall.css,144,.huddle-pop-check,font,500
+apps/client/src/panels/huddlecall.css,152,.huddle-pop-row,font,400
+apps/client/src/panels/huddlecall.css,164,.huddle-link,font,500
+apps/client/src/panels/huddlecall.css,191,.huddle-place-field,font,500
+apps/client/src/panels/huddlecall.css,201,.huddle-place-field select,font,500
+apps/client/src/panels/huddlecall.css,239,.hcard-head,font,600
+apps/client/src/panels/huddlecall.css,244,.hcard-when,font-weight,400
+apps/client/src/panels/huddlecall.css,262,.hcard-names,font,400
+apps/client/src/panels/huddlecall.css,269,.hcard-excerpt,font,400
+apps/client/src/panels/huddlecall.css,273,.hcard-excerpt b,font-weight,600
+apps/client/src/panels/huddlecall.css,283,.hcard-where,font,400
+apps/client/src/panels/huddlecall.css,307,.hdock-title,font,600
+apps/client/src/panels/huddlecall.css,392,.huddle-device-title,font,600
+apps/client/src/panels/huddlecall.css,398,.huddle-device-title i,font-weight,400
+apps/client/src/panels/huddlecall.css,409,.huddle-device select,font,400
+apps/client/src/panels/live.css,29,.huddle-status,font,600
+apps/client/src/panels/live.css,47,.huddle-rec,font,700
+apps/client/src/panels/live.css,66,.huddle-channel,font,500
+apps/client/src/panels/live.css,82,.huddle-tab,font,500
+apps/client/src/panels/live.css,157,.huddle-name,font,600
+apps/client/src/panels/live.css,169,.huddle-name i,font-weight,500
+apps/client/src/panels/live.css,181,.huddle-face,font,600
+apps/client/src/panels/live.css,198,.huddle-captions,font,500
+apps/client/src/panels/live.css,203,.huddle-captions b,font-weight,700
+apps/client/src/panels/live.css,231,.huddle-empty-title,font,600
+apps/client/src/panels/live.css,237,.huddle-empty-note,font,400
+apps/client/src/panels/live.css,287,.huddle-ctl-note,font,400
+apps/client/src/panels/live.css,319,.huddle-line p,font,400
+apps/client/src/panels/live.css,330,.huddle-line-head b,font-weight,600
+apps/client/src/panels/live.css,336,".huddle-line time, .huddle-line-head i",font,400
+apps/client/src/panels/live.css,342,.huddle-line.is-system,font,500
+apps/client/src/panels/live.css,347,.huddle-speech-note,font,400
+apps/client/src/panels/live.css,358,".huddle-say input, .slack-filter, .slack-compose textarea",font,400
+apps/client/src/panels/live.css,392,.huddle-session-head,font,400
+apps/client/src/panels/live.css,398,.huddle-session-head b,font-weight,600
+apps/client/src/panels/live.css,433,.huddle-recordings figcaption,font,400
+apps/client/src/panels/live.css,463,.huddle-pip-face,font,600
+apps/client/src/panels/live.css,479,.huddle-pip-text,font,400
+apps/client/src/panels/live.css,484,.huddle-pip-text b,font,600
+apps/client/src/panels/live.css,519,.slack-empty,font,400
+apps/client/src/panels/live.css,543,.slack-channel-row,font,500
+apps/client/src/panels/live.css,557,.slack-channel-row i,font,400
+apps/client/src/panels/live.css,592,.slack-msg-head b,font,600
+apps/client/src/panels/live.css,596,.slack-msg-head time,font,400
+apps/client/src/panels/live.css,602,.slack-msg p,font,400
+apps/client/src/panels/live.css,617,.slack-replies,font,500
+apps/client/src/panels/live.css,675,.slack-place,font,500
+apps/client/src/panels/live.css,685,.slack-place b,font-weight,400
+apps/client/src/panels/live.css,690,.slack-place.is-card,font-weight,400
+apps/client/src/panels/live.css,729,.machine-state,font,600
+apps/client/src/panels/live.css,755,.machine-engine,font,500
+apps/client/src/panels/live.css,759,.machine-image,font,400
+apps/client/src/panels/live.css,773,.machine-port,font,500
+apps/client/src/panels/live.css,796,.machine-proposed,font,500
+apps/client/src/panels/live.css,803,.machine-error,font,400
+apps/client/src/panels/live.css,809,.machine-note,font,400
+apps/client/src/panels/live.css,827,.machine-chip,font,500
+apps/client/src/panels/live.css,837,.machine-chip.is-code,font-weight,400
+apps/client/src/panels/live.css,862,.machine-field,font,400
+apps/client/src/panels/live.css,878,.machine-terms,font,400
+apps/client/src/panels/live.css,887,.machine-progress,font,400
+apps/client/src/panels/live.css,907,.machine-poster,font,400
+apps/client/src/panels/live.css,936,".machine-watching, .machine-people",font,600
+apps/client/src/panels/live.css,963,.machine-closed,font,400
+apps/client/src/panels/live.css,1057,.machine-keys,font,500
+apps/client/src/panels/live.css,1126,.machine-view-tab,font,500
+apps/client/src/panels/live.css,1140,.machine-with-desk,font,500
+apps/client/src/panels/live.css,1212,.machine-may,font,500
+apps/client/src/panels/live.css,1231,.machine-may-by,font-weight,400
+apps/client/src/panels/live.css,1249,.machine-agent-head,font,500
+apps/client/src/panels/live.css,1254,.machine-agent-who,font-weight,600
+apps/client/src/panels/live.css,1281,.machine-agent-acts li,font,400
+apps/client/src/panels/live.css,1312,.machine-io-row,font,400
+apps/client/src/panels/live.css,1317,.machine-io-dir,font-weight,600
+apps/client/src/panels/live.css,1339,.machine-io-end,font-weight,500
+apps/client/src/panels/live.css,1349,.machine-io-x,font,400
+apps/client/src/panels/live.css,1368,.machine-io-pick,font,500
+apps/client/src/panels/live.css,1386,.machine-io-value,font,400
+apps/client/src/panels/live.css,1401,.machine-io-path,font,400
+apps/client/src/panels/live.css,1416,.machine-hosted-list,font,500
+apps/client/src/panels/live.css,1423,.machine-io-hint,font,400
+apps/client/src/panels/live.css,1478,.machine-ask-head,font,500
+apps/client/src/panels/live.css,1483,.machine-ask-who,font-weight,600
+apps/client/src/panels/live.css,1495,.machine-ask-left,font,500
+apps/client/src/panels/live.css,1504,.machine-ask-cmd,font,400
+apps/client/src/panels/live.css,1514,.machine-ask-why,font,400
+apps/client/src/panels/live.css,1524,.machine-ask-terms,font,400
+apps/client/src/panels/live.css,1532,.machine-ask-note,font,500
+apps/client/src/panels/live.css,1542,.machine-ask-line,font,400
+apps/client/src/panels/live.css,1551,.machine-ask-where,font,400
+apps/client/src/panels/live.css,1588,.machine-name,font,400
+apps/client/src/panels/live.css,1620,.machine-term-specimen,font,400
+apps/client/src/panels/live.css,1697,".machine-hero-lede, .machine-hero .connector-offline-reason",font,400
+apps/client/src/panels/live.css,1715,.machine-feats,font,400
+apps/client/src/panels/live.css,1731,.machine-feats b,font-weight,600
+apps/client/src/panels/live.css,1748,.machine-hero-button,font,600
+apps/client/src/panels/live.css,1763,.machine-hero-terms,font,400
+apps/client/src/panels/live.css,1772,.machine-desk-progress .machine-desk-said,font,400
+apps/client/src/panels/live.css,1839,.machine-distro-name,font,600
+apps/client/src/panels/live.css,1850,.machine-distro-image,font,400
+apps/client/src/panels/live.css,1900,.machine-option-words,font,400
+apps/client/src/panels/live.css,1904,.machine-option-words b,font,600
+apps/client/src/panels/live.css,1971,.machine-tools-said,font,500
+apps/client/src/panels/live.css,2031,.machine-window-keys,font,400
+apps/client/src/panels/live.css,2199,.machine-io-kind,font,500
+apps/client/src/panels/live.css,2209,.machine-io-last pre,font,400
+apps/client/src/panels/live.css,2271,.machine-sub,font,500
+apps/client/src/panels/live.css,2281,.machine-sub-image,font,400
+apps/client/src/panels/live.css,2300,.machine-act,font,600
+apps/client/src/panels/live.css,2375,.machine-nav-row .machine-view-tab,font,600
+apps/client/src/panels/live.css,2438,.machine-address-port,font,600
+apps/client/src/panels/live.css,2451,.machine-address-url,font,400
+apps/client/src/panels/live.css,2459,.machine-address-said,font,500
+apps/client/src/panels/live.css,2467,.machine-address-public,font,600
+apps/client/src/panels/live.css,2477,.machine-address.is-none,font,500
+apps/client/src/panels/live.css,2492,.machine-addr-btn,font,600
+apps/client/src/panels/live.css,2593,.machine-share-words,font,400
+apps/client/src/panels/live.css,2597,.machine-share-words b,font,600
+apps/client/src/panels/live.css,2604,.machine-share-link,font,400
+apps/client/src/panels/live.css,2618,".machine-share-copy, .machine-share-row > .f-pill",font-weight,600
+apps/client/src/panels/live.css,2629,.machine-share-note,font,500
+apps/client/src/panels/live.css,2680,.machine-access-head,font,400
+apps/client/src/panels/live.css,2741,.machine-access-words,font,400
+apps/client/src/panels/live.css,2745,.machine-access-words b,font,600
+apps/client/src/panels/live.css,2758,.machine-access-tag,font,600
+apps/client/src/panels/live.css,2772,.machine-access-btn,font,600
+apps/client/src/panels/live.css,2793,.machine-access-share code,font,400
+apps/client/src/panels/live.css,2803,.machine-access-foot,font,500
+apps/client/src/panels/live.css,2841,.machine-hub-field input,font,400
+apps/client/src/panels/live.css,2849,.machine-hub-state,font,500
+apps/client/src/panels/live.css,2858,.machine-hub-use,font,600
+apps/client/src/panels/live.css,2862,.machine-hub-err,font,400
+apps/client/src/panels/live.css,2927,.machine-hub-words,font,400
+apps/client/src/panels/live.css,2939,.machine-hub-words b,font,600
+apps/client/src/panels/live.css,2946,.machine-hub-badge,font,600
+apps/client/src/panels/live.css,2956,.machine-hub-nums,font,500
+apps/client/src/panels/live.css,2969,.machine-hub-size,font,400
+apps/client/src/panels/live.css,2976,.machine-picked,font,500
+apps/client/src/panels/live.css,2980,.machine-picked code,font,600
+apps/client/src/panels/live.css,2997,.machine-ports-field > span,font,600
+apps/client/src/panels/live.css,3006,.machine-ports-field input,font,400
+apps/client/src/panels/live.css,3037,".machine-io-head, .machine-fns-head",font,400
+apps/client/src/panels/live.css,3060,".machine-io-head code, .machine-fns-head code, .machine-fns-none code",font,400
+apps/client/src/panels/live.css,3072,.machine-fns-add,font-weight,600
+apps/client/src/panels/live.css,3082,.machine-fns-setup,font,500
+apps/client/src/panels/live.css,3093,.machine-fns-none,font,400
+apps/client/src/panels/live.css,3133,.machine-fn-words,font,400
+apps/client/src/panels/live.css,3137,.machine-fn-name,font,600
+apps/client/src/panels/live.css,3145,.machine-fn-kinds,font,500
+apps/client/src/panels/live.css,3164,.machine-fn-wire,font,400
+apps/client/src/panels/live.css,3187,.machine-fn-run,font,600
+apps/client/src/panels/live.css,3195,.machine-fn-last,font,400
+apps/client/src/panels/live.css,3207,.machine-fn-said,font,400
+apps/client/src/panels/live.css,3220,.machine-fn-text,font,400
+apps/client/src/panels/live.css,3277,.machine-cluster-sum,font,400
+apps/client/src/panels/live.css,3283,.machine-cluster-btn,font,600
+apps/client/src/panels/live.css,3291,.machine-cluster-err,font,400
+apps/client/src/panels/live.css,3320,.machine-cluster-node-name,font,600
+apps/client/src/panels/live.css,3328,.machine-cluster-role,font,600
+apps/client/src/panels/live.css,3346,".machine-cluster-sys, .machine-cluster-keep",font,500
+apps/client/src/panels/live.css,3359,.machine-cluster-none,font,400
+apps/client/src/panels/live.css,3385,.machine-cluster-pod-name,font,400
+apps/client/src/panels/live.css,3389,.machine-cluster-pod-name b,font,600
+apps/client/src/panels/live.css,3399,.machine-cluster-pod-image,font,400
+apps/client/src/panels/live.css,3427,.machine-cluster-run input:not([type]),font,400
+apps/client/src/panels/local-vm.css,4,".vm-intro h3, .vm-rest h3",font-weight,600
+apps/client/src/panels/local.css,10,.local-card,font,400
+apps/client/src/panels/local.css,20,.local-eyebrow,font,600
+apps/client/src/panels/local.css,52,.local-pill,font,600
+apps/client/src/panels/local.css,122,.local-server,font,600
+apps/client/src/panels/local.css,154,.local-session.is-lead .local-title,font,600
+apps/client/src/panels/local.css,224,.local-bar > em,font,600
+apps/client/src/panels/local.css,263,.local-steps li.is-doing,font-weight,600
+apps/client/src/panels/local.css,293,.local-n,font,600
+apps/client/src/panels/local.css,297,.local-code,font,500
+apps/client/src/panels/local.css,335,.local-st,font,700
+apps/client/src/panels/local.css,354,.local-path,font,400
+apps/client/src/panels/local.css,374,.sec-local-chip,font,600
+apps/client/src/panels/node.css,49,.node-op,font-weight,600
+apps/client/src/panels/pipeline.css,14,.pipe-node,font,400
+apps/client/src/panels/pipeline.css,32,.pipe-kind,font,600
+apps/client/src/panels/pipeline.css,43,.pipe-name,font,600
+apps/client/src/panels/pipeline.css,58,.pipe-io > dt,font,600
+apps/client/src/panels/pipeline.css,63,.pipe-io > dd,font,400
+apps/client/src/panels/pipeline.css,133,.pipe-tile-words > b,font,600
+apps/client/src/panels/pipeline.css,140,.pipe-tile-words > span,font,400
+apps/client/src/panels/pipeline.css,202,.pipe-count,font,600
+apps/client/src/panels/pipeline.css,210,.pipe-count.is-none,font-weight,400
+apps/client/src/panels/pipeline.css,255,.pipe-field,font,400
+apps/client/src/panels/pipeline.css,278,.pipe-form,font,500
+apps/client/src/panels/pipeline.css,403,.studio-demo-card > figcaption,font,400
+apps/client/src/panels/plancard.css,83,.pc-title,font,600
+apps/client/src/panels/plancard.css,215,.pc-row-who,font,600
+apps/client/src/panels/plancard.css,218,.pc-row-who time,font-weight,400
+apps/client/src/panels/plancard.css,328,.pc-send,font,600
+apps/client/src/panels/plancard.css,369,.pc-gone,font,600
+apps/client/src/panels/plancard.css,380,.pc-big,font,600
+apps/client/src/panels/plancard.css,383,.pc-big span,font,400
+apps/client/src/panels/plancard.css,401,.pc-cols b,font-weight,600
+apps/client/src/panels/plancard.css,412,.pc-waiting-sync,font-weight,600
+apps/client/src/panels/plancard.css,521,.pc-demo-w,font,600
+apps/client/src/panels/remote-desktop.css,12,.remote-peer-name,font-weight,600
+apps/client/src/panels/remote-desktop.css,24,.remote-signin h3,font-weight,600
+apps/client/src/panels/replay.css,27,.rp-h,font,600
+apps/client/src/panels/replay.css,174,.rp-agent-mark,font,700
+apps/client/src/panels/replay.css,181,.rp-chat-mark,font-weight,400
+apps/client/src/panels/replay.css,205,.rp-line,font,400
+apps/client/src/panels/replay.css,215,.rp-line time,font,500
+apps/client/src/panels/replay.css,223,.rp-line b,font-weight,600
+apps/client/src/panels/replay.css,272,.rp-time,font,500
+apps/client/src/panels/replay.css,358,.rp-speed,font,600
+apps/client/src/panels/replay.css,374,.rp-take-where,font-weight,600
+apps/client/src/panels/replay.css,447,.rp-card-head,font-weight,600
+apps/client/src/panels/replay.css,458,.rp-cells span,font,500
+apps/client/src/panels/replay.css,493,.rp-card-name,font-weight,600
+apps/client/src/panels/replay.css,516,.rp-cursor span,font,600
+apps/client/src/panels/replay.css,581,.rp-clock-title,font-weight,600
+apps/client/src/panels/replay.css,607,.rp-clock-now,font,600
+apps/client/src/panels/replay.css,699,.rp-banner-now,font,600
+apps/client/src/panels/replay.css,703,.rp-banner-now kbd,font,500
+apps/client/src/panels/replay.css,776,.rpdemo-head,font-weight,600
+apps/client/src/panels/review.css,47,.review-title,font-weight,600
+apps/client/src/panels/review.css,133,.review-count b,font-weight,600
+apps/client/src/panels/system-cards.css,18,.grid-link.is-gone,font,400
+apps/client/src/panels/system-cards.css,37,.grid-link-name,font,600
+apps/client/src/panels/system-cards.css,47,.grid-link-facts,font,400
+apps/client/src/panels/system-cards.css,73,.grid-link-sections li,font,500
+apps/client/src/panels/system-cards.css,128,.grid-link-moved,font,400
+apps/client/src/panels/system-cards.css,143,.grid-link-where,font-weight,600
+apps/client/src/panels/system-cards.css,219,.gp-head,font,600
+apps/client/src/panels/system-cards.css,230,.gp-count,font-weight,500
+apps/client/src/panels/system-cards.css,254,.gp-card,font,500
+apps/client/src/panels/system-cards.css,321,.kanban-note,font,400
+apps/client/src/panels/system-cards.css,361,.subgrid-demo-fig figcaption,font,400
+apps/client/src/panels/system-cards.css,383,.subgrid-demo-head,font,600
+apps/client/src/panels/tool.css,48,.ftool-name,font-weight,600
+apps/client/src/panels/uploader.css,14,.up-body,font,400
+apps/client/src/panels/uploader.css,33,.up-part-head,font,600
+apps/client/src/panels/uploader.css,37,.up-where,font,500
+apps/client/src/panels/uploader.css,45,".up-how, .up-changed, .up-unwired",font,400
+apps/client/src/panels/uploader.css,53,.up-ship-fact,font,400
+apps/client/src/panels/uploader.css,71,.up-log > li,font,400
+apps/client/src/panels/uploader.css,75,.up-log b,font-weight,600
+apps/client/src/panels/uploader.css,106,.up-kind,font,600
+apps/client/src/panels/uploader.css,120,.up-lede,font,400
+apps/client/src/panels/uploader.css,125,.up-lede > b,font-weight,600
+apps/client/src/panels/uploader.css,145,.up-timer,font,500
+apps/client/src/panels/uploader.css,148,.up-timer > select,font,500
+apps/client/src/panels/uploader.css,157,.up-next,font,400
+apps/client/src/panels/uploader.css,191,".up-note, .up-last",font,400
+apps/client/src/panels/uploader.css,218,".up-when > a, .up-when > code",font,500
+apps/client/src/panels/uploader.css,225,.up-tally,font,500
+apps/client/src/panels/uploader.css,242,.up-group > h4,font,600
+apps/client/src/panels/uploader.css,250,.up-group > h4 > i,font-weight,500
+apps/client/src/panels/uploader.css,321,.up-words > b,font,600
+apps/client/src/panels/uploader.css,326,.up-words > span,font,400
+apps/client/src/panels/uploader.css,336,.up-chip,font,500
+apps/client/src/privacy/privacy.css,23,.privacy-body,font,400
+apps/client/src/privacy/privacy.css,28,.privacy-lede,font,300
+apps/client/src/privacy/privacy.css,35,.privacy-body h2,font,600
+apps/client/src/rune/rune.css,50,.rune-mark,font,600
+apps/client/src/rune/rune.css,146,.rune-option-name,font,600
+apps/client/src/rune/rune.css,150,.rune-option-tag,font,600
+apps/client/src/rune/rune.css,157,.rune-option-what,font,400
+apps/client/src/rune/rune.css,172,.rune-ledger-title,font,600
+apps/client/src/rune/rune.css,177,.rune-ledger-count,font,400
+apps/client/src/rune/rune.css,221,.rune-state,font,600
+apps/client/src/server/server.css,38,.server-switch-pill,font,500
+apps/client/src/server/server.css,106,.server-switch-panel,font,500
+apps/client/src/server/server.css,131,.server-switch-panel code,font,500
+apps/client/src/server/server.css,197,.server-switch-tag,font,600
+apps/client/src/server/server.css,229,.server-switch .server-switch-field,font,500
+apps/client/src/server/server.css,402,.server-about-version,font,500
+apps/client/src/server/server.css,448,.server-switch-more,font,500
+apps/client/src/server/server.css,524,.server-net-code,font,600
+apps/client/src/server/server.css,572,.server-note,font,500
+apps/client/src/settings/release-page.css,41,.release-version,font,300
+apps/client/src/settings/release-page.css,51,.release-date,font,500
+apps/client/src/settings/release-page.css,56,.release-title,font,600
+apps/client/src/settings/release-page.css,66,.release-lede,font,400
+apps/client/src/settings/release-page.css,91,.release-counts,font,500
+apps/client/src/settings/release-page.css,144,.release-tile-name,font,600
+apps/client/src/settings/release-page.css,152,.release-tile-count,font,600
+apps/client/src/settings/release-page.css,159,.release-tile-what,font,400
+apps/client/src/settings/release-page.css,172,.release-more,font,600
+apps/client/src/settings/release-page.css,235,.tool-day,font,600
+apps/client/src/settings/release-page.css,246,.tool-day span,font-weight,500
+apps/client/src/settings/release-page.css,290,.theme-demo-face b,font,600
+apps/client/src/settings/release-page.css,297,.theme-demo-face p,font,400
+apps/client/src/settings/release-page.css,307,.theme-demo-row code,font,500
+apps/client/src/settings/release-page.css,324,.theme-demo-card figcaption,font,400
+apps/client/src/settings/release-page.css,329,.theme-demo-card figcaption code,font,600
+apps/client/src/settings/release-page.css,369,.cardmenu-demo-head,font,600
+apps/client/src/settings/release-page.css,407,.history-faces-version,font,600
+apps/client/src/settings/release-page.css,438,.history-eyebrow,font,600
+apps/client/src/settings/release-page.css,444,.history-now-version,font,300
+apps/client/src/settings/release-page.css,456,.history-now-when,font,400
+apps/client/src/settings/release-page.css,460,".history-now-when code, .history-row-sha code",font,500
+apps/client/src/settings/release-page.css,468,.history-newer,font,500
+apps/client/src/settings/release-page.css,478,.history-h,font,600
+apps/client/src/settings/release-page.css,495,.history-changes li,font,400
+apps/client/src/settings/release-page.css,516,.history-tally,font,400
+apps/client/src/settings/release-page.css,520,.history-tally b,font-weight,600
+apps/client/src/settings/release-page.css,578,.history-pill,font,600
+apps/client/src/settings/release-page.css,588,.history-row-title,font,500
+apps/client/src/settings/release-page.css,596,.history-row-meta,font,400
+apps/client/src/settings/release-page.css,601,.history-has-post,font-weight,600
+apps/client/src/settings/release-page.css,611,.history-row-sha,font,400
+apps/client/src/settings/release-page.css,621,.history-cut,font,400
+apps/client/src/settings/settings-space.css,36,.settings-strip h1,font,600
+apps/client/src/settings/settings-space.css,48,.settings-strip-link,font,500
+apps/client/src/settings/settings-space.css,100,".set-group-head h2, .set-group .update-settings h2",font,600
+apps/client/src/settings/settings-space.css,108,.set-group-head p,font,400
+apps/client/src/settings/settings-space.css,114,.set-count,font,500
+apps/client/src/settings/settings-space.css,142,.set-row-name,font,600
+apps/client/src/settings/settings-space.css,147,.set-row-detail,font,400
+apps/client/src/settings/settings-space.css,172,.set-seg-btn,font,500
+apps/client/src/settings/settings-space.css,203,.set-pick,font,500
+apps/client/src/settings/settings-space.css,209,.set-empty,font,400
+apps/client/src/settings/settings-space.css,303,.avatar-tile figcaption,font,400
+apps/client/src/settings/settings-space.css,308,.avatar-tile figcaption b,font,600
+apps/client/src/settings/settings-space.css,357,.design-provider,font,500
+apps/client/src/settings/settings-space.css,386,.people-you,font,600
+apps/client/src/settings/settings.css,36,.settings-tab,font,500
+apps/client/src/settings/settings.css,74,.kb-title h2,font,600
+apps/client/src/settings/settings.css,97,".kb-title code, .kb-card-body code",font,500
+apps/client/src/settings/settings.css,105,.kb-moved-count,font-weight,600
+apps/client/src/settings/settings.css,126,.kb-chip,font,500
+apps/client/src/settings/settings.css,158,".kb-select, .kb-search",font,500
+apps/client/src/settings/settings.css,238,.kb-col-name,font,600
+apps/client/src/settings/settings.css,257,.kb-col-count,font,600
+apps/client/src/settings/settings.css,319,.kb-card-title,font,600
+apps/client/src/settings/settings.css,328,.kb-card-meta,font,500
+apps/client/src/settings/settings.css,359,.kb-card-issue.is-local,font-weight,600
+apps/client/src/settings/settings.css,413,.kb-new-title,font,600
+apps/client/src/settings/settings.css,416,.kb-new-body,font,400
+apps/client/src/settings/settings.css,451,.kb-card-moved,font,500
+apps/client/src/settings/settings.css,487,.kb-move,font,500
+apps/client/src/settings/settings.css,496,.kb-move select,font,500
+apps/client/src/settings/settings.css,542,.services-name,font,600
+apps/client/src/settings/settings.css,634,.releases-version,font,600
+apps/client/src/settings/settings.css,642,.releases-running,font,600
+apps/client/src/settings/settings.css,653,.releases-post h2,font,600
+apps/client/src/settings/settings.css,674,.releases-body h2,font,600
+apps/client/src/settings/settings.css,717,.places-field,font,400
+apps/client/src/sheets/sheet.css,60,.sheet-size,font,500
+apps/client/src/sheets/sheet.css,84,.sheet-name-box,font,600
+apps/client/src/sheets/sheet.css,96,.sheet-fx,font,600
+apps/client/src/sheets/sheet.css,106,.sheet-bar-input,font,500
+apps/client/src/sheets/sheet.css,122,.sheet-hint,font,500
+apps/client/src/sheets/sheet.css,135,.sheet-suggest,font,500
+apps/client/src/sheets/sheet.css,141,".sheet-suggest b, .sheet-signature b",font-weight,600
+apps/client/src/sheets/sheet.css,150,.sheet-signature i,font,500
+apps/client/src/sheets/sheet.css,197,".sheet-corner, .sheet-colhead, .sheet-num",font,600
+apps/client/src/sheets/sheet.css,233,.sheet-cell,font,400
+apps/client/src/sheets/sheet.css,237,.sheet-cell.is-header,font-weight,600
+apps/client/src/sheets/sheet.css,293,.sheet-editor,font,500
+apps/client/src/sheets/sheet.css,306,.sheet-status,font,500
+apps/client/src/sheets/sheet.css,341,.sheet-eyebrow,font,600
+apps/client/src/sheets/sheet.css,350,.sheet-eyebrow i,font-weight,500
+apps/client/src/sheets/sheet.css,363,.sheet-none,font,500
+apps/client/src/sheets/sheet.css,376,.sheet-chip,font,500
+apps/client/src/sheets/sheet.css,410,.sheet-find,font,500
+apps/client/src/sheets/sheet.css,428,.sheet-names-label,font,500
+apps/client/src/sheets/sheet.css,451,.sheet-tab-section,font,600
+apps/client/src/sheets/sheet.css,464,.sheet-tab,font,500
+apps/client/src/sheets/sheet.css,473,.sheet-tab.is-on,font-weight,600
+apps/client/src/sheets/sheet.css,515,.design-channel em,font,500
+apps/client/src/sheets/sheet.css,539,.design-channel-section > span,font,600
+apps/client/src/sheets/sheet.css,554,.design-channel-card > b,font,600
+apps/client/src/shell/agentSetup.css,16,.setup-ready,font,400
+apps/client/src/shell/agentSetup.css,53,.setup-key-stored,font,400
+apps/client/src/shell/agentSetup.css,60,.setup-key-stored code,font,500
+apps/client/src/shell/agentSetup.css,90,.setup-confirm p,font,400
+apps/client/src/shell/agentSetup.css,162,.setup-model-name b,font,600
+apps/client/src/shell/agentSetup.css,170,.setup-model-name code,font,400
+apps/client/src/shell/agentSetup.css,177,.setup-latest,font,600
+apps/client/src/shell/agentSetup.css,196,.setup-mcp-head,font,600
+apps/client/src/shell/agentSetup.css,214,.setup-mcp-cmd code,font,400
+apps/client/src/shell/agentSetup.css,247,.setup-t3-agent,font,500
+apps/client/src/shell/agentSetup.css,273,.setup-older,font,400
+apps/client/src/shell/agentSetup.css,323,.add-kind-t3,font,700
+apps/client/src/shell/agentSetup.css,352,.setup-fed-label,font,500
+apps/client/src/shell/agentSetup.css,357,.setup-fed-label i,font,400
+apps/client/src/shell/agentSetup.css,367,.setup-fed-field input,font,400
+apps/client/src/shell/agentSetup.css,380,.setup-fed-hint,font,400
+apps/client/src/shell/agentSetup.css,397,.setup-fed-set dt,font,500
+apps/client/src/shell/agentSetup.css,405,.setup-fed-set code,font,400
+apps/client/src/shell/agentSetup.css,417,.setup-mcp-label,font,600
+apps/client/src/shell/browser-tool.css,53,.btool-tab,font,500
+apps/client/src/shell/browser-tool.css,104,.btool-tab-x,font,500
+apps/client/src/shell/browser-tool.css,200,.btool-held,font,500
+apps/client/src/shell/browser-tool.css,236,.btool-did,font,400
+apps/client/src/shell/browser-tool.css,253,.btool-did b,font-weight,600
+apps/client/src/shell/browser-tool.css,289,.btool-sheet,font,400
+apps/client/src/shell/browser-tool.css,304,.btool-sheet-from,font,500
+apps/client/src/shell/browser-tool.css,389,".host-page-seen, .host-page-note",font,500
+apps/client/src/shell/browser-tool.css,397,.host-page-seen b,font-weight,600
+apps/client/src/shell/crew.css,53,.crew-name,font,600
+apps/client/src/shell/crew.css,58,.crew-with,font-weight,500
+apps/client/src/shell/crew.css,68,.crew-doing,font,500
+apps/client/src/shell/crew.css,122,.crew-guide,font,500
+apps/client/src/shell/crew.css,126,.crew-guide b,font-weight,600
+apps/client/src/shell/crew.css,180,.hud-talk-count,font,700
+apps/client/src/shell/crew.css,246,.talk-heard,font,500
+apps/client/src/shell/crew.css,260,.talk-hints,font,500
+apps/client/src/shell/crew.css,283,.crew-row,font,500
+apps/client/src/shell/crew.css,303,.crew-row-name,font-weight,600
+apps/client/src/shell/crew.css,331,.crew-row-btn,font,600
+apps/client/src/shell/crew.css,408,.crew-demo-card,font,500
+apps/client/src/shell/crew.css,418,.crew-demo-sheet b,font-weight,600
+apps/client/src/shell/crew.css,458,.card-maker,font,600
+apps/client/src/shell/crew.css,534,.level-bar,font,500
+apps/client/src/shell/crew.css,599,.level-here,font-weight,600
+apps/client/src/shell/crew.css,605,.level-glyph,font-weight,400
+apps/client/src/shell/crew.css,618,.level-make,font,500
+apps/client/src/shell/crew.css,625,.level-make.is-go,font-weight,600
+apps/client/src/shell/flow.css,20,.port-card,font,600
+apps/client/src/shell/flow.css,45,".port-card .port-peek, .port-card .port-hint",font-weight,400
+apps/client/src/shell/flow.css,55,.flow-sample,font,400
+apps/client/src/shell/flow.css,88,.flow-sample th,font-weight,600
+apps/client/src/shell/flow.css,98,.flow-sample.is-fields b,font-weight,600
+apps/client/src/shell/flow.css,145,.flow-chip > span,font,500
+apps/client/src/shell/flow.css,273,.wire-bar button,font,600
+apps/client/src/shell/flow.css,304,.table-feed,font,500
+apps/client/src/shell/flow.css,363,.table-feed-lens input,font,400
+apps/client/src/shell/guidecard.css,52,.guide-title,font,600
+apps/client/src/shell/guidecard.css,59,.guide-body,font,400
+apps/client/src/shell/guidecard.css,71,.guide-steps,font,400
+apps/client/src/shell/phone.css,164,.top-more-label,font,500
+apps/client/src/shell/shell.css,6,body,font,400
+apps/client/src/shell/shell.css,57,.f-skip-link,font,600
+apps/client/src/shell/shell.css,234,.top-btn,font,500
+apps/client/src/shell/shell.css,286,"button.tab, .tab-main",font,500
+apps/client/src/shell/shell.css,467,.pane-eyebrow,font,600
+apps/client/src/shell/shell.css,510,.pane-row,font,500
+apps/client/src/shell/shell.css,581,.pane-me b,font-weight,600
+apps/client/src/shell/shell.css,674,.profile-photo-hint,font,600
+apps/client/src/shell/shell.css,692,.profile-who b,font,600
+apps/client/src/shell/shell.css,717,.pane-signout,font,400
+apps/client/src/shell/shell.css,751,.session-title,font,600
+apps/client/src/shell/shell.css,766,.session-runtime,font,500
+apps/client/src/shell/shell.css,798,.plan-count,font,500
+apps/client/src/shell/shell.css,803,.plan-goal,font,500
+apps/client/src/shell/shell.css,831,.plan-box,font,700
+apps/client/src/shell/shell.css,939,.s-step,font,500
+apps/client/src/shell/shell.css,1025,.session-input textarea,font,400
+apps/client/src/shell/shell.css,1086,.search-field,font,400
+apps/client/src/shell/shell.css,1105,.search-chip,font,500
+apps/client/src/shell/shell.css,1170,.search-tile-name,font,500
+apps/client/src/shell/shell.css,1224,.search-row-title,font,500
+apps/client/src/shell/shell.css,1239,.search-row-snip mark,font-weight,600
+apps/client/src/shell/shell.css,1243,.search-row-src,font,600
+apps/client/src/shell/shell.css,1271,.clip-btn,font,600
+apps/client/src/shell/shell.css,1367,.held-name,font,500
+apps/client/src/shell/shell.css,1379,.held-title,font,500
+apps/client/src/shell/shell.css,1386,.held-src,font,600
+apps/client/src/shell/shell.css,1404,.held-count,font,600
+apps/client/src/shell/shell.css,1506,.clipboard.is-empty b,font-weight,600
+apps/client/src/shell/shell.css,1536,.clip-n,font,600
+apps/client/src/shell/shell.css,1545,.clip-clear,font,500
+apps/client/src/shell/shell.css,1678,.clip-all b,font,600
+apps/client/src/shell/shell.css,1855,".hud-search, .hud-zoom",font,500
+apps/client/src/shell/shell.css,1951,.hud-icon-text,font,500
+apps/client/src/shell/shell.css,1978,.hud-ask-text,font,500
+apps/client/src/shell/shell.css,2071,".presence-avatar, .me-avatar",font,700
+apps/client/src/shell/shell.css,2181,.peer-name,font,600
+apps/client/src/shell/shell.css,2335,.pipe-label,font,600
+apps/client/src/shell/shell.css,2406,.pipe-tip b i,font-weight,600
+apps/client/src/shell/shell.css,2467,.icon-btn.panel-chip,font,700
+apps/client/src/shell/shell.css,2564,.port-label,font,600
+apps/client/src/shell/shell.css,2584,.port-dir,font-weight,500
+apps/client/src/shell/shell.css,2590,.port-link,font-weight,400
+apps/client/src/shell/shell.css,2598,.port-link b,font-weight,600
+apps/client/src/shell/shell.css,2608,.port-link-arrow,font-weight,700
+apps/client/src/shell/shell.css,2616,.port-label i,font-weight,600
+apps/client/src/shell/shell.css,2620,.port-label .port-value,font,400
+apps/client/src/shell/shell.css,2630,.port-label .port-hint,font-weight,400
+apps/client/src/shell/shell.css,2708,.frame-poster-name,font,600
+apps/client/src/shell/shell.css,2754,.machine-hold-title,font,600
+apps/client/src/shell/shell.css,2760,.machine-hold-reason,font,400
+apps/client/src/shell/shell.css,2771,.machine-hold-note,font,500
+apps/client/src/shell/shell.css,2813,.file-text,font,400
+apps/client/src/shell/shell.css,2819,.file-card-glyph,font,700
+apps/client/src/shell/shell.css,2865,.cad-ext,font,700
+apps/client/src/shell/shell.css,2908,.tray-kind,font,700
+apps/client/src/shell/shell.css,2919,.tray-detail,font,500
+apps/client/src/shell/shell.css,2938,.tray-look,font,600
+apps/client/src/shell/shell.css,2992,.tray-act b,font,600
+apps/client/src/shell/shell.css,3004,.tray-act span,font,400
+apps/client/src/shell/shell.css,3056,.cad-feed-source,font,600
+apps/client/src/shell/shell.css,3063,.cad-feed-meta,font,500
+apps/client/src/shell/shell.css,3102,.connector-name,font,600
+apps/client/src/shell/shell.css,3120,.connector-status,font,600
+apps/client/src/shell/shell.css,3145,.connector-summary,font,500
+apps/client/src/shell/shell.css,3148,.connector-summary.is-small,font,400
+apps/client/src/shell/shell.css,3171,.metric-value,font,700
+apps/client/src/shell/shell.css,3210,.connector-offline-title,font,600
+apps/client/src/shell/shell.css,3214,.connector-offline-reason,font,400
+apps/client/src/shell/shell.css,3248,.ask-assignee,font,600
+apps/client/src/shell/shell.css,3251,.ask-prompt,font,400
+apps/client/src/shell/shell.css,3308,.agent-what-ask,font,600
+apps/client/src/shell/shell.css,3315,.agent-what-text,font,400
+apps/client/src/shell/shell.css,3349,.agent-output,font,400
+apps/client/src/shell/shell.css,3399,.cmd-field input,font,400
+apps/client/src/shell/shell.css,3438,.cmd-row,font,400
+apps/client/src/shell/shell.css,3473,.cmd-row-hint mark,font-weight,600
+apps/client/src/shell/shell.css,3481,.cmd-src,font,600
+apps/client/src/shell/shell.css,3624,.activity-who,font-weight,600
+apps/client/src/shell/shell.css,3650,.toast,font,500
+apps/client/src/shell/shell.css,3690,.present-title h2,font,600
+apps/client/src/shell/shell.css,3750,.present-slide-num,font,700
+apps/client/src/shell/shell.css,3757,.present-slide-name,font,600
+apps/client/src/shell/shell.css,3783,.f-input,font,400
+apps/client/src/shell/shell.css,3854,.login-title,font,600
+apps/client/src/shell/shell.css,3888,.login-or,font,500
+apps/client/src/shell/shell.css,3926,.signin-code-value,font,600
+apps/client/src/shell/shell.css,4001,.design-nav-brand,font,600
+apps/client/src/shell/shell.css,4027,.design-search input,font,400
+apps/client/src/shell/shell.css,4066,.design-nav-chapter,font,600
+apps/client/src/shell/shell.css,4078,.design-nav-count,font,500
+apps/client/src/shell/shell.css,4092,.design-nav-section,font,400
+apps/client/src/shell/shell.css,4104,.design-nav-section.is-here,font-weight,500
+apps/client/src/shell/shell.css,4200,.design-head h1,font,600
+apps/client/src/shell/shell.css,4249,.design-section-head h2,font,600
+apps/client/src/shell/shell.css,4284,.swatch code,font,500
+apps/client/src/shell/shell.css,4509,.keys-os,font,600
+apps/client/src/shell/shell.css,4513,.keys-here,font-weight,400
+apps/client/src/shell/shell.css,4547,.adapt-head,font-weight,600
+apps/client/src/shell/shell.css,4551,.adapt-deco,font-weight,400
+apps/client/src/shell/shell.css,4628,.stage-edit,font,400
+apps/client/src/shell/shell.css,4667,.stage-status,font,600
+apps/client/src/shell/shell.css,4702,.stage-progress,font,600
+apps/client/src/shell/shell.css,4731,".stage-settings select, .stage-settings input",font,400
+apps/client/src/shell/shell.css,4812,.artifact-name,font,600
+apps/client/src/shell/shell.css,4818,.artifact-note,font,400
+apps/client/src/shell/shell.css,4866,.stage-checklist button,font,400
+apps/client/src/shell/shell.css,4918,.stage-over,font-weight,600
+apps/client/src/shell/shell.css,4996,.stage-name,font,600
+apps/client/src/shell/shell.css,5041,".connector-live, .connector-provenance",font,600
+apps/client/src/shell/shell.css,5075,.connector-strip-label,font,600
+apps/client/src/shell/shell.css,5165,.floor-demo-card,font,500
+apps/client/src/shell/shell.css,5186,.view-only,font,600
+apps/client/src/shell/shell.css,5226,.person-dot,font,600
+apps/client/src/shell/shell.css,5239,.person-role-pick,font,500
+apps/client/src/shell/shell.css,5267,.egress-name,font,600
+apps/client/src/shell/shell.css,5278,.egress-badge,font,500
+apps/client/src/shell/shell.css,5297,.egress-sends,font,400
+apps/client/src/shell/shell.css,5302,.egress-state,font,500
+apps/client/src/shell/shell.css,5363,.offline-pill,font,600
+apps/client/src/shell/shell.css,5405,.hud-heard,font,500
+apps/client/src/shell/shell.css,5485,.cad-info,font,500
+apps/client/src/shell/shell.css,5525,.upload-tray,font,500
+apps/client/src/shell/shell.css,5540,.upload-state,font,700
+apps/client/src/shell/shell.css,5560,.upload-title,font,600
+apps/client/src/shell/shell.css,5580,.upload-btn,font,500
+apps/client/src/shell/shell.css,5641,.upload-row-glyph,font-weight,700
+apps/client/src/shell/shell.css,5698,.upload-row-retry,font,600
+apps/client/src/shell/shell.css,5773,.places-crumbs button,font,500
+apps/client/src/shell/shell.css,5781,.places-crumbs button.is-here,font-weight,600
+apps/client/src/shell/shell.css,5786,.places-size,font-weight,500
+apps/client/src/shell/shell.css,5844,.places-ask,font,400
+apps/client/src/shell/shell.css,5878,.places-approve-field,font,400
+apps/client/src/shell/shell.css,5900,.places-approve-note,font,400
+apps/client/src/shell/shell.css,6014,.fs-bar,font,500
+apps/client/src/shell/shell.css,6017,.fs-title,font-weight,600
+apps/client/src/shell/shell.css,6134,.tool-name,font,600
+apps/client/src/shell/shell.css,6182,.tool-empty,font,400
+apps/client/src/shell/shell.css,6186,.tool-empty b,font,600
+apps/client/src/shell/shell.css,6197,.tool-note,font,400
+apps/client/src/shell/shell.css,6220,.tool-term-head,font,500
+apps/client/src/shell/shell.css,6230,.tool-term-head code,font,500
+apps/client/src/shell/shell.css,6265,".tool-addr-field, .tool-filter",font,400
+apps/client/src/shell/shell.css,6321,.tool-count,font-weight,500
+apps/client/src/shell/shell.css,6352,.tool-log-subject,font,500
+apps/client/src/shell/shell.css,6356,.tool-log-meta,font,400
+apps/client/src/shell/shell.css,6360,.tool-log-meta code,font,500
+apps/client/src/shell/shell.css,6370,.tool-log-body,font,400
+apps/client/src/shell/shell.css,6379,.tool-release summary,font,500
+apps/client/src/shell/shell.css,6388,.tool-agents,font,400
+apps/client/src/shell/shell.css,6397,.tool-agents b,font-weight,600
+apps/client/src/shell/shell.css,6552,.remote-nudge,font,500
+apps/client/src/shell/shell.css,6564,.remote-nudge-words b,font-weight,600
+apps/client/src/shell/spaces.css,54,.tab-rename,font,500
+apps/client/src/shell/spaces.css,68,.pane-rename,font,500
+apps/client/src/shell/spaces.css,109,.tab-new-item,font,500
+apps/client/src/shell/spaces.css,120,.tab-new-name,font-weight,600
+apps/client/src/shell/spaces.css,161,.pane-seg-btn,font,500
+apps/client/src/shell/spaces.css,187,.space-row.is-folder .pane-label,font-weight,600
+apps/client/src/shell/spaces.css,224,.space-move-pick,font,500
+apps/client/src/shell/spaces.css,237,.pane-sub,font,500
+apps/client/src/shell/spaces.css,251,.info-name,font,600
+apps/client/src/shell/spaces.css,298,.info-pick,font,500
+apps/client/src/shell/spaces.css,436,.grid-caret,font,500
+apps/client/src/shell/spaces.css,472,.grid-top-drop,font,500
+apps/client/src/shell/spaces.css,509,.pane-today .pane-label,font-weight,600
+apps/client/src/shell/spaces.css,563,.pane-badge,font,700
+apps/client/src/shell/spaces.css,591,.detail-meta,font,500
+apps/client/src/shell/spaces.css,603,.detail-code,font,400
+apps/client/src/shell/spaces.css,626,.detail-step-head,font,400
+apps/client/src/shell/spaces.css,630,.detail-step-head code,font,400
+apps/client/src/shell/spaces.css,634,.detail-goal,font,600
+apps/client/src/shell/spaces.css,640,.detail-plan li,font,400
+apps/client/src/shell/spaces.css,815,.pane-more-name,font,600
+apps/client/src/shell/spaces.css,821,.pane-more-hint,font,400
+apps/client/src/shell/spaces.css,1039,.top-today,font,500
+apps/client/src/shell/spaces.css,1108,.tab-pill,font,600
+apps/client/src/shell/spaces.css,1200,.top-bar .tab.is-space.is-current .tab-title,font-weight,700
+apps/client/src/shell/spaces.css,1281,.here-face,font,700
+apps/client/src/shell/spaces.css,1298,.here-more,font,500
+apps/client/src/shell/trailmarks.css,80,.trail-more,font,600
+apps/client/src/shell/trailmarks.css,101,.trail-tip,font,500
+apps/client/src/shell/trailmarks.css,106,.trail-tip b,font-weight,600
+apps/client/src/shell/trailmarks.css,147,.trail-note-tab,font,500
+apps/client/src/shell/trailmarks.css,159,.trail-note-who,font,700
+apps/client/src/shell/trailmarks.css,180,.trail-note-open,font,500
+apps/client/src/shell/trailmarks.css,204,".trail-note-when, .trail-note-hint",font,500
+apps/client/src/shell/trailmarks.css,217,.trail-note-input,font,500
+apps/client/src/shell/trailmarks.css,242,.trail-path-stop text,font,700
+apps/client/src/shell/trailmarks.css,274,.trail-demo-title,font,600
+apps/client/src/shell/trailmarks.css,278,.trail-demo-lines,font,400
+apps/client/src/shell/trailmarks.css,283,.trail-demo-label,font,500
+apps/client/src/t3/t3threads.css,10,.t3t,font,400
+apps/client/src/t3/t3threads.css,18,.t3t-head,font,600
+apps/client/src/t3/t3threads.css,28,.t3t-count,font,500
+apps/client/src/t3/t3threads.css,32,.t3t-new,font,500
+apps/client/src/t3/t3threads.css,51,.t3t-group,font,600
+apps/client/src/t3/t3threads.css,137,.t3t-title,font-weight,500
+apps/client/src/t3/t3threads.css,141,".t3t-row[data-state="" ""] .t3t-title",font-weight,400
+apps/client/src/t3/t3threads.css,149,.t3t-kind,font,600
+apps/client/src/t3/t3threads.css,164,.t3t-age,font,500
+apps/client/src/t3/t3threads.css,186,.t3t-pr,font,500
+apps/client/src/t3/t3threads.css,229,.t3t-older,font,600
+apps/client/src/timeline/timeline.css,35,.tl-band,font,400
+apps/client/src/timeline/timeline.css,92,.tl-title,font-weight,600
+apps/client/src/timeline/timeline.css,147,".tl-speed, .tl-range",font,600
+apps/client/src/timeline/timeline.css,163,.tl-when,font,600
+apps/client/src/timeline/timeline.css,179,".tl-now, .tl-follow",font,600
+apps/client/src/timeline/timeline.css,197,.tl-nearest b,font-weight,600
+apps/client/src/timeline/timeline.css,241,.tl-name,font,600
+apps/client/src/timeline/timeline.css,308,.tl-begins-words,font,600
+apps/client/src/timeline/timeline.css,336,.tl-marker-name,font,600
+apps/client/src/timeline/timeline.css,363,.tl-tip-head b,font-weight,600
+apps/client/src/timeline/timeline.css,390,.tl-tick,font,500
+apps/client/src/timeline/timeline.css,417,.tl-eyebrow,font,600
+apps/client/src/timeline/timeline.css,450,.tl-said,font,400
+apps/client/src/timeline/timeline.css,477,.tl-said-main b,font-weight,600
+apps/client/src/timeline/timeline.css,534,.tl-note-main,font,400
+apps/client/src/timeline/timeline.css,540,.tl-note-head b,font-weight,600
+apps/client/src/timeline/timeline.css,580,.tl-link,font,600
+apps/client/src/timeline/timeline.css,642,.tl-section,font,400
+apps/client/src/timeline/timeline.css,834,.tl-banner-now,font,600
+apps/client/src/timeline/timeline.css,838,.tl-banner-now kbd,font,500
+apps/client/src/timeline/timeline.css,874,.tldemo-section-head,font-weight,600
+apps/client/src/today/today.css,106,.today-ghost,font,500
+apps/client/src/today/today.css,119,.today-me,font,700
+apps/client/src/today/today.css,155,.today-said,font,500
+apps/client/src/today/today.css,163,.today-answered,font,400
+apps/client/src/today/today.css,172,.today-eyebrow,font,600
+apps/client/src/today/today.css,183,.today-line,font,300
+apps/client/src/today/today.css,201,.today-sub,font,400
+apps/client/src/today/today.css,229,.today-composer input,font,400
+apps/client/src/today/today.css,289,.today-panel-title,font,600
+apps/client/src/today/today.css,343,".today-empty, .today-source",font,400
+apps/client/src/today/today.css,383,.today-link,font,600
+apps/client/src/today/today.css,449,.today-glyph,font,600
+apps/client/src/today/today.css,470,.today-row-title,font,600
+apps/client/src/today/today.css,477,.today-row-why,font,400
+apps/client/src/today/today.css,489,.today-row-board,font,500
+apps/client/src/today/today.css,516,.today-check,font,700
+apps/client/src/today/today.css,538,.today-goal-title,font,600
+apps/client/src/today/today.css,545,.today-goal-detail,font,400
+apps/client/src/today/today.css,549,.today-goal-detail b,font-weight,600
+apps/client/src/today/today.css,570,.today-goal-pct,font,500
+apps/client/src/today/today.css,582,.today-add input,font,400
+apps/client/src/today/today.css,617,.today-chip,font,500
+apps/client/src/today/today.css,650,.today-chip-glyph,font,600
+apps/client/src/today/today.css,866,".today-state .today-row-title, .today-state .today-goal-title",font,600
+apps/client/src/today/today.css,927,.shiba-talk .shiba-prose,font,400
+apps/client/src/today/today.css,933,.shiba-talk.is-large .shiba-prose > p:first-child,font,300
+apps/client/src/today/today.css,972,.shiba-fold,font,500
+apps/client/src/today/today.css,1021,.shiba-plan-head,font,600
+apps/client/src/today/today.css,1027,.shiba-plan-goal,font,600
+apps/client/src/today/today.css,1033,.shiba-plan-steps,font,400
+apps/client/src/today/today.css,1128,.today-notices-act,font,600
+apps/client/src/today/today.css,1167,.today-notice:not(.is-unseen) .today-row-title,font-weight,500
+apps/client/src/today/today.css,1214,.today-tab,font,500
+apps/client/src/today/today.css,1233,".today-tab[aria-selected="" ""]",font-weight,600
+apps/client/src/today/today.css,1251,.today-tab-n,font,600
+apps/client/src/today/today.css,1315,.today-card-more,font,400
+apps/client/src/today/today.css,1382,.today-app-tile-name,font,500
+apps/client/src/today/today.css,1424,.today-app-pair > .today-app-open,font,500
+apps/client/src/today/today.css,1481,".today-state .today-field, .today .today-add input",font,400
+apps/client/src/today/today.css,1531,.today-btn,font,600
+apps/client/src/today/today.css,1568,.today-btn.is-quiet,font-weight,500
+apps/client/src/today/today.css,1583,.today-tag,font,500
+apps/client/src/today/today.css,1588,.today-error,font,500
+apps/client/src/today/today.css,1607,.today-people li,font,500
+apps/client/src/today/today.css,1620,.today-assigned,font,500
+apps/client/src/today/today.css,1641,.today-mine-name,font,300
+apps/client/src/today/today.css,1645,.today-mine-role,font,400
+apps/client/src/today/today.css,1671,.today-note-link,font,500
+apps/client/src/today/today.css,1685,.today-note-where,font-weight,400
+apps/client/src/today/today.css,1704,.today-picker-row,font,500
+apps/client/src/trail/trail.css,52,.trail-title h2,font-weight,600
+apps/client/src/trail/trail.css,59,".trail-eyebrow, .trail-kicker",font-weight,600
+apps/client/src/trail/trail.css,69,.trail-kicker,font-weight,500
+apps/client/src/trail/trail.css,297,.trail-node-name,font-weight,600
+apps/client/src/trail/trail.css,390,.trail-chip,font-weight,700
+apps/client/src/trail/trail.css,421,.trail-flag,font-weight,600
+apps/client/src/trail/trail.css,431,.trail-busy,font-weight,600
+apps/client/src/trail/trail.css,653,.trail-capsule-head b,font-weight,600
+apps/client/src/trail/trail.css,803,.trail-face,font-weight,700
+apps/client/src/trail/trail.css,823,.trail-run-who b,font-weight,600
+apps/client/src/trail/trail.css,837,.trail-run-state,font-weight,600
+apps/client/src/trail/trail.css,867,.trail-run-home,font-weight,600
+apps/client/src/update/update.css,21,.update-card,font,500
+apps/client/src/update/update.css,168,.update-card-close,font,400
+apps/client/src/update/update.css,187,.update-card-quiet,font,500
+apps/client/src/update/update.css,225,.update-settings h2,font,600
+apps/client/src/update/update.css,240,.update-settings-version,font,500

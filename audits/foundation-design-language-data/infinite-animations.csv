@@ -1,0 +1,81 @@
+file,line,selector,val
+apps/client/src/App.css,431,.slack-mark.is-busy .slack-glyph,slack-reading 0.9s linear infinite
+apps/client/src/App.css,450,.slack-mark.is-live .slack-mark-dot,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/App.css,1243,.cell-drop-highlight,drop-glow 1.1s ease-in-out infinite
+apps/client/src/App.css,1350,.rebind-highlight,drop-glow 1.1s ease-in-out infinite
+apps/client/src/App.css,4738,.pin-pulse,pin-pulse 2.2s ease-out infinite
+apps/client/src/App.css,4843,.note-writer::before,note-writer-breathe 1.6s var(--ease-out-soft) infinite alternate
+apps/client/src/characters/agentpane.css,76,.agent-profile-status.is-working .council-dot,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/characters/agentpane.css,715,.agent-composer-btn.is-live,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,24,.avatar-still,avatar-breathe 4.2s var(--ease-out-soft) infinite alternate
+apps/client/src/characters/council.css,33,".avatar-3d > .avatar-still, .avatar-mesh > .avatar-still",avatar-shimmer 1.5s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,400,.council-mark.is-state.is-working,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,443,".council-bar-live > i, .run-dots > i",council-beat 1.1s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,479,.council-bar.is-working::after,council-sweep 1.8s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,697,.council-ghost .council-figure > *,council-ghost-idle 4.2s ease-in-out infinite alternate
+apps/client/src/characters/council.css,863,.council-say-btn.is-live,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,1475,.run-step.is-active .run-step-mark,f-breathe 1.8s var(--ease-out-soft) infinite
+apps/client/src/characters/council.css,1706,.run-trace-step.is-live .run-trace-mark,council-beat 1.1s var(--ease-out-soft) infinite
+apps/client/src/chat/chat.css,386,.chat-side-typing,chat-typing 1.2s var(--ease-out-soft) infinite
+apps/client/src/chat/sidechats.css,104,.side-pane .pane-scroll.is-chat-target,chat-pins-pulse 1.4s var(--ease-out-soft) infinite
+apps/client/src/chat/tabs/agents.css,153,.cfa-state.is-working,cfa-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/chat/tabs/agents.css,265,".cfa-face.is-thinking, .cfa-face.is-talking",cfa-line 1.4s var(--ease-out-soft) infinite
+apps/client/src/chat/tabs/inbox.css,456,.chat-draft.is-sending .chat-draft-dot,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/components/sectionCrew.css,40,.crew-face.is-working::after,crew-face-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/components/sectionCrew.css,1375,.bg-task.is-working .bg-task-text b::before,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/components/text-view.css,85,.fx-wave .text-letter,text-wave 1.8s var(--ease-out-soft) infinite
+apps/client/src/components/text-view.css,113,.fx-shimmer,text-shimmer 3s linear infinite
+apps/client/src/notes/notes.css,341,.note-rec-on,note-rec-breathe 1.2s var(--ease-move) infinite alternate
+apps/client/src/panels/live.css,56,.huddle-rec-dot,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/panels/live.css,1673,.machine-hero-mark.is-busy,machine-hero-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/panels/local.css,91,.local-shot-wait,local-wait 1.5s linear infinite
+apps/client/src/panels/local.css,267,.local-steps li.is-doing .local-tick,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/panels/pipeline.css,160,.pipe-busy,"pipe-breathe 1.2s var(--ease-out-soft, ease-out) infinite alternate"
+apps/client/src/panels/plancard.css,312,.pc-say.is-recording .pc-rec-dot,pc-rec 1.2s var(--ease-move) infinite alternate
+apps/client/src/panels/replay.css,138,.rp-tile.is-saying .rp-portrait,rp-pulse 1.1s var(--ease-out-soft) infinite
+apps/client/src/panels/uploader.css,172,[data-up-running] .up-upload,up-breathe 1.4s var(--ease-out-soft) infinite alternate
+apps/client/src/rune/rune.css,72,.rune-mark.is-loading .rune-mark-dot,f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/server/server.css,86,".server-switch-dot[data-tone="" ""]",server-switch-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/settings/settings.css,387,.kb-spin,spin 0.8s linear infinite
+apps/client/src/shell/browser-tool.css,144,.btool-load.is-on::before,btool-run 1.1s var(--ease-move) infinite
+apps/client/src/shell/crew.css,36,.crew-spark,f-breathe 1.4s var(--ease-out-soft) infinite
+apps/client/src/shell/crew.css,233,.talk-level.is-on:not(.has-mic) span,talk-breathe 1.1s var(--ease-out-soft) infinite alternate
+apps/client/src/shell/crew.css,295,.crew-row.is-working .crew-row-dot,f-breathe 1.4s var(--ease-out-soft) infinite
+apps/client/src/shell/crew.css,509,.crew-cursor.is-pointing .crew-laser,crew-laser 1.6s var(--ease-out-soft) infinite
+apps/client/src/shell/flow.css,201,.flow-chip.is-working > span::before,flow-spin 800ms linear infinite
+apps/client/src/shell/flow.css,342,.table-feed.is-working .table-feed-dot,flow-spin 800ms linear infinite
+apps/client/src/shell/shell.css,323,.tab-glyph.is-running,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,552,.f-dot.is-pulse,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,850,.plan-step.is-running .plan-box,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,966,.s-step.is-run .step-dot,f-breathe 1s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,1042,.session-mic.is-listening svg,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,1456,.held.is-waiting .held-card:last-child .held-wait,held-wait 1.1s var(--ease-move) infinite
+apps/client/src/shell/shell.css,2288,.pipe.is-sending .pipe-pulse,pipe-flow 1.2s linear infinite
+apps/client/src/shell/shell.css,2293,.wire-layer .pipe.is-hover .pipe-pulse,pipe-flow 2.4s linear infinite
+apps/client/src/shell/shell.css,2428,.agent-ring rect,ring-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,2728,.frame-poster-loading,shimmer 1.2s linear infinite
+apps/client/src/shell/shell.css,3411,.cmd-spin,spin 0.8s linear infinite
+apps/client/src/shell/shell.css,3533,.thinking-dots i,dot-bounce 1s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,4423,.ring-card,ring-outline 2.4s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,5057,.connector-live::before,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,5390,.hud-talk.is-on svg,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,5414,.hud-heard-dot,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/shell.css,5554,.upload-spin,spin 0.8s linear infinite
+apps/client/src/shell/shell.css,6107,.tool-btn-dot.is-starting,f-breathe 1.2s var(--ease-out-soft) infinite
+apps/client/src/shell/spaces.css,531,.shiba-dot::before,shiba-dot-turn 7s linear infinite
+apps/client/src/shell/spaces.css,535,.shiba-dot::after,shiba-dot-turn 11s linear infinite reverse
+apps/client/src/shell/spaces.css,1293,.here-face.is-agent.is-working,f-breathe 2.4s var(--ease-out-soft) infinite
+apps/client/src/t3/t3threads.css,115,".t3t-row[data-tone="" ""] .t3t-dot",t3t-pulse 1.6s var(--ease-out-soft) infinite
+apps/client/src/today/today.css,39,.shiba-fallback,shiba-breathe 6s ease-in-out infinite
+apps/client/src/today/today.css,252,".today-mic[aria-pressed="" ""]",shiba-breathe 1.6s ease-in-out infinite
+apps/client/src/today/today.css,411,[data-pointed],today-point 2.4s ease-in-out infinite
+apps/client/src/today/today.css,1055,".shiba-plan-step[data-status="" ""] .shiba-plan-box",f-breathe 1.6s var(--ease-out-soft) infinite
+apps/client/src/trail/trail.css,173,.trail-edge.is-active,trail-travel 1.8s linear infinite
+apps/client/src/trail/trail.css,358,.trail-ring-arc,trail-spin 1.3s linear infinite
+apps/client/src/trail/trail.css,441,.trail-busy i,trail-spin 1.3s linear infinite
+apps/client/src/trail/trail.css,621,.trail-capsule.is-live .trail-capsule-mark,council-beat 1.6s var(--ease-out-soft) infinite
+apps/client/src/trail/trail.css,814,.trail-face-ring,trail-spin 1.3s linear infinite
+apps/client/src/trail/trail.css,892,.trail-dots i,trail-pulse 1.6s var(--ease-out-soft) infinite
+apps/client/src/trail/trail.css,939,.trail-run-plan .is-active i,trail-pulse 1.6s var(--ease-out-soft) infinite
+apps/client/src/update/update.css,96,".update-card-glyph[data-phase="" ""] rect, .update-card-glyph[data-phase="" ""] rect, .update-card-glyph",update-card-course 1.4s var(--ease-out-soft) infinite
+apps/client/src/update/update.css,142,.update-card-bar[data-indeterminate] i,update-card-slide 1.2s var(--ease-move) infinite

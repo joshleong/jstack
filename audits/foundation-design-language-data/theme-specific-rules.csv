@@ -1,0 +1,19 @@
+file,line,selector,prop,val
+apps/client/src/characters/council.css,43,".is-night .avatar-3d > .avatar-still, .is-night .avatar-mesh > .avatar-still",filter,brightness(0) invert(1)
+apps/client/src/characters/council.css,44,".is-night .avatar-3d > .avatar-still, .is-night .avatar-mesh > .avatar-still",opacity,0.26
+apps/client/src/characters/council.css,638,.is-night .council-ghost-fade,opacity,0.2
+apps/client/src/characters/council.css,667,".is-night .council-ghost .council-figure .avatar-still, .is-night .council-ghost-plain",filter,brightness(0) invert(1)
+apps/client/src/shell/shell.css,419,"html[data-theme="" ""] .window-controls:not(.f-day, .is-demo) .win-btn",color,var(--color-frost)
+apps/client/src/shell/shell.css,420,"html[data-theme="" ""] .window-controls:not(.f-day, .is-demo) .win-btn",filter,"drop-shadow(0 1px 1.5px color-mix(in srgb, var(--color-room-shade) 70%, transpar"
+apps/client/src/shell/shell.css,423,"html[data-theme="" ""] .window-controls:not(.f-day, .is-demo) .win-btn.is-close:hover",color,var(--color-over-room)
+apps/client/src/shell/shell.css,424,"html[data-theme="" ""] .window-controls:not(.f-day, .is-demo) .win-btn.is-close:hover",filter,none
+apps/client/src/shell/shell.css,2129,.night-orb.is-night .orb-sun,transform,translateY(-26px)
+apps/client/src/shell/shell.css,2130,.night-orb.is-night .orb-sun,opacity,0
+apps/client/src/shell/shell.css,2133,.night-orb.is-night .orb-moon,transform,none
+apps/client/src/shell/shell.css,2134,.night-orb.is-night .orb-moon,opacity,1
+apps/client/src/shell/shell.css,6439,"html.is-night .tool-frame.is-themed, html[data-theme="" ""] .tool-frame.is-themed",color-scheme,dark
+apps/client/src/shell/shell.css,6585,":root:not([data-theme="" ""]) .floor-pane:is(.side-pane, .session)",background,"color-mix(in srgb, var(--color-void) 72%, transparent)"
+apps/client/src/shell/shell.css,6586,":root:not([data-theme="" ""]) .floor-pane:is(.side-pane, .session)",-webkit-backdrop-filter,var(--glass-blur)
+apps/client/src/shell/shell.css,6587,":root:not([data-theme="" ""]) .floor-pane:is(.side-pane, .session)",backdrop-filter,var(--glass-blur)
+apps/client/src/shell/spaces.css,1359,"html[data-theme="" ""] .pane-more-menu",background,"color-mix(in srgb, var(--color-room-shade) 78%, transparent)"
+apps/client/src/shell/spaces.css,1360,"html[data-theme="" ""] .pane-more-menu",backdrop-filter,blur(24px) saturate(1.2)
