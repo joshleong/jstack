@@ -145,6 +145,7 @@ on its own. Commit only when the person asked; push and open a PR only when they
 ## The jstack source
 
 `C:\Dev\jstack` (`[jstack] path` in `control.toml`). Install with
-`node install.mjs C:\Dev\Control --project control`; check with `--check`. Control is also meant
-to draw the source (Agents → jstack, `control jstack`): as of 2026-12-10 Control has no jstack
-reader yet, so those do not exist.
+`node install.mjs C:\Dev\Control --project control`; check with `--check`. Control draws
+the source and every project's copy at Agents → jstack and as `control jstack` (`docs/JSTACK.md`).
+Decisions about the look are rows in `docs/DESIGN.md`, in a section headed with its day; Settings
+shows them from there.

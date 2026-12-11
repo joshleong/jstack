@@ -602,12 +602,12 @@ one repository runs (Foundation's plan board, hosting a company app in a machine
 of agents) goes in `projects/<name>/` and is listed in the adapter. Keep the adapter readable: a
 row that needs more than a few lines links to a section of the project's own documents.
 
-## See it in Control (not built yet)
+## See it in Control
 
-The plan is for Control → Agents → jstack to draw this repository: the playbooks, the dials with a
+Control → Agents → jstack draws this repository: the playbooks, the dials with a
 minus and plus each, what each project gave, and for every registered project whether its
-installed copy is current, behind, edited or hand-written. Control has no reader for it yet. The
-contract it would follow (how `VERSION`'s two digests are computed, what `jstack.toml` and
+installed copy is current, behind, edited or hand-written. The
+contract it follows (how `VERSION`'s two digests are computed, what `jstack.toml` and
 `dials.toml` hold) is in `audits/consolidation-2026-12-10.md`, and `install.mjs` exports
 `digest()` with a test that pins its output.
 
