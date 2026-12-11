@@ -2,7 +2,7 @@
 
 Use this when behaviour a person can see is added or changed: a plan card, a backlog item, a new
 command, route, panel or tool. You own the design. Plan it, have it built, review it, prove it.
-Delegate the implementation and stay in the lead. Behaviour that stays the same while the code
+Delegate the implementation and stay in the lead when it is more than a handful of edits. Behaviour that stays the same while the code
 changes is **Cleanup** (`playbooks/cleanup.md`) or **Refactoring** (`playbooks/refactoring.md`);
 behaviour that is wrong is **Bug fix** (`playbooks/bug-fix.md`).
 

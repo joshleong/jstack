@@ -2,7 +2,8 @@
 
 Use this when behaviour is wrong: a crash, a wrong value, a broken flow, a regression. You own the
 task. Plan, review, verify. Delegate the investigation and the fix to jstack workers and stay in
-the lead. Pick each worker's model and reasoning level for its job (`harness.md`, "Models").
+the lead when the bug spans more than one or two files or needs a large read; a bug you can hold
+in your head is yours to trace and fix, by the same steps. Pick each worker's model and reasoning level for its job (`harness.md`, "Models").
 
 Be scientific. Every line that ships traces to runtime evidence. A belt-and-braces change that
 "might help" is a hypothesis, not a fix, and it does not ship. When evidence refutes a hypothesis,
@@ -29,7 +30,8 @@ revert what it motivated. The smallest change the evidence justifies ships, noth
    bug-fix role (Opus at xhigh by default), with a specific scope.
 4. **Verify on the same surface.** The original repro now passes. "Inconclusive" or the wrong
    surface is not a pass: flag it. Unit tests show branch behaviour, not the absence of the bug.
-5. **Stage the commits so the failing repro lands before the fix** in history. See **tdd**
+5. **Order the commits so the failing repro lands before the fix** (where `project.md` lets you
+   commit; otherwise leave the two changes separable and say so) in history. See **tdd**
    (`skills/tdd.md`) for the failing-test-first cadence when the bug has a cheap local test path.
    Skip it when the test would be expensive, integration-heavy or unclear. This is the canonical
    case of **Sequence Work into Verifiable Units** (`principles/sequence-verifiable-units.md`): the

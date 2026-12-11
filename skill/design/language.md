@@ -60,7 +60,12 @@ declared later wins, and that changes when a file moves.
   rule.
 - **Never both on one thing.** A picked thing that also has focus shows the pick; focus moves to it
   without a second ring.
-- **A lint holds it:** any outline, border or ring-shaped shadow in a selector for a picked,
+- **These are what the language needs, not a claim that the project has them.** Look first:
+  `project.md` and the project's design chapter say which of the shared drawing, the tokens, the
+  lint and the browser check exist. Where one is missing and several components each draw their
+  own ring, the change either builds the shared drawing first or, at the least, puts every ring
+  it touches on the same tokens and adds no new drawing.
+- **A lint should hold it:** any outline, border or ring-shaped shadow in a selector for a picked,
   current, chosen or focused state that does not name the family's tokens fails.
 - **The ring's ink is not the text's ink.** In every theme the ring's colour differs from body ink
   by a visible step. At night it is easy to make both near-white; then weight is all that tells a

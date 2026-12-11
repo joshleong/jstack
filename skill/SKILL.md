@@ -264,8 +264,10 @@ brief.
   state that is costly to move: its checkout, its uncommitted changes, a process it still runs.
 - Read every diff before accepting it, rerun the gates on the merged tree, and write the summary
   yourself. A subagent's report is a claim, not a proof.
-- Subagents cost the person tokens: start one for real fan-out or a large read, and say how many
-  you started.
+- Subagents cost the person tokens: start one for real fan-out, a large read, or a build of more
+  than a handful of edits, and say how many you started. Where a playbook says "delegate", a
+  change you can hold in your head (one or two files) is yours to make; the playbook's other
+  steps still apply.
 
 ## Parallel work
 
@@ -286,6 +288,10 @@ More than one session often works in the same repository. Most of our lost days 
 
 ## Commits
 
+A playbook step that commits follows `project.md`. Where committing waits for the person, keep
+the changes in the order the playbook gives, say so, and stop before the commit.
+
+
 Small and ordered: subtraction first, then the reshape or the feature, then follow-on cleanup.
 Each commit passes its gates on its own. The message follows the repository's style and
 `writing.md`, and where a number was measured it carries the number ("330 s to 11.8 s", "least
@@ -301,7 +307,9 @@ alternatives. Write it by `writing.md`.
 
 ## When the person corrects the work
 
-A correction is the most valuable input there is. Fix the work, find every other place the same
+A correction is the most valuable input there is, and it is the ruling: where the person's words
+contradict the project's design document or this skill, the document's row is rewritten first,
+with their words quoted and dated, and then the work follows it. Fix the work, find every other place the same
 fault shows, then record the rule the same day: the person's words, dated and quoted, in the
 project's design or rules document; the token, test or critique pass that will hold it; and its
 general form as a proposed change to the jstack source (`project.md` says where that is). The

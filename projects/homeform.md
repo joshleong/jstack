@@ -89,6 +89,21 @@ proof it fails on the base too.
   stripped.
 - Never end a session on a red build.
 
+## Driving the app
+
+- **As a person:** `npm run dev` (Vite on http://localhost:1440, strict); it has no hub, so it
+  serves the design board at `/design`. A second session runs its worktree on another port.
+- **As the native app:** `npx tauri dev` with WebView2's debugging port 9334 open, then
+  `node tools/drive-native.mjs <evidence dir>` (or another `tools/drive-*.mjs`): Playwright over
+  CDP, signed in with the sandbox's credentials, refusing any hub but `:8124`.
+- **The hub:** `npm run sandbox:up` (demo devices on :8124). The shared sandbox mounts the last
+  worktree's integration, so a worktree takes its own: `node tools/sandbox.mjs up --own <name>`.
+- **The cheapest repro:** `npx vitest run` in the package, `cargo test -p homeform-core`, or
+  `npm run hub:test`.
+- **Stand-ins:** `tools/chat-stand-in.mjs` (the Shiba's chat), and Finance, SwitchBot and KEF's.
+- **Never started by an agent:** a write to the real hub (:8123), a sound on a speaker, cloud voice
+  or a paid call, `npm run release:homeform`.
+
 ## Design
 
 - **The contract:** `docs/DESIGN.md` and the ADRs it names (ADR-024 type, ADR-025 radii, ADR-026

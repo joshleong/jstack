@@ -69,6 +69,21 @@ own skills.
   `scripts/clash-sweep.mjs`. `AGENTS.md` names `test:travel`, but `origin/main` has no such script
   yet: say so rather than claim it ran.
 
+## Driving the app
+
+- **As a person:** `npm run dev` (Next on http://localhost:3000). `.env.local` points at live
+  Supabase (`.claude/skills/airform-figures/SKILL.md`), so stub any save while checking.
+- **As a check:** `npm run e2e:accounts` runs its own dev server on `E2E_PORT` (3210) with Google
+  and Supabase stand-ins on the next port, and plays the super-admin, staff and a stranger in a
+  real browser. `platform:capture` and `platform:visual` need a running server (3000).
+- **The cheapest repro:** `npm run test:<area>` (`scripts/test-*.mjs`); most need no server.
+- **Ports:** the `front-wt` entry in `.claude/launch.json` also uses 3210; set `E2E_PORT`.
+- **Stand-ins:** `scripts/accounts-harness/mock-services.mjs` for Google and Supabase.
+- **No native window driver:** `offline-app` is a Tauri build (`npm run offline:app`) with none.
+- **Never started by an agent:** a Meshy run (`robots:meshy`, `plants:meshy`, only when asked),
+  `cad:remote --base` on a hosted kernel, `release:github` or `board:sync` past their dry runs,
+  `offline:publish`, a save to live data.
+
 ## Design
 
 - **The contract:** `docs/platform/design-language.md`: one paper, one ink, one accent; colour is

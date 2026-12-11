@@ -85,10 +85,15 @@ known gaps (`project.md`) the same day.
    words need (a thin blur token; the usual glass blur hides a grid's dots).
 7. **Focus is not a second ring.** Keyboard focus has its own drawing (`language.md`, rule 3), and a
    picked thing that also has focus shows the pick alone.
-8. **Chosen is a fill.** An option chosen in a control (a segment, a chip group, a row in a picker)
+8. **Other states are not picks, and each has its own one drawing.** A place a dragged thing
+   would land, a cell being edited, keyboard focus and an agent's presence are different states.
+   Each is drawn one way everywhere and never with the pick's ring, and none of them is stacked
+   on a pick: while one shows, the pick's ring yields or stays, by a rule the design document
+   states once.
+9. **Chosen is a fill.** An option chosen in a control (a segment, a chip group, a row in a picker)
    is a full fill, not the ring and never a side line. The ring is for a thing picked on a surface
    to be acted on.
-9. **Find the rule that is drawing it.** When a look does not change, a later rule is winning.
+10. **Find the rule that is drawing it.** When a look does not change, a later rule is winning.
    Read the computed style on the real element before writing a third rule over the first two
    (`css-traps.md`).
 
@@ -97,8 +102,10 @@ known gaps (`project.md`) the same day.
 Take close-ups at 2× of every kind of pick (a cell, a block, a row, a column, all, each at the
 table's first and last row and column) in every theme before saying it is done. Line artifacts
 are one pixel wide and do not show at 100 %. Then pick one of every other kind of thing in the
-product and compare the rings. A browser check asserts the rules (a row lights no column letter, a
-column no row number, the ring is square and within half a pixel of the lines, the ring's weight is
-the ring token's on every kind of thing), so the next change cannot bring them back. Then do the
+product and compare the rings. A browser check should assert the rules (a row lights no column
+letter, a column no row number, the ring is square and within half a pixel of the lines, the
+ring's weight is the ring token's on every kind of thing), so the next change cannot bring them
+back. Read the project's check before trusting it: where it does not measure one of these, add
+that assertion in the same change (never by editing an existing one). Then do the
 whole job: enter a list, sort it, filter it, total it, point one cell at another table, with the
 pointer and with the keyboard (`critique.md`, Do the whole job on it).

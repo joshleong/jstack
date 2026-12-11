@@ -85,6 +85,21 @@ Narrowest first, and fix before moving on:
 - A failing test at the base is reported in one line and logged, not fixed silently. Results say
   whether they are local, live, real-device or provider.
 
+## Driving the app
+
+- **As a person:** `npm run dev` (Vite on http://127.0.0.1:1420); the desktop is
+  `npm run desktop`. The Hub is `npm run hub` on 127.0.0.1:4317, every call but `/v1/health`
+  behind the token it prints; `CREATION_HUB_PORT` and `CREATION_HUB_DIR` move it for a scratch run.
+- **As the browser suite:** `npx playwright test tests/ui/<name>.spec.ts`, alone, on 1420 and a
+  fake-cloud server on 1421 (`PW_WORKERS`, four at most). Off CI it reuses whatever answers on
+  1420, so another session's server there is the one tested. No native window driver exists.
+- **The cheapest repro:** `npx vitest run src/<name>.test.ts` (the Hub's are
+  `src/*hub.test.mjs`), `cargo test --manifest-path src-tauri/Cargo.toml`, or the Python tests.
+- **Stand-ins:** `src/ai-models.standin.test.ts` (a real Hub, stand-in providers, no key) and the
+  `cloud-mock` project, which intercepts every cloud request.
+- **Never started by an agent:** `npm run deploy`, `npm run setup:comfy` (it can pull a
+  checkpoint), a Hub agent job or skill run on the owner's sign-in, a paid provider call.
+
 ## Design
 
 - **The contract:** `docs/DESIGN-LANGUAGE.md` (it outranks this skill), tokens in `src/tokens.css`,

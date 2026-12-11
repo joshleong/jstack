@@ -75,6 +75,21 @@ capture or solve: `mkdir /c/Dev/Vision/.claude/worktrees/.heavy-lock`; if it exi
 after 40 minutes); `rmdir` it after. Vitest with `--maxWorkers=2`, cargo with `-j 2`, one headless
 browser at a time, no GPU flags. Subagents take the same lock. Commit before a heavy run.
 
+## Driving the app
+
+- **As a person:** `npm run dev -w apps/vision` (Vite on http://localhost:1420, which the
+  Tauri shell loads; `npm run vision:dev` is the shell); the Archive is `npm run dev -w apps/web`.
+- **As a check:** `npm run test:e2e -w apps/web` runs on its own server (127.0.0.1:3001) and a
+  fresh `STUDIO_DATA_DIR`. Natively, `node tools/vision-desktop/check-build.mjs --install` makes
+  Vision Check (`vision-check.exe`, its own app data), which the `native-*-walk.mjs` scripts
+  beside it drive over WebView2's CDP; `tools/vision-drive.mjs` is the macOS driver.
+- **The cheapest repro:** `npx vitest run <file>`; Rust with the crate's `cargo test -j 2`.
+- **Sharing the machine:** the heavy lock above first, one dev server at a time
+  (`docs/guides/pc-resets.md`), and a second Vite on its own `--port N --strictPort`.
+- **Stand-ins:** none for providers; `design-local` runs the Archive with no Supabase address.
+- **Never started by an agent:** a paid call or a generation, Sign in with Google, an agent turn,
+  an install over Josh's Vision (`tauri-app.exe`).
+
 ## Design
 
 - **The contract:** `apps/vision/DESIGN.md` (§0 the order of authority, §1 colour, §2 panels, §6

@@ -87,6 +87,21 @@ Run the ones the change touches, in this order:
 - **Docs:** a new command, scene or route is added to `AGENTS.md` and the area's doc in the same
   change.
 
+## Driving the app
+
+- **As a person:** `cargo run -p controld -- serve` on http://127.0.0.1:7717 (loopback) serves
+  `web/dist` (`cargo xtask web-build`) behind the ticket it prints; the native window is
+  `cargo run -p control-ui`, which reads `CONTROL_URL`.
+- **As a check or an agent:** the window runs headless (`--snap out.png --scene <scene>`,
+  `--tree`, `--script`); an agent takes the token from `control home` and makes the calls in
+  `AGENTS.md`, or the same as MCP tools at `POST /mcp`.
+- **The cheapest repro:** `cargo test -p control-core` or `cargo test -p controld`.
+- **Sharing the machine:** one daemon per home holds the sole lock and the desktop app may hold
+  7717, so a scratch daemon takes `CONTROL_HOME=<scratch>`, `--port N` and `CONTROL_T3_AUTOSTART=0`.
+- **Stand-ins:** the `sample*` scenes and `robotics field run --sample`, on invented data.
+- **Never started by an agent:** a VM, an agent job, a firmware flash, a model pull or a tune, the
+  virtual camera body, a release. Each is a person's press.
+
 ## Design
 
 - **The contract:** Foundation's tokens in `crates/control-ui/src/theme.rs`. No colour literal

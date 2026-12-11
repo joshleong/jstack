@@ -10,7 +10,8 @@ issues) for the area, `DESIGN.md` for anything drawn, and the area's doc in `doc
 (`timeline.md`, `chatform.md`, `server.md`, `hosted-apps.md`, `flowform-transport.md`, …). Those
 rules outrank this skill. Where jstack and a rule disagree, the rule wins.
 
-If the work is a plan-board card (`docs/plan.json`), move it to Doing before the first edit. The
+If the work is a plan-board card (`docs/plan.json`), move it to Doing before the first edit, in
+the file. Writing the board to GitHub (`npm run plan:push`) waits for Josh's word. The
 top card in Next is the default work, unless a SPEC §7 issue is worse.
 
 This project's own chapters are installed beside this file:
@@ -96,6 +97,22 @@ Run the ones the change touches, in this order, and fix before moving on:
 - **Docs:** SPEC §3 status and §7 say what is now true, in the same change. A new route, tool or
   setting is in the area's doc.
 
+## Driving the app
+
+- **As a person, in a browser:** `npm run dev`, then http://localhost:1430 (`?rafshim` in a hidden
+  or headless pane). The design page is `#/design`.
+- **As the browser suite:** `npm run e2e -w @foundation/client -- <spec>`, on its own server and
+  data; in a shared checkout set the moved ports named under "Rules that bind".
+- **As a server test (the cheapest repro for anything the server decides):**
+  `node --test --import tsx test/<file>` in `apps/server`. The server's tests are node's own
+  runner, not vitest.
+- **As an agent calling the tools over HTTP:** start a scratch server with
+  `node scripts/swarm-stage.mjs` (`project/playbooks/swarm-stage.md`): its own data folder, a
+  grid, a throwaway token and `?as=<name>` on the tools route. Tokens stay in the stage's file and
+  never go into a prompt or a commit.
+- **Never started by an agent:** a machine, a council session, a paid model call. Use the scripted
+  agent runtime and the stand-ins.
+
 ## Design
 
 - **The contract:** `DESIGN.md` (it outranks this skill; §5 Card chrome is the standard every card
@@ -106,7 +123,7 @@ Run the ones the change touches, in this order, and fix before moving on:
   (`apps/client/e2e/section-lines.spec.ts`); a table's picks (`apps/client/e2e/table-sheet.spec.ts`,
   `apps/client/test/table-sheet.test.ts`); the way back from an overlay (`e2e/way-back.spec.ts`).
 - **Specimen and capture:** the component on `#/design` first, then the running app at
-  http://localhost:1430 in day and in night, at 100 % and at the zoom people use; a panel at 260,
+  http://localhost:1430 in day and in night, at 100 % and zoomed out to 50 %; a panel at 260,
   400 and 560 px; close-ups at 2× of every state a pick or a line can be in.
 - Roles to tokens, where each surface is drawn, the rules of a design here and how a review becomes
   a rule: `project/design.md`.

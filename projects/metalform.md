@@ -90,6 +90,21 @@ Run the gates the change touches, in order, and fix before moving on:
   `docs/DATA_MODEL.md`, in the same change.
 - **The desktop app:** `npm run solidcraft`, then `npx tauri build` inside `apps/fabform/`.
 
+## Driving the app
+
+- **As a person:** `npm run dev` (Next on http://localhost:3000) on the local test store in
+  `.data/` (`METALFORM_STORE=local` pins it); a test member at `/login` and the shop at
+  `/admin/login`, with the test values in `README.md`, are two people.
+- **As the browser suite:** `npm run e2e` builds into `.next-e2e/`, keeps a fresh `.data-e2e/`,
+  serves on `E2E_PORT` (3299), one worker, Stripe and Supabase blank.
+- **As the desktop app:** `npx tauri dev` in `apps/fabform` with WebView2's debugging port 9222
+  open, then `npm run app:drive -- --out <dir>`; it never presses a machine control.
+- **The cheapest repro:** `npx vitest run tests/<name>.test.ts`.
+- **Sharing the machine:** a second dev server takes its own port and `METALFORM_DIST_DIR`.
+- **Stand-ins:** `scripts/stripe-standin.mjs` (no card charged), `npm run farm:standin` (printers).
+- **Never started by an agent:** `npm run farm` (the shop PC's bridge), `board:push`,
+  `release -- publish`, a live Stripe key.
+
 ## Design
 
 - **The contract:** `docs/DESIGN.md` (§0 and ADR-031), `docs/SPEC.md` §5, `docs/TWIN_SPEC.md`, and
