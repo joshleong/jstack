@@ -98,6 +98,10 @@ Run the ones the change touches, in this order:
 - **The cheapest repro:** `cargo test -p control-core` or `cargo test -p controld`.
 - **Sharing the machine:** one daemon per home holds the sole lock and the desktop app may hold
   7717, so a scratch daemon takes `CONTROL_HOME=<scratch>`, `--port N` and `CONTROL_T3_AUTOSTART=0`.
+- **One cargo at a time, through the gate** (`AGENTS.md`, Rules): on the owner's Windows machine
+  run `pwsh -NoProfile -File "$env:USERPROFILE\.cargo\gate.ps1" <cargo arguments>`, never bare
+  `cargo`, and no `cargo test --workspace` there: test the crate you changed with a filter, push,
+  and let CI run the whole suite. The machine resets under parallel compiles.
 - **Stand-ins:** the `sample*` scenes and `robotics field run --sample`, on invented data.
 - **Never started by an agent:** a VM, an agent job, a firmware flash, a model pull or a tune, the
   virtual camera body, a release. Each is a person's press.

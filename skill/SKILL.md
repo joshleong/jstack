@@ -279,7 +279,9 @@ More than one session often works in the same repository. Most of our lost days 
 - Generated and shared files (a graph, generated types, the project log, the board) are written
   once, at the end, by the lead.
 - One heavy run at a time on a machine: a build, a test suite, a capture, a solve. Take the lock
-  `project.md` names if it names one.
+  `project.md` names if it names one. A lock is written in the rules file every harness reads
+  (`AGENTS.md` or its like), with the command to take it. One kept in a single agent's memory is
+  not a lock: the other sessions cannot see it.
 - Land where the person looks. Work that is finished on a branch nobody runs is not finished:
   say which branch it is on and what it takes to see it. Do not open a new track while one of
   yours waits unmerged or unreviewed, unless the person asked for it.

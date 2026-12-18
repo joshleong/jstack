@@ -144,6 +144,12 @@ limits.
   be writing in the main checkout.
 - Give each worker that runs servers its own ports and data folder, moved off the defaults other
   sessions use.
+- Two checkouts never share one build folder. A build tool that names its outputs by path inside
+  the workspace (cargo does) writes both checkouts' crates under the same names, and each session
+  is handed the other's compile as fresh. Seen in Control on 2026-12-17: a daemon build passed,
+  another session built the same crate from a different checkout into the shared folder, and the
+  rerun failed on a module that was in the source. Where disk or load rules out a second build
+  folder, build in one checkout and let CI check the branch.
 
 ## Driving the app
 
