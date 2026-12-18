@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- `harness.md`, Worktrees: two checkouts never share one build folder; and `SKILL.md`, Parallel
+  work: a machine's build lock is written in the rules file every harness reads. Both from Control
+  on 2026-12-17, where a shared cargo target handed one session another's stale crate, and five
+  builds ran at once because the gate was written only in one agent's memory.
 - `design/atmosphere.md`: new. Living grain fields that breathe and follow the hand, charts and
   illustrations as line diagrams, agents working together drawn as a system, playful pills, an
   agent shown as its mark with a menu for the rest, a prompt as a command line, and fewer boxes.
